@@ -10,7 +10,6 @@ const MIN_SECONDS = 3;  // forms submitted faster than this are treated as bots
 
 $courses = [
     'dm' => 'Digital Marketing',
-    'da' => 'Data Analytics',
 ];
 $modes = ['Live online', 'Delhi NCR centre', 'Not sure yet'];
 
