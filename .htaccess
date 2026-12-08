@@ -6,6 +6,7 @@ AddDefaultCharset UTF-8
 # Gallery page removed: send visitors to the homepage
 Redirect 301 /gallery.html https://www.claudeinstitute.in/
 Redirect 301 /data-analytics-course.html https://www.claudeinstitute.in/digital-marketing-course.html
+Redirect 301 /corporate-training.html https://www.claudeinstitute.in/
 Redirect 301 /brochures/claude-institute-data-analytics-brochure.pdf https://www.claudeinstitute.in/digital-marketing-course.html
 
 # Keep brochure PDFs and the thank-you page out of search results
