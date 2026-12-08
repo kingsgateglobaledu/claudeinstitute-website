@@ -714,3 +714,17 @@ body:has(.fab-bar){padding-bottom:0}
 .lead-dlg .lf-title{padding-right:44px}
 .lead-dlg{max-height:calc(100dvh - 24px);overflow-y:auto}
 @media(max-width:640px){.lead-dlg .lf-title{font-size:1.2rem}}
+
+/* ===== enquiry section on every page ===== */
+.enq{background:linear-gradient(135deg,var(--teal) 0%,#175f47 100%);color:#fff;padding:64px 0;scroll-margin-top:80px}
+.enq-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:40px;align-items:center}
+.enq .eyebrow{background:rgba(255,255,255,.15);color:var(--gold)}
+.enq h2{color:#fff;margin:.4em 0 .3em}
+.enq-copy>p{color:#e3efe9}
+.enq-list{list-style:none;padding:0;margin:18px 0;display:grid;gap:10px}
+.enq-list li{position:relative;padding-left:30px}
+.enq-list li::before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--gold);color:var(--ink);font-size:.75rem;font-weight:800;display:grid;place-items:center}
+.enq-call{font-weight:700}.enq-call a{color:var(--gold)}
+.enq-card{background:#fff;color:var(--ink);border-radius:20px;padding:24px;box-shadow:0 20px 50px rgba(0,0,0,.2)}
+.enq-card .lf-title{font-size:1.3rem;font-weight:800;margin:0 0 4px}
+@media(max-width:860px){.enq-grid{grid-template-columns:minmax(0,1fr);gap:24px}.enq{padding:44px 0}.enq-card{padding:18px}}

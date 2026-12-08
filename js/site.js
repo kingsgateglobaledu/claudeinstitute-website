@@ -9,7 +9,17 @@
       var kind = b.getAttribute('data-lead') || 'brochure';
       f.kind.value = kind;
       if (b.getAttribute('data-course')) f.course.value = b.getAttribute('data-course');
-      dlg.querySelector('.lf-title').textContent = kind === 'syllabus' ? 'Download the detailed syllabus' : 'Download the course brochure';
+      var T = {
+        brochure: ['Download the course brochure', 'Fill in your details to get the brochure with the full syllabus. A counsellor may call you to help with your questions.', 'Download now'],
+        syllabus: ['Download the detailed syllabus', 'Fill in your details to get the brochure with the full syllabus. A counsellor may call you to help with your questions.', 'Download now'],
+        counselling: ['Book a free counselling call', "Share your details and a counsellor will call you to discuss the right course, batch timings and fees. It's free, with no obligation.", 'Book free counselling']
+      }[kind] || [];
+      if (T[0]) {
+        dlg.querySelector('.lf-title').textContent = T[0];
+        dlg.querySelector('.lf-sub').textContent = T[1];
+        f.querySelector('button[type=submit]').textContent = T[2];
+        dlg.setAttribute('aria-label', T[0]);
+      }
       dlg.showModal();
       f.name.focus();
     });

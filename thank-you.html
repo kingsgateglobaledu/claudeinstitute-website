@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#1f7a5b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="css/site.css?v=2217925c">
+<link rel="stylesheet" href="css/site.css?v=af88563c">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Claude Institute">
 <meta property="og:locale" content="en_IN">
@@ -54,7 +54,7 @@
           <a href="corporate-training.html"><strong>Corporate Training</strong><span>Upskilling for teams</span></a>
         </div>
       </details>
-      <a class="btn small" href="contact.html">Free counselling</a>
+      <a class="btn small" href="contact.html#enquire" data-lead="counselling">Free counselling</a>
       <details class="mnav">
         <summary aria-label="Menu">Menu</summary>
         <ul>
@@ -73,8 +73,8 @@
 <section class="hero" style="padding:60px 0">
   <div class="wrap" style="max-width:760px">
     <span class="eyebrow">Thank you</span>
-    <h1 style="margin-top:14px">Your download is ready</h1>
-    <p class="lead">Thanks for your interest in Claude Institute. Your brochure should start downloading automatically. If it doesn't, use the button below.</p>
+    <h1 style="margin-top:14px" id="ty-h">Your download is ready</h1>
+    <p class="lead" id="ty-p">Thanks for your interest in Claude Institute. Your brochure should start downloading automatically. If it doesn't, use the button below.</p>
     <p class="cta-row"><a class="btn" id="dl-link" href="brochures/claude-institute-digital-marketing-brochure.pdf" download>Download the brochure (PDF)</a></p>
     <div class="card" style="margin-top:24px">
       <h2 style="font-size:1.3rem">What happens next?</h2>
@@ -91,7 +91,11 @@
   if(files[c]){a.href=files[c];}
   if(c==='da'){a.textContent='Download the Data Analytics brochure (PDF)';}
   if(q.get('k')==='syllabus'){a.textContent=a.textContent.replace('brochure','brochure and syllabus');}
-  if(files[c]){setTimeout(function(){a.click();},800);}
+  if(q.get('k')==='counselling'){
+    document.getElementById('ty-h').textContent='Your counselling call is booked';
+    document.getElementById('ty-p').textContent='Thanks for reaching out. A Claude Institute counsellor will call you shortly. Meanwhile, you can download the course brochure below.';
+    document.title='Thank You: Counselling Call Booked | Claude Institute';
+  } else if(files[c]){setTimeout(function(){a.click();},800);}
 })();
 </script>
 </main>
@@ -117,7 +121,7 @@
 </form>
 
 </dialog>
-<script src="js/site.js?v=065da88f" defer></script>
+<script src="js/site.js?v=0d8a6465" defer></script>
 <footer class="site-footer">
   <div class="wrap">
     <div class="foot-grid foot-4">

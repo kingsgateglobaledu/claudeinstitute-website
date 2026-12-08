@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#1f7a5b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="css/site.css?v=2217925c">
+<link rel="stylesheet" href="css/site.css?v=af88563c">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Claude Institute">
@@ -199,7 +199,7 @@
           <a href="corporate-training.html"><strong>Corporate Training</strong><span>Upskilling for teams</span></a>
         </div>
       </details>
-      <a class="btn small" href="contact.html">Free counselling</a>
+      <a class="btn small" href="contact.html#enquire" data-lead="counselling">Free counselling</a>
       <details class="mnav">
         <summary aria-label="Menu">Menu</summary>
         <ul>
@@ -299,7 +299,7 @@
         <figure class="review"><blockquote>“What impressed me most was the personalized approach.”</blockquote><figcaption><strong>Sneha Kapoor</strong><span>PhD Scholar, Pune</span></figcaption></figure>
         <figure class="review"><blockquote>“Kingsgate Global Education made the admission process simple and stress-free.”</blockquote><figcaption><strong>Vikram Singh</strong><span>UG Student, Hyderabad</span></figcaption></figure>
         <figure class="review"><blockquote>“Whether it's admissions, academic guidance, or research support, Kingsgate Global Education provides reliable assistance.”</blockquote><figcaption><strong>Ananya Gupta</strong><span>Research Professional, Jaipur</span></figcaption></figure>
-        <div class="review" style="background:var(--teal);color:#faf3e9;border-color:var(--teal)"><p style="margin:0;font-size:1.1rem;font-weight:700">Start your own success story with Claude Institute.</p><a class="btn" style="background:var(--gold);border-color:var(--gold);color:#1f1f1f;align-self:flex-start" href="#contact">Book a free counselling call</a></div>
+        <div class="review" style="background:var(--teal);color:#faf3e9;border-color:var(--teal)"><p style="margin:0;font-size:1.1rem;font-weight:700">Start your own success story with Claude Institute.</p><a class="btn" style="background:var(--gold);border-color:var(--gold);color:#1f1f1f;align-self:flex-start" href="#enquire" data-lead="counselling">Book a free counselling call</a></div>
     </div>
     <p class="fine-note">Reviews and ratings shown are for Kingsgate Global Education, as published on <a href="https://kgate.co/">kgate.co</a>.</p>
   </div>
@@ -452,6 +452,7 @@
       </div>
       <div class="cta-stack">
         <a class="btn" href="tel:+917867848484">Call +91 78678 48484</a>
+        <a class="btn btn-gold" href="#enquire" data-lead="counselling">Book free counselling</a>
         <a class="btn ghost-light" href="mailto:info@claudeinstitute.in?subject=Free%20counselling%20call">Email us</a>
         <p style="margin:4px 0 0">Email <a href="mailto:info@claudeinstitute.in">info@claudeinstitute.in</a></p>
         <p class="social-line">Follow us<br><a href="https://www.instagram.com/claude.institute/" rel="noopener">Instagram @claude.institute</a><br><a href="https://www.facebook.com/claude.institute" rel="noopener">Facebook @claude.institute</a></p>
@@ -460,6 +461,43 @@
   </div>
 </section>
 
+<section class="enq" id="enquire" aria-labelledby="enq-h">
+  <div class="wrap enq-grid">
+    <div class="enq-copy">
+      <span class="eyebrow">Free counselling</span>
+      <h2 id="enq-h">Talk to a counsellor before you choose</h2>
+      <p>Tell us about your background and goals. A counsellor will call you to recommend the right course, batch and fee plan.</p>
+      <ul class="enq-list">
+        <li>Personalised course recommendation</li>
+        <li>Syllabus walkthrough and next batch dates</li>
+        <li>Fee details and payment options, including EMI</li>
+        <li>Placement support explained</li>
+      </ul>
+      <p class="enq-call">Prefer to call? <a href="tel:+917867848484">+91 78678 48484</a></p>
+    </div>
+    <div class="enq-card">
+<form class="lead-form" action="brochure.php" method="post" id="lf-enq" novalidate>
+  <p class="lf-title">Book a free counselling call</p>
+  <p class="lf-sub">Share your details and a counsellor will call you to discuss the right course, batch timings and fees. It&#x27;s free, with no obligation.</p>
+  <input type="hidden" name="kind" value="counselling">
+  <input type="hidden" name="ts" value="">
+  <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+  <label>Full name<input type="text" name="name" required maxlength="80" autocomplete="name"></label>
+  <label>Mobile number<input type="tel" name="phone" required inputmode="tel" maxlength="16" placeholder="10-digit mobile" autocomplete="tel"></label>
+  <label>Email<input type="email" name="email" required maxlength="120" autocomplete="email"></label>
+  <label>City<input type="text" name="city" required maxlength="60" autocomplete="address-level2"></label>
+  <div class="lf-row">
+    <label>Course<select name="course"><option value="dm" selected>Digital Marketing</option><option value="da">Data Analytics</option></select></label>
+    <label>Preferred mode<select name="mode"><option>Live online</option><option>Delhi NCR centre</option><option>Not sure yet</option></select></label>
+  </div>
+  <label class="lf-consent"><input type="checkbox" name="consent" value="yes" required><span>I agree that Claude Institute may contact me about courses by call, SMS, WhatsApp or email, as described in the <a href="privacy.html">privacy notice</a>.</span></label>
+  <p class="lf-err" role="alert" hidden></p>
+  <button class="btn" type="submit">Book free counselling</button>
+</form>
+
+    </div>
+  </div>
+</section>
 </main>
 
 <dialog class="lead-dlg" id="lead-dlg" aria-label="Download brochure">
@@ -484,7 +522,7 @@
 </form>
 
 </dialog>
-<script src="js/site.js?v=065da88f" defer></script>
+<script src="js/site.js?v=0d8a6465" defer></script>
 <footer class="site-footer">
   <div class="wrap">
     <div class="foot-grid foot-4">

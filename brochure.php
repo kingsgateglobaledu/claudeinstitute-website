@@ -52,7 +52,7 @@ $email  = clean((string) ($_POST['email'] ?? ''), 120);
 $city   = clean((string) ($_POST['city'] ?? ''), 60);
 $course = (string) ($_POST['course'] ?? 'dm');
 $mode   = (string) ($_POST['mode'] ?? 'Not sure yet');
-$kind   = ($_POST['kind'] ?? '') === 'syllabus' ? 'syllabus' : 'brochure';
+$kind   = in_array($_POST['kind'] ?? '', ['syllabus', 'counselling'], true) ? $_POST['kind'] : 'brochure';
 $consent = ($_POST['consent'] ?? '') === 'yes';
 
 if (mb_strlen($name) < 2)                                  back_with_error('Please enter your name.');
@@ -83,10 +83,10 @@ if (is_dir($dir) && is_writable($dir)) {
 }
 
 // 2) Email the enquiry to the institute.
-$subject = 'New ' . $kind . ' download: ' . $courses[$course] . ' - ' . $name;
+$subject = ($kind === 'counselling' ? 'New free counselling request: ' : 'New ' . $kind . ' download: ') . $courses[$course] . ' - ' . $name;
 $body = "New enquiry from claudeinstitute.in\n\n"
       . "Name:    $name\nPhone:   $phone\nEmail:   $email\nCity:    $city\n"
-      . "Course:  {$courses[$course]}\nMode:    $mode\nDownload: $kind\nTime:    $when IST\n";
+      . "Course:  {$courses[$course]}\nMode:    $mode\nRequest: $kind\nTime:    $when IST\n";
 $headers = [
     'From: Claude Institute Website <' . MAIL_FROM . '>',
     'Reply-To: ' . $email,           // validated by FILTER_VALIDATE_EMAIL, so no header injection
