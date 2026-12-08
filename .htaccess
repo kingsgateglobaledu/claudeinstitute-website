@@ -1,0 +1,4 @@
+# Serve sitemap and text files with the correct content types
+AddType application/xml .xml
+AddType text/plain .txt
+AddDefaultCharset UTF-8
