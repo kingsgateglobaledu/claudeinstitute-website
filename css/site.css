@@ -135,3 +135,20 @@ section{padding:60px 0}
 .review figcaption{display:flex;flex-direction:column;font-size:.92rem;color:var(--ink-2)}
 .review figcaption strong{color:var(--ink)}
 .fine-note{font-size:.85rem;color:var(--ink-2);margin-top:18px}
+.ig{background:var(--teal-soft)}
+.ig-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.ig-post{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.ig-slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:4/5}
+.ig-slides::-webkit-scrollbar{display:none}
+.ig-slides:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.ig-slides img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start;display:block}
+.ig-nav{display:flex;align-items:center;justify-content:space-between;padding:8px 12px;border-top:1px solid var(--line)}
+.ig-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--teal);font-size:1.6rem;line-height:1;cursor:pointer}
+.ig-nav button:hover{background:var(--teal-soft)}
+.ig-count{font-size:.9rem;color:var(--ink-2)}
+.ig-post figcaption{padding:14px 18px 18px;font-weight:600;display:flex;flex-direction:column;gap:6px;margin-top:auto}
+.ig-tag{font-size:.75rem;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.06em}
+.ig-follow{background:var(--teal);color:#faf3e9;border-radius:var(--radius);padding:32px 28px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.ig-follow p{margin:0;color:#e3efe9}
+.ig-follow .ig-follow-t{font-size:1.5rem;font-weight:700;color:#fff}
+.ig-follow .btn{align-self:flex-start;margin-top:10px;background:var(--gold);border-color:var(--gold);color:#1f1f1f}
