@@ -5,3 +5,8 @@ AddDefaultCharset UTF-8
 
 # Gallery page removed: send visitors to the homepage
 Redirect 301 /gallery.html https://www.claudeinstitute.in/
+
+# Keep brochure PDFs and the thank-you page out of search results
+<FilesMatch "\.pdf$">
+  Header set X-Robots-Tag "noindex"
+</FilesMatch>

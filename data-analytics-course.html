@@ -155,7 +155,7 @@
     <span class="eyebrow">Live online · Project-based · Beginner-friendly</span>
     <h1>Data Analytics Course with Excel, SQL, Python and Power BI</h1>
     <p class="lead">Learn to clean data, find patterns and present clear answers that businesses act on. You'll practise on real datasets and finish with a portfolio of analysis projects.</p>
-    <div class="cta-row"><a class="btn" href="contact.html">Book a free counselling call</a><a class="btn ghost" href="#syllabus">See the syllabus</a></div>
+    <div class="cta-row"><a class="btn" href="thank-you.html?c=da" data-lead="brochure" data-course="da">Download brochure</a><a class="btn ghost" href="#syllabus">See the syllabus</a></div>
   </div>
 </section>
 <section class="alt" aria-labelledby="ov-h">
@@ -212,6 +212,29 @@
   </div>
 </section>
 </main>
+<dialog class="lead-dlg" id="lead-dlg" aria-label="Download brochure">
+  <button type="button" class="dlg-close" aria-label="Close">×</button>
+  <form class="lead-form" action="brochure.php" method="post" id="lf-modal" novalidate>
+  <p class="lf-title">Download the course brochure</p>
+  <p class="lf-sub">Fill in your details to get the brochure with the full syllabus. A counsellor may call you to help with your questions.</p>
+  <input type="hidden" name="kind" value="brochure">
+  <input type="hidden" name="ts" value="">
+  <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+  <label>Full name<input type="text" name="name" required maxlength="80" autocomplete="name"></label>
+  <label>Mobile number<input type="tel" name="phone" required inputmode="tel" maxlength="16" placeholder="10-digit mobile" autocomplete="tel"></label>
+  <label>Email<input type="email" name="email" required maxlength="120" autocomplete="email"></label>
+  <label>City<input type="text" name="city" required maxlength="60" autocomplete="address-level2"></label>
+  <div class="lf-row">
+    <label>Course<select name="course"><option value="dm" selected>Digital Marketing</option><option value="da">Data Analytics</option></select></label>
+    <label>Preferred mode<select name="mode"><option>Live online</option><option>Delhi NCR centre</option><option>Not sure yet</option></select></label>
+  </div>
+  <label class="lf-consent"><input type="checkbox" name="consent" value="yes" required> I agree that Claude Institute may contact me about courses by call, SMS, WhatsApp or email, as described in the <a href="privacy.html">privacy notice</a>.</label>
+  <p class="lf-err" role="alert" hidden></p>
+  <button class="btn" type="submit">Download now</button>
+</form>
+
+</dialog>
+<script src="js/site.js" defer></script>
 <footer class="site-footer">
   <div class="wrap">
     <div class="foot-grid foot-4">

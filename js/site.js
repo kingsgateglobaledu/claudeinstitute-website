@@ -1,0 +1,40 @@
+(function () {
+  var dlg = document.getElementById('lead-dlg');
+  // open modal from any [data-lead] button
+  document.querySelectorAll('[data-lead]').forEach(function (b) {
+    b.addEventListener('click', function (ev) {
+      if (!dlg || !dlg.showModal) return; // fall back to link target
+      ev.preventDefault();
+      var f = dlg.querySelector('form');
+      var kind = b.getAttribute('data-lead') || 'brochure';
+      f.kind.value = kind;
+      if (b.getAttribute('data-course')) f.course.value = b.getAttribute('data-course');
+      dlg.querySelector('.lf-title').textContent = kind === 'syllabus' ? 'Download the detailed syllabus' : 'Download the course brochure';
+      dlg.showModal();
+      f.name.focus();
+    });
+  });
+  if (dlg) {
+    dlg.querySelector('.dlg-close').addEventListener('click', function () { dlg.close(); });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  }
+  // validation + timestamp
+  document.querySelectorAll('.lead-form').forEach(function (f) {
+    f.ts.value = String(Date.now());
+    f.addEventListener('submit', function (e) {
+      var err = f.querySelector('.lf-err'), msg = '';
+      var phone = f.phone.value.replace(/[\s-]/g, '');
+      if (f.name.value.trim().length < 2) msg = 'Please enter your name.';
+      else if (!/^(\+?91)?[6-9]\d{9}$/.test(phone)) msg = 'Please enter a valid 10-digit Indian mobile number.';
+      else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) msg = 'Please enter a valid email address.';
+      else if (f.city.value.trim().length < 2) msg = 'Please enter your city.';
+      else if (!f.consent.checked) msg = 'Please tick the box to agree to be contacted.';
+      if (msg) { e.preventDefault(); err.textContent = msg; err.hidden = false; return; }
+      err.hidden = true;
+      f.querySelector('button[type=submit]').disabled = true;
+    });
+  });
+})();
+window.addEventListener('pageshow', function () {
+  document.querySelectorAll('.lead-form button[type=submit]').forEach(function (b) { b.disabled = false; });
+});
