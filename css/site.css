@@ -163,10 +163,8 @@ section{padding:60px 0}
 @media (max-width:860px){.ais-grid{grid-template-columns:minmax(0,1fr)}.hero-video{max-width:280px}}
 @media (max-width:480px){.btn{white-space:normal;text-align:center}}
 /* small hero video */
-.hero-grid{grid-template-columns:minmax(0,1.5fr) minmax(0,.5fr)}
 .hero-video{max-width:230px;border-radius:22px;border-width:5px}
 .sound-btn{right:8px;bottom:8px;padding:8px 12px;min-height:40px;font-size:.78rem}
-@media (max-width:860px){.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-video{max-width:200px}}
 /* homepage teaser strip */
 .ig-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px}
 .ig-head h2{margin-bottom:.3em}.ig-head p{margin:0;color:var(--ink-2)}
