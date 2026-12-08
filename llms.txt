@@ -6,8 +6,12 @@
 Claude Institute brings Kingsgate Global Education's mission (good education available to everyone, wherever they come from) to digital marketing, AI and data skills. It offers free course counselling, live classes with recordings and mentor feedback, and project-based learning with portfolio and interview preparation. Through Kingsgate Global Education, learners can also get help with university admissions, academic programmes and research support.
 
 ## Courses
-- [Advanced Digital Marketing Course](https://www.claudeinstitute.in/digital-marketing-course.html): flagship beginner-friendly programme covering SEO, AI search optimisation (GEO), Google Ads, Meta Ads, social media, email, GA4, Looker Studio and AI tools, with a capstone project.
-- [All courses](https://www.claudeinstitute.in/#courses): SEO and AI Search; Performance Marketing (Google and Meta Ads); Social Media and Content Marketing; AI Tools for Work; Marketing Analytics.
+- [Advanced Digital Marketing Course](https://www.claudeinstitute.in/digital-marketing-course.html): six-month, 24-module, beginner-friendly programme covering SEO, AI search optimisation (GEO), Google Ads, Meta Ads, social media, email, GA4, Looker Studio and AI tools, with a capstone project.
+- [Data Analytics Course](https://www.claudeinstitute.in/data-analytics-course.html): Excel, statistics, SQL, Python, Power BI and Looker Studio.
+- [Fees and admissions](https://www.claudeinstitute.in/fees-and-admissions.html)
+- [Corporate training](https://www.claudeinstitute.in/corporate-training.html)
+- Locations: [online across India](https://www.claudeinstitute.in/digital-marketing-course-in-india.html), [Delhi](https://www.claudeinstitute.in/digital-marketing-course-in-delhi.html), [Noida](https://www.claudeinstitute.in/digital-marketing-course-in-noida.html), [Gurgaon](https://www.claudeinstitute.in/digital-marketing-course-in-gurgaon.html)
+- [About](https://www.claudeinstitute.in/about.html) · [Contact](https://www.claudeinstitute.in/contact.html) · [Hire from us](https://www.claudeinstitute.in/hire-from-us.html)
 
 ## Contact
 - Phone: +91 78678 48484
