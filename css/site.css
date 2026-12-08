@@ -737,3 +737,4 @@ body:has(.fab-bar){padding-bottom:0}
 .legal h2{font-size:1.25rem;margin-top:1.6em}
 .legal-date{color:var(--ink-2)}
 .legal-links{display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0 0;font-size:.88rem}
+.sitemap-grid h2{font-size:1.15rem}.sitemap-grid ul{padding-left:18px;margin:0}.sitemap-grid li{margin:6px 0}
