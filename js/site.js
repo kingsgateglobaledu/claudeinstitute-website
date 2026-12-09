@@ -136,7 +136,7 @@ window.addEventListener('pageshow', function () {
     function release() {
       if (!held) return;
       held = false; pid = null; rail.classList.remove('mq-grab');
-      resumeAt = performance.now() + 1500;
+      resumeAt = 0;
     }
     rail.addEventListener('pointerup', release);
     rail.addEventListener('pointercancel', release);
