@@ -79,3 +79,36 @@ window.addEventListener('pageshow', function () {
     });
   });
 })();
+// desktop marquee: rows glide left-to-right, pause on hover/focus
+(function () {
+  var rails = document.querySelectorAll('.marquee');
+  if (!rails.length) return;
+  if (!window.matchMedia('(min-width: 900px)').matches) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  function hideClone(n) {
+    n.setAttribute('aria-hidden', 'true');
+    n.querySelectorAll('a,button,[tabindex]').forEach(function (x) { x.setAttribute('tabindex', '-1'); });
+    if (n.matches('a')) n.setAttribute('tabindex', '-1');
+    n.querySelectorAll('h1,h2,h3').forEach(function (h) {
+      var d = document.createElement('div'); d.className = h.className + ' mq-h ' + h.tagName.toLowerCase(); d.innerHTML = h.innerHTML; h.replaceWith(d);
+    });
+    n.querySelectorAll('[id]').forEach(function (x) { x.removeAttribute('id'); });
+  }
+  rails.forEach(function (rail) {
+    var items = Array.prototype.slice.call(rail.children);
+    var track = document.createElement('div');
+    track.className = 'mq-track';
+    items.forEach(function (it) { track.appendChild(it); });
+    rail.appendChild(track);
+    rail.classList.add('mq-on');
+    // repeat the set until it is wider than the screen, then double it for a seamless loop
+    var setW = track.scrollWidth, vw = window.innerWidth, reps = Math.max(1, Math.ceil(vw / Math.max(setW, 1)));
+    var base = Array.prototype.slice.call(track.children);
+    for (var r = 1; r < reps * 2; r++) {
+      base.forEach(function (it) { var c = it.cloneNode(true); hideClone(c); track.appendChild(c); });
+    }
+    var speed = parseFloat(rail.getAttribute('data-speed') || '40'); // pixels per second
+    var dur = (track.scrollWidth / 2) / speed;
+    track.style.animationDuration = dur + 's';
+  });
+})();
