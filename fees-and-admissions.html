@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#1f7a5b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="css/site.css?v=18d33094">
+<link rel="stylesheet" href="css/site.css?v=27ffb616">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Claude Institute">
 <meta property="og:locale" content="en_IN">
@@ -61,6 +61,7 @@
       <li><a href="blog.html">Blog</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="contact.html">Contact</a></li>
+      <li><a href="pay.html">Pay Now</a></li>
     </ul>
     <div class="nav-right">
       <details class="allc">
@@ -82,6 +83,7 @@
         <li><a href="blog.html">Blog</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
+        <li><a href="pay.html">Pay Now</a></li>
         </ul>
       </details>
     </div>
@@ -132,6 +134,28 @@
     </ul>
   </div>
 </section>
+<section class="alt" id="pay" aria-labelledby="payh"><div class="wrap pay-grid">
+  <div><span class="eyebrow">Already enrolled or ready to join?</span><h2 id="payh">Pay your fees online</h2>
+  <p>Pay your registration fee, course fee or EMI instalment securely with UPI, cards, net banking or wallets. You'll get an email receipt straight away.</p>
+  <p class="fine-note">Your counsellor will confirm the amount for your batch. Payments are covered by our <a href="refund-policy.html">refund policy</a>.</p></div>
+  <div class="pay-box" id="pay-now">
+  <div class="pay-head"><p class="pay-t">Pay now</p><p class="pay-s"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Secure payment by Razorpay</p></div>
+  <form class="pay-form" id="pay-form-fees" action="pay-order.php" method="post" novalidate>
+    <input type="text" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+    <label>Full name<input name="name" autocomplete="name" required maxlength="80"></label>
+    <div class="lf-row"><label>Mobile number<input name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile" required></label>
+    <label>Email<input name="email" type="email" autocomplete="email" required></label></div>
+    <div class="lf-row"><label>Payment for<select name="purpose" required><option value="">Choose…</option><option>Registration fee</option><option>Course fee</option><option>EMI / instalment</option><option>Other</option></select></label>
+    <label>Amount (₹)<input name="amount" type="number" inputmode="numeric" min="1" max="500000" step="1" placeholder="e.g. 5000" required></label></div>
+    <label class="lf-consent"><input type="checkbox" name="consent" value="yes" required><span>I agree to the <a href="terms-and-conditions.html">terms and conditions</a> and <a href="refund-policy.html">refund policy</a>.</span></label>
+    <p class="pay-err" role="alert" hidden></p>
+    <button class="btn btn-block pay-btn" type="submit"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Pay now</button>
+    <p class="pay-note">UPI, cards, net banking, wallets and EMI. Not sure of the amount? Call <a href="tel:+917867848484">+91 78678 48484</a>.</p>
+  </form>
+</div>
+</div></section>
+<script src="https://checkout.razorpay.com/v1/checkout.js" defer></script>
+<script src="js/pay.js?v=3d8f0174" defer></script>
 <section id="faq" class="faq" aria-labelledby="faq-h">
   <div class="wrap prose">
     <h2 id="faq-h">Fees and admissions FAQ</h2>
@@ -231,6 +255,7 @@
         <ul>
           <li><a href="digital-marketing-course.html">Digital Marketing Course</a></li>
           <li><a href="fees-and-admissions.html">Fees and admissions</a></li>
+          <li><a href="pay.html">Pay fees online</a></li>
           <li><a href="seo-course.html">SEO course</a></li>
           <li><a href="ai-search-geo-course.html">AI search (GEO)</a></li>
           <li><a href="google-ads-course.html">Google Ads course</a></li>
