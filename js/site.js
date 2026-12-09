@@ -106,7 +106,8 @@ window.addEventListener('pageshow', function () {
     for (var r = 1; r < reps * 2; r++) {
       base.forEach(function (it) { var c = it.cloneNode(true); hideClone(c); track.appendChild(c); });
     }
-    var speed = parseFloat(rail.getAttribute('data-speed') || '40'); // pixels per second
+    var phone = window.matchMedia('(max-width: 899px)').matches;
+    var speed = parseFloat((phone && rail.getAttribute('data-speed-m')) || rail.getAttribute('data-speed') || '40'); // pixels per second
     var dur = (track.scrollWidth / 2) / speed;
     track.style.animationDuration = dur + 's';
     // touch screens: pause while touched, resume shortly after
