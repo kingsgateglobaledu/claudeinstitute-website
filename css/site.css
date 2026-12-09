@@ -1011,3 +1011,8 @@ body:has(.fab-bar){padding-bottom:0}
  .rv{width:280px}
  .mq-track>*{margin-right:12px}
 }
+/* JS-driven rows: hold and slide */
+.mq-track.mq-js{animation:none!important;will-change:transform}
+.marquee.mq-on{touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.marquee.mq-grab{cursor:grabbing}
+.marquee.mq-on img{-webkit-user-drag:none;pointer-events:none}

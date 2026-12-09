@@ -79,11 +79,11 @@ window.addEventListener('pageshow', function () {
     });
   });
 })();
-// desktop marquee: rows glide left-to-right, pause on hover/focus
+// moving rows: glide left-to-right; press, hold and slide to browse (phone and mouse)
 (function () {
   var rails = document.querySelectorAll('.marquee');
   if (!rails.length) return;
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function hideClone(n) {
     n.setAttribute('aria-hidden', 'true');
     n.querySelectorAll('a,button,[tabindex]').forEach(function (x) { x.setAttribute('tabindex', '-1'); });
@@ -96,23 +96,52 @@ window.addEventListener('pageshow', function () {
   rails.forEach(function (rail) {
     var items = Array.prototype.slice.call(rail.children);
     var track = document.createElement('div');
-    track.className = 'mq-track';
+    track.className = 'mq-track mq-js';
     items.forEach(function (it) { track.appendChild(it); });
     rail.appendChild(track);
     rail.classList.add('mq-on');
-    // repeat the set until it is wider than the screen, then double it for a seamless loop
     var setW = track.scrollWidth, vw = window.innerWidth, reps = Math.max(1, Math.ceil(vw / Math.max(setW, 1)));
     var base = Array.prototype.slice.call(track.children);
     for (var r = 1; r < reps * 2; r++) {
       base.forEach(function (it) { var c = it.cloneNode(true); hideClone(c); track.appendChild(c); });
     }
+    var half = track.scrollWidth / 2;
     var phone = window.matchMedia('(max-width: 899px)').matches;
-    var speed = parseFloat((phone && rail.getAttribute('data-speed-m')) || rail.getAttribute('data-speed') || '40'); // pixels per second
-    var dur = (track.scrollWidth / 2) / speed;
-    track.style.animationDuration = dur + 's';
-    // touch screens: pause while touched, resume shortly after
-    var t;
-    rail.addEventListener('touchstart', function () { clearTimeout(t); rail.classList.add('mq-paused'); }, { passive: true });
-    rail.addEventListener('touchend', function () { t = setTimeout(function () { rail.classList.remove('mq-paused'); }, 1500); }, { passive: true });
+    var speed = parseFloat((phone && rail.getAttribute('data-speed-m')) || rail.getAttribute('data-speed') || '40');
+    var x = -half, last = null, held = false, hover = false, resumeAt = 0;
+    var startX = 0, startPos = 0, moved = 0, pid = null;
+    function wrap() { while (x > 0) x -= half; while (x <= -half) x += half; }
+    function draw() { track.style.transform = 'translate3d(' + x + 'px,0,0)'; }
+    function tick(t) {
+      if (last !== null && !held && !hover && !reduce && t >= resumeAt) { x += speed * Math.min(t - last, 100) / 1000; wrap(); draw(); }
+      last = t; requestAnimationFrame(tick);
+    }
+    draw(); requestAnimationFrame(tick);
+    rail.addEventListener('mouseenter', function () { hover = true; });
+    rail.addEventListener('mouseleave', function () { hover = false; });
+    rail.addEventListener('focusin', function () { hover = true; });
+    rail.addEventListener('focusout', function () { hover = false; });
+    rail.addEventListener('pointerdown', function (ev) {
+      if (ev.pointerType === 'mouse' && ev.button !== 0) return;
+      held = true; pid = ev.pointerId; startX = ev.clientX; startPos = x; moved = 0;
+      rail.classList.add('mq-grab');
+    });
+    rail.addEventListener('pointermove', function (ev) {
+      if (!held || ev.pointerId !== pid) return;
+      var dx = ev.clientX - startX;
+      moved = Math.max(moved, Math.abs(dx));
+      if (moved > 6 && !rail.hasPointerCapture(pid)) { try { rail.setPointerCapture(pid); } catch (e) {} }
+      x = startPos + dx; wrap(); draw();
+    });
+    function release() {
+      if (!held) return;
+      held = false; pid = null; rail.classList.remove('mq-grab');
+      resumeAt = performance.now() + 1500;
+    }
+    rail.addEventListener('pointerup', release);
+    rail.addEventListener('pointercancel', release);
+    // a drag should not count as a tap on a card
+    rail.addEventListener('click', function (ev) { if (moved > 6) { ev.preventDefault(); ev.stopPropagation(); moved = 0; } }, true);
+    rail.addEventListener('dragstart', function (ev) { ev.preventDefault(); });
   });
 })();
