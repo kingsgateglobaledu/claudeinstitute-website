@@ -3,6 +3,44 @@ AddType application/xml .xml
 AddType text/plain .txt
 AddDefaultCharset UTF-8
 
+# Custom 404 page
+ErrorDocument 404 /404.html
+
+# One canonical host: send claudeinstitute.in to www.claudeinstitute.in
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^claudeinstitute\.in$ [NC]
+RewriteRule ^(.*)$ https://www.claudeinstitute.in/$1 [R=301,L]
+# /index.html -> /
+RewriteCond %{THE_REQUEST} \s/index\.html[\s?] [NC]
+RewriteRule ^index\.html$ https://www.claudeinstitute.in/ [R=301,L]
+</IfModule>
+
+# Compression
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript application/json application/xml text/plain image/svg+xml
+</IfModule>
+
+# Browser caching (CSS/JS links carry a version, so they can be cached for a long time)
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType text/html "access plus 0 seconds"
+ExpiresByType text/css "access plus 1 year"
+ExpiresByType application/javascript "access plus 1 year"
+ExpiresByType text/javascript "access plus 1 year"
+ExpiresByType image/webp "access plus 1 month"
+ExpiresByType image/png "access plus 1 month"
+ExpiresByType image/svg+xml "access plus 1 month"
+ExpiresByType application/pdf "access plus 1 week"
+</IfModule>
+
+# Basic security headers
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
 # Gallery page removed: send visitors to the homepage
 Redirect 301 /gallery.html https://www.claudeinstitute.in/
 Redirect 301 /data-analytics-course.html https://www.claudeinstitute.in/digital-marketing-course.html

@@ -979,3 +979,8 @@ body:has(.fab-bar){padding-bottom:0}
 @media (min-width:900px){
  .np-rail,.topic-rail,.jt-rail{max-width:var(--max);padding-left:22px;padding-right:22px}
 }
+.mc-body .mc-h{margin:0 0 4px;font-size:.95rem}
+.nf{padding:60px 0 70px;text-align:center}
+.nf h1{font-size:clamp(2rem,5vw,3rem);margin:.3em 0}
+.nf-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}
+.nf .lead{margin-left:auto;margin-right:auto;max-width:640px}
