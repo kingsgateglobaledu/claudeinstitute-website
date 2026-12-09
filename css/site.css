@@ -984,3 +984,30 @@ body:has(.fab-bar){padding-bottom:0}
 .nf h1{font-size:clamp(2rem,5vw,3rem);margin:.3em 0}
 .nf-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}
 .nf .lead{margin-left:auto;margin-right:auto;max-width:640px}
+
+/* ===== moving rows on all screen sizes ===== */
+.marquee.mq-on{overflow:hidden;scroll-snap-type:none;padding-left:0;padding-right:0;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 5%,#000 95%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 5%,#000 95%,transparent 100%)}
+.mq-track{display:flex;gap:0;width:max-content;animation:mq-ltr 60s linear infinite;will-change:transform}
+.mq-track>*{margin-right:16px;flex:0 0 auto}
+.marquee.mq-on:hover .mq-track,.marquee.mq-on:focus-within .mq-track,.marquee.mq-paused .mq-track{animation-play-state:paused}
+.mq-h.h1,.mq-h.h2{font-weight:700;line-height:1.15;font-size:clamp(1.5rem,6vw,2rem);margin:0}
+.hc-green .mq-h span{color:var(--gold)}
+@media (max-width:899px){
+ .hc{width:300px;height:380px;min-height:0;padding:22px 20px;gap:10px}
+ .hc h1,.hc h2,.hc .mq-h{font-size:1.45rem}
+ .hc > *{position:relative;z-index:1}
+ .hc-art{position:absolute!important;z-index:0!important;width:46%;max-width:150px;right:-8px;bottom:-6px}
+ .hc-green p{font-size:.92rem}
+ .hc-light>p{font-size:.9rem}
+ .hc-stats div{padding:8px 10px}
+ .hc-stats strong{font-size:1.1rem}
+ .hc-stats span{font-size:.72rem}
+ .hc-ai{width:88%;padding:18px 14px}
+ .hc-ai strong{font-size:1.25rem}
+ .ai-card{width:240px}
+ .ai-top{min-height:115px}
+ .car{width:200px}
+ .tool-chip{height:46px;padding:0 16px;font-size:.92rem}
+ .rv{width:280px}
+ .mq-track>*{margin-right:12px}
+}

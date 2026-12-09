@@ -83,7 +83,6 @@ window.addEventListener('pageshow', function () {
 (function () {
   var rails = document.querySelectorAll('.marquee');
   if (!rails.length) return;
-  if (!window.matchMedia('(min-width: 900px)').matches) return;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   function hideClone(n) {
     n.setAttribute('aria-hidden', 'true');
@@ -110,5 +109,9 @@ window.addEventListener('pageshow', function () {
     var speed = parseFloat(rail.getAttribute('data-speed') || '40'); // pixels per second
     var dur = (track.scrollWidth / 2) / speed;
     track.style.animationDuration = dur + 's';
+    // touch screens: pause while touched, resume shortly after
+    var t;
+    rail.addEventListener('touchstart', function () { clearTimeout(t); rail.classList.add('mq-paused'); }, { passive: true });
+    rail.addEventListener('touchend', function () { t = setTimeout(function () { rail.classList.remove('mq-paused'); }, 1500); }, { passive: true });
   });
 })();
