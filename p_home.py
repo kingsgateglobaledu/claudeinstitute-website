@@ -57,7 +57,7 @@ def chip_link(t, h):
 def build():
     # 1. hero carousel ------------------------------------------------------
     hero = f'''<section class="hp-hero" aria-label="Highlights">
-  <div class="hp-rail hp-hero-rail marquee" data-speed="9">
+  <div class="hp-rail hp-hero-rail marquee" data-speed="9" data-speed-m="5">
     <article class="hc hc-green">
       <h1>Start, switch or grow your career in <span>digital marketing</span></h1>
       <p>Live, project-based training with Gen AI. Live online classes and our Delhi NCR centre.</p>
@@ -110,7 +110,7 @@ def build():
              ("Canva", "#00c4cc"), ("CapCut", "#111111"), ("ChatGPT", "#10a37f"), ("Gemini", "#8e75ff"), ("Claude", "#d97757"), ("Mailchimp", "#ffe01b")]
     toolrow = f'''<section class="hp-sec hp-tight" aria-labelledby="tl-h">
   <div class="wrap"><h2 id="tl-h" class="hp-h">Master 30+ tools that marketers use every day</h2></div>
-  <div class="hp-rail chip-rail marquee" data-speed="15">{"".join(f'<span class="tool-chip">{logo_or_dot(t, c)}{e(t)}</span>' for t, c in tools)}</div>
+  <div class="hp-rail chip-rail marquee" data-speed="15" data-speed-m="8">{"".join(f'<span class="tool-chip">{logo_or_dot(t, c)}{e(t)}</span>' for t, c in tools)}</div>
   <div class="wrap"><p class="hp-note">Tool names are trademarks of their owners. Claude Institute is not affiliated with these companies.</p></div>
 </section>'''
 
@@ -125,7 +125,7 @@ def build():
       <span class="ai-body"><strong>{e(t)}</strong><span>{e(d)}</span><span class="ai-meta">Part of the 6-month course</span></span></a>''' for t, d, tags, h in ai)
     aiser = f'''<section class="hp-dark" id="ai-series" aria-labelledby="ai-h">
   <div class="wrap"><h2 id="ai-h" class="hp-h"><a href="{DM}#curriculum">Introducing the AI Marketing Series {IC["arrow"]}</a></h2><p class="hp-sub">Build the AI skills every marketing role now needs.</p></div>
-  <div class="hp-rail ai-rail marquee" data-speed="12">{aicards}</div>
+  <div class="hp-rail ai-rail marquee" data-speed="12" data-speed-m="6">{aicards}</div>
 </section>'''
 
     # 5. two tiles + topics --------------------------------------------------
@@ -182,7 +182,7 @@ def build():
                ("laptop", "#178a73", "Freelance Marketer", "Serves clients on their own terms.", "start-freelancing-in-digital-marketing.html")]
     car = f'''<section class="hp-sec" aria-labelledby="ec-h">
   <div class="wrap"><div class="hp-hrow"><h2 id="ec-h" class="hp-h">Explore careers</h2><a class="hp-arrow" href="{DM}#placements" aria-label="See placements">{IC["arrow"]}</a></div></div>
-  <div class="hp-rail car-rail marquee" data-speed="12">{"".join(f'<a class="car" href="{h}"><span class="car-art" style="--c:{c}"><span class="car-arc"></span><span class="car-ic">{IC[ic]}</span></span><strong>{e(t)}</strong><span>{e(d)}</span></a>' for ic, c, t, d, h in careers)}</div>
+  <div class="hp-rail car-rail marquee" data-speed="12" data-speed-m="6">{"".join(f'<a class="car" href="{h}"><span class="car-art" style="--c:{c}"><span class="car-arc"></span><span class="car-ic">{IC[ic]}</span></span><strong>{e(t)}</strong><span>{e(d)}</span></a>' for ic, c, t, d, h in careers)}</div>
 </section>'''
 
     # 9. outcome stat -------------------------------------------------------
@@ -216,7 +216,7 @@ def build():
     <div class="why-grid">{"".join(f'<div class="why"><span class="why-ic">{IC[ic]}</span><h3>{e(t)}</h3><p>{e(d)}</p></div>' for ic, t, d in why)}</div>
     <h3 class="hp-h3">What learners say about our parent company, Kingsgate Global Education</h3>
   </div>
-  <div class="hp-rail rv-rail marquee" data-speed="10">{"".join(f'<figure class="rv"><figcaption><span class="rv-av">{n[0]}</span><span><strong>{e(n)}</strong><span>{e(w)}</span></span></figcaption><blockquote>“{e(q)}”</blockquote></figure>' for n, w, q in reviews)}</div>
+  <div class="hp-rail rv-rail marquee" data-speed="10" data-speed-m="5">{"".join(f'<figure class="rv"><figcaption><span class="rv-av">{n[0]}</span><span><strong>{e(n)}</strong><span>{e(w)}</span></span></figcaption><blockquote>“{e(q)}”</blockquote></figure>' for n, w, q in reviews)}</div>
   <div class="wrap"><p class="hp-note">Reviews and ratings are for Kingsgate Global Education, as published on <a href="https://kgate.co/">kgate.co</a>: 4.6 on Google, 4.9 on Facebook and 4.7 on Trustpilot.</p></div>
 </section>'''
 
