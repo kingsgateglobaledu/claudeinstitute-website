@@ -65,3 +65,17 @@ window.addEventListener('pageshow', function () {
   }, { rootMargin: '-45% 0px -50% 0px' });
   Object.keys(map).forEach(function (id) { var s = document.getElementById(id); if (s) io.observe(s); });
 })();
+// homepage career-track tabs
+(function () {
+  var tabs = document.querySelectorAll('.jt-tab');
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      tabs.forEach(function (x) {
+        var on = x === t;
+        x.setAttribute('aria-selected', on ? 'true' : 'false');
+        var p = document.getElementById(x.getAttribute('data-tab'));
+        if (p) p.hidden = !on;
+      });
+    });
+  });
+})();
