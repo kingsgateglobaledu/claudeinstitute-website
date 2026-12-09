@@ -925,3 +925,4 @@ body:has(.fab-bar){padding-bottom:0}
 .table-scroll th{background:var(--teal-soft)}
 @media(max-width:980px){.art-grid{grid-template-columns:minmax(0,1fr)}.side-card{position:static}.rel-grid,.bl-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.rel-grid,.bl-grid{grid-template-columns:minmax(0,1fr)}}
+.tool-logo{height:22px;width:auto;display:block}
