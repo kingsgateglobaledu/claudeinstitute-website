@@ -20,6 +20,7 @@ NAV = [
     ("blog.html", "Blog"),
     ("about.html", "About"),
     ("contact.html", "Contact"),
+    ("pay.html", "Pay Now"),
 ]
 
 
@@ -151,6 +152,7 @@ def footer():
         <ul>
           <li><a href="digital-marketing-course.html">Digital Marketing Course</a></li>
           <li><a href="fees-and-admissions.html">Fees and admissions</a></li>
+          <li><a href="pay.html">Pay fees online</a></li>
           <li><a href="seo-course.html">SEO course</a></li>
           <li><a href="ai-search-geo-course.html">AI search (GEO)</a></li>
           <li><a href="google-ads-course.html">Google Ads course</a></li>

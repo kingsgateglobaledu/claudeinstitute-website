@@ -281,7 +281,7 @@ def build():
   <div class="wrap fee-grid">
     <div class="fee-card"><p class="fee-name">Advanced Digital Marketing Programme</p><p class="fee-price">Fee on request</p>
       <ul>{"".join(f"<li>{IC['check']}{e(x)}</li>" for x in ["Claude Institute Advanced Digital Marketing certificate","6 months of live training","Recordings of every class","Google, HubSpot and Meta certification prep","AI-integrated curriculum: GEO and AI tools","Placement assistance with 100+ recruitment partners","Mock interviews and LinkedIn profile optimisation","Portfolio building on 6 projects with mentor feedback"])}</ul>
-      <a class="btn btn-white btn-block" href="#lead-hero" data-lead="brochure" data-course="dm">Get fee details {IC["arrow"]}</a></div>
+      <a class="btn btn-white btn-block" href="#lead-hero" data-lead="brochure" data-course="dm">Get fee details {IC["arrow"]}</a><a class="btn btn-gold btn-block" style="margin-top:10px" href="pay.html">Pay now {IC["arrow"]}</a></div>
     <div class="specs"><div class="specs-h"><h3>Programme specs</h3><span>{IC["gem"]}</span></div>
       <dl><dt>Format</dt><dd>Live classes + recordings + live projects</dd><dt>Duration</dt><dd>6 months</dd>
       <dt>Tools taught</dt><dd>SEO, Google Ads, Meta Ads, analytics, content and AI</dd><dt>Career support</dt><dd>Expert mentorship and placement assistance</dd>

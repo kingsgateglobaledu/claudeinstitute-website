@@ -128,7 +128,7 @@ def fees():
     </ul>
   </div>
 </section>
-''' + faq_block(faq, title="Fees and admissions FAQ") + cta("Get the fee details for your batch", "Call or email us and we'll share the current fee, any instalment options and upcoming batch dates.")
+''' + __import__("p_pay").fees_pay_section() + faq_block(faq, title="Fees and admissions FAQ") + cta("Get the fee details for your batch", "Call or email us and we'll share the current fee, any instalment options and upcoming batch dates.")
     return PATH, page(PATH, "Course Fees and Admission Process | Claude Institute",
                       "Fees, programme options and admission steps for Claude Institute's digital marketing courses. Talk to a counsellor for current fees.",
                       CR, [], body, current=PATH)
