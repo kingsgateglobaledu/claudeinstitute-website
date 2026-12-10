@@ -167,6 +167,7 @@ def footer():
           <li><a href="digital-marketing-course-in-delhi.html">Delhi</a></li>
           <li><a href="digital-marketing-course-in-noida.html">Noida</a></li>
           <li><a href="digital-marketing-course-in-gurgaon.html">Gurgaon</a></li>
+          <li><a href="digital-marketing-course-in-delhi.html#areas">All areas we serve</a></li>
         </ul>
       </div>
       <div>

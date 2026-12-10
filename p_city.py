@@ -93,7 +93,7 @@ def city_page(key):
     </div>
   </div>
 </section>
-''' + faq_block(c["faq"], title=f"FAQ for {'online learners' if key == 'india' else c['name'] + ' learners'}") + f'''<section aria-label="Other locations"><div class="wrap"><p class="fine-note">Also see: {others}</p></div></section>
+''' + __import__('p_areas').areas_block(key) + faq_block(c["faq"], title=f"FAQ for {'online learners' if key == 'india' else c['name'] + ' learners'}") + f'''<section aria-label="Other locations"><div class="wrap"><p class="fine-note">Also see: {others}</p></div></section>
 ''' + cta(f"Start your digital marketing course{'' if key == 'india' else ' in ' + c['name']}", "Book a free counselling call for the syllabus walkthrough, fees and the next batch dates.")
     schema = [{"@type": "WebPage", "url": BASE + PATH, "name": c["h1"],
                "about": {"@id": BASE + "digital-marketing-course.html#course"}, "publisher": ORG}]

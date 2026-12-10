@@ -224,6 +224,7 @@ def sitemap_page():
         ("Course", [("digital-marketing-course.html", "Digital Marketing Course with Gen AI"), ("fees-and-admissions.html", "Fees and admissions")]),
         ("Locations", [("digital-marketing-course-in-delhi.html", "Digital marketing course in Delhi"),
                        ("digital-marketing-course-in-noida.html", "Digital marketing course in Noida"), ("digital-marketing-course-in-gurgaon.html", "Digital marketing course in Gurgaon")]),
+        ("Areas we serve", [(f"digital-marketing-course-in-{k}.html", f"Digital marketing course in {v['name']}") for k, v in __import__("p_areas").AREAS.items()]),
         ("Skills", [(d["path"], d["h1"]) for d in __import__("content_data").TOPICS]),
         ("Blog and career guides", [("blog.html", "All articles and guides")] + [(d["path"], d["h1"]) for d in __import__("content_data").CAREERS + __import__("content_data").BLOG]),
         ("Policies", [("privacy.html", "Privacy policy"), ("terms-and-conditions.html", "Terms and conditions"), ("refund-policy.html", "Refund policy"), ("disclaimer.html", "Disclaimer")]),

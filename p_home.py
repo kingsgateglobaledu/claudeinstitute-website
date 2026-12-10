@@ -12,7 +12,8 @@ ORG = {
                      "areaServed": "IN", "availableLanguage": ["English"]},
     "sameAs": ["https://www.instagram.com/claude.institute/", "https://www.facebook.com/claude.institute"],
     "parentOrganization": {"@type": "Organization", "@id": "https://kgate.co/#org", "name": "Kingsgate Global Education", "url": "https://kgate.co/"},
-    "areaServed": {"@type": "Country", "name": "India"},
+    "areaServed": [{"@type": "AdministrativeArea", "name": "Delhi NCR"}, {"@type": "City", "name": "New Delhi"},
+                   {"@type": "City", "name": "Noida"}, {"@type": "City", "name": "Greater Noida"}, {"@type": "City", "name": "Gurugram", "alternateName": "Gurgaon"}],
     "knowsAbout": ["Digital marketing", "Search engine optimisation", "Generative engine optimisation", "Google Ads", "Meta Ads",
                    "Social media marketing", "Content marketing", "Email marketing", "Google Analytics 4", "AI tools for marketing"],
 }

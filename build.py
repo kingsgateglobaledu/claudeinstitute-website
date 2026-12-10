@@ -1,11 +1,11 @@
 import sys, re
 sys.path.insert(0, "/home/claude/build")
 from common import *
-import p_dm, p_other, p_city, p_misc, p_legal, p_content, p_pay
+import p_dm, p_other, p_city, p_misc, p_legal, p_content, p_pay, p_areas
 OUT = "/home/claude/site/"
 written = []
 open(OUT + p_dm.PATH, "w").write(p_dm.build()); written.append(p_dm.PATH)
-for f in p_other.PAGES + p_city.PAGES + p_misc.PAGES + p_content.PAGES + p_pay.PAGES + p_legal.PAGES:
+for f in p_other.PAGES + p_city.PAGES + p_areas.PAGES + p_misc.PAGES + p_content.PAGES + p_pay.PAGES + p_legal.PAGES:
     path, html_ = f(); open(OUT + path, "w").write(html_); written.append(path)
 
 # homepage (Coursera-style layout)
