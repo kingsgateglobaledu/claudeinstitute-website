@@ -1039,3 +1039,8 @@ body:has(.fab-bar){padding-bottom:0}
 .pay-cta p{margin:0;color:var(--ink-2)}
 @media(max-width:860px){.pay-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.pay-form .lf-row{grid-template-columns:1fr}}
+.area-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
+.area-facts div{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:16px;text-align:center}
+.area-facts strong{display:block;font-size:1.5rem;color:var(--teal)}
+.area-facts span{font-size:.85rem;color:var(--ink-2)}
+@media(max-width:640px){.area-facts{grid-template-columns:1fr 1fr}}
