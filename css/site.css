@@ -1044,3 +1044,5 @@ body:has(.fab-bar){padding-bottom:0}
 .area-facts strong{display:block;font-size:1.5rem;color:var(--teal)}
 .area-facts span{font-size:.85rem;color:var(--ink-2)}
 @media(max-width:640px){.area-facts{grid-template-columns:1fr 1fr}}
+.learn-box{margin-top:28px;background:var(--teal-soft);border-left:5px solid var(--teal);border-radius:14px;padding:16px 18px}
+.learn-box p{margin:0}
