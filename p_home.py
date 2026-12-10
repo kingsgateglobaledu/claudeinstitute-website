@@ -11,6 +11,9 @@ ORG = {
     "contactPoint": {"@type": "ContactPoint", "contactType": "admissions", "telephone": "+917867848484", "email": EMAIL,
                      "areaServed": "IN", "availableLanguage": ["English"]},
     "sameAs": ["https://www.instagram.com/claude.institute/", "https://www.facebook.com/claude.institute"],
+    "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Digital marketing courses",
+                        "itemListElement": [{"@type": "Offer", "itemOffered": {"@id": BASE + DM + "#course"}}]},
+    "alternateName": ["Claude Institute Delhi", "Claude Institute of Digital Marketing"],
     "parentOrganization": {"@type": "Organization", "@id": "https://kgate.co/#org", "name": "Kingsgate Global Education", "url": "https://kgate.co/"},
     "areaServed": [{"@type": "AdministrativeArea", "name": "Delhi NCR"}, {"@type": "City", "name": "New Delhi"},
                    {"@type": "City", "name": "Noida"}, {"@type": "City", "name": "Greater Noida"}, {"@type": "City", "name": "Gurugram", "alternateName": "Gurgaon"}],
@@ -20,6 +23,9 @@ ORG = {
 SITE = {"@type": "WebSite", "@id": BASE + "#website", "url": BASE, "name": "Claude Institute", "inLanguage": "en-IN",
         "publisher": {"@id": BASE + "#org"}}
 COURSE = {"@type": "Course", "@id": BASE + DM + "#course", "name": "Digital Marketing Course with Gen AI", "url": BASE + DM,
+          "educationalCredentialAwarded": "Claude Institute Advanced Digital Marketing Certificate",
+          "offers": [{"@type": "Offer", "category": "Paid", "priceCurrency": "INR", "url": BASE + "fees-and-admissions.html"}],
+          "hasCourseInstance": [{"@type": "CourseInstance", "courseMode": "Online", "courseWorkload": "P6M"}],
           "description": "A six-month, live, project-based digital marketing course covering SEO, GEO, Google Ads, Meta Ads, social media, content, email, e-commerce, analytics and AI tools.",
           "provider": {"@id": BASE + "#org"}}
 
@@ -225,7 +231,7 @@ def build():
     explain = f'''<section class="hp-sec hp-explain" aria-labelledby="ex-h">
   <div class="wrap prose">
     <h2 id="ex-h">What is Claude Institute?</h2>
-    <p><strong>Claude Institute is a digital marketing training institute in India, with live online classes and a centre in Delhi NCR.</strong> Its six-month Digital Marketing Course with Gen AI teaches SEO, AI search optimisation, Google and Meta Ads, social media, content, email, e-commerce, analytics and AI tools through live classes and real projects. Claude Institute is part of <a href="https://kgate.co/">Kingsgate Global Education</a>.</p>
+    <p><strong>Claude Institute is a digital marketing training institute in India, with live online classes and a centre in Delhi NCR.</strong> Its six-month <a href="{DM}">Digital Marketing Course with Gen AI</a> teaches SEO, AI search optimisation, Google and Meta Ads, social media, content, email, e-commerce, analytics and AI tools through live classes and real projects. Claude Institute is part of <a href="https://kgate.co/">Kingsgate Global Education</a>.</p>
     <details class="ex-more"><summary>What is digital marketing, and why learn it now?</summary>
       <p><strong>Digital marketing is promoting a business, product or person through online channels such as search engines, social media, email, websites and paid ads.</strong> Almost every activity can be measured, so marketers see what brings visitors, leads and sales, and improve quickly.</p>
       <p>Search is changing too. People now get answers from Google's AI Overviews and AI assistants, so our course teaches classic SEO together with AI search optimisation.</p></details>

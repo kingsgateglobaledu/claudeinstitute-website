@@ -320,6 +320,15 @@ def build():
   </div>
 </section>
 
+<section class="sec sec-alt" aria-labelledby="hub-h">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow-o">Go deeper</p><h2 id="hub-h">{h2("Explore Each Skill", "in Depth")}</h2>
+      <p>Every skill in this digital marketing course has its own guide. Start with the one you're most curious about.</p></div>
+    <div class="rel-grid">{"".join(f'<a class="rel-card" href="{h}"><span>{t}</span><span aria-hidden="true">→</span></a>' for h, t in [("seo-course.html","SEO course"),("ai-search-geo-course.html","AI search (GEO) course"),("google-ads-course.html","Google Ads and performance marketing"),("social-media-marketing-course.html","Social media marketing course"),("content-marketing-course.html","Content marketing and copywriting"),("ai-tools-for-marketers-course.html","AI tools for marketers"),("digital-marketing-course-syllabus.html","Full syllabus explained"),("become-a-digital-marketer.html","How to become a digital marketer"),("is-digital-marketing-a-good-career.html","Is digital marketing a good career?"),("digital-marketing-interview-questions.html","Interview questions and answers"),("how-to-choose-a-digital-marketing-institute.html","How to choose an institute"),("blog.html","All guides and articles")])}</div>
+    <p class="note-c">Course content last updated: December 2026.</p>
+  </div>
+</section>
+
 <section id="faq" class="sec">
   <div class="wrap">
     <div class="sec-head"><p class="eyebrow-o">Have questions?</p><h2>{h2("Frequently Asked", "Questions")}</h2><p>Clear your doubts about the curriculum, placements and certifications.</p></div>
@@ -329,12 +338,22 @@ def build():
 </section>
 <div class="fab-bar" aria-label="Quick contact"><a class="fab call" href="tel:{TEL}" aria-label="Call">{IC["phone"]}<span>Call</span></a><a class="fab wa" href="{WA}" rel="noopener" aria-label="WhatsApp">{WA_SVG}<span>WhatsApp</span></a><a class="fab chat" href="#lead-hero" data-lead="brochure" data-course="dm" aria-label="Enquire">{IC["chat"]}<span>Enquire</span></a></div>
 '''
-    course = {"@type": "Course", "@id": BASE + PATH + "#course", "name": "Advanced Digital Marketing Course with Gen AI",
+    course = {"@type": "Course", "@id": BASE + PATH + "#course", "name": "Digital Marketing Course with Gen AI",
+              "alternateName": ["Advanced Digital Marketing Course", "Digital Marketing Course in Delhi NCR"],
+              "educationalCredentialAwarded": "Claude Institute Advanced Digital Marketing Certificate",
+              "coursePrerequisites": "No prior marketing or technical experience needed",
+              "teaches": ["Search engine optimisation (SEO)", "Generative engine optimisation (GEO)", "Google Ads", "Meta Ads", "Social media marketing",
+                          "Content marketing and copywriting", "Email and WhatsApp marketing", "E-commerce marketing", "Google Analytics 4", "AI tools for marketing"],
+              "dateModified": "2026-12-10",
+              "offers": [{"@type": "Offer", "category": "Paid", "priceCurrency": "INR", "url": BASE + "fees-and-admissions.html", "availability": "https://schema.org/InStock"}],
               "description": "A six-month live, project-based digital marketing course covering SEO, GEO, Google Ads, Meta Ads, social media, email, e-commerce, analytics and AI tools.",
               "url": BASE + PATH, "inLanguage": "en", "educationalLevel": "Beginner", "timeRequired": "P6M",
               "provider": {"@type": "EducationalOrganization", "@id": BASE + "#org", "name": "Claude Institute", "url": BASE},
-              "hasCourseInstance": [{"@type": "CourseInstance", "courseMode": "Online", "courseWorkload": "P6M"},
-                                    {"@type": "CourseInstance", "courseMode": "Blended", "location": {"@type": "Place", "name": "Claude Institute, Delhi NCR"}}],
+              "hasCourseInstance": [{"@type": "CourseInstance", "name": "Weekday batch", "courseMode": "Online", "courseWorkload": "P6M", "instructor": {"@id": BASE + "#org"},
+                                     "courseSchedule": {"@type": "Schedule", "repeatFrequency": "P1W", "duration": "P6M"}},
+                                    {"@type": "CourseInstance", "name": "Weekend batch", "courseMode": "Online", "courseWorkload": "P6M", "instructor": {"@id": BASE + "#org"},
+                                     "courseSchedule": {"@type": "Schedule", "repeatFrequency": "P1W", "duration": "P6M", "byDay": ["https://schema.org/Saturday", "https://schema.org/Sunday"]}},
+                                    {"@type": "CourseInstance", "name": "Delhi NCR centre support", "courseMode": "Blended", "location": {"@type": "Place", "name": "Claude Institute, Delhi NCR"}}],
               "syllabusSections": [{"@type": "Syllabus", "name": x[1], "description": x[2]} for x in DM_MODULES]}
     return page(PATH, "Digital Marketing Course with Gen AI (6 Months) | Delhi NCR",
                 f"Six-month digital marketing course with Gen AI: {total} modules, 6 live projects, 95% placement record and 100+ recruitment partners.",

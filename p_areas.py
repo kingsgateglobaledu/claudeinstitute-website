@@ -158,6 +158,7 @@ def area_page(key):
 <section><div class="wrap prose">
   <h2>What you will learn</h2>
   <p>24 modules over six months: digital marketing foundations, websites and design, <a href="seo-course.html">SEO</a> and <a href="ai-search-geo-course.html">AI search (GEO)</a>, <a href="google-ads-course.html">Google Ads and YouTube</a>, Meta Ads, <a href="social-media-marketing-course.html">social media and Reels</a>, <a href="content-marketing-course.html">content</a>, email and WhatsApp, funnels, e-commerce, GA4 analytics, <a href="ai-tools-for-marketers-course.html">AI tools</a>, freelancing and a capstone project. <a href="{DM}#curriculum">See the full syllabus →</a></p>
+  <p>The same <a href="{DM}">Digital Marketing Course with Gen AI</a> is offered to learners across Delhi NCR by <a href="/">Claude Institute</a>, a Kingsgate Global Education company.</p>
 </div></section>
 ''' + faq_block(a["faq"], title=f"Questions from {name} learners") + f'''<section aria-label="Nearby areas"><div class="wrap"><p class="fine-note">More in {e(cname)}: <a href="{cpath}">{e(cname)}</a>{(" · " + siblings) if siblings else ""}</p></div></section>
 '''

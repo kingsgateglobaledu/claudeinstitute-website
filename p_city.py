@@ -86,6 +86,7 @@ def city_page(key):
       <h2 id="learn-h">What you will learn</h2>
       <p>The course covers 24 modules across six months: websites and design, SEO and AI search, Google Ads and YouTube, Meta Ads, social media and Reels, email and WhatsApp marketing, funnels and conversion, e-commerce, GA4 and Looker Studio, AI tools and a final capstone project.</p>
       <p><a href="digital-marketing-course.html#curriculum">View the month-by-month syllabus →</a></p>
+      <p>Read the full details of the <a href="digital-marketing-course.html">Digital Marketing Course with Gen AI</a>, or learn more about <a href="/">Claude Institute</a>.</p>
     </div>
     <div class="prose">
       <h2>{e(c["extra_h"])}</h2>

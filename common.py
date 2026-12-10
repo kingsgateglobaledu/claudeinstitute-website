@@ -150,7 +150,7 @@ def footer():
       <div>
         <h3>Courses</h3>
         <ul>
-          <li><a href="digital-marketing-course.html">Digital Marketing Course</a></li>
+          <li><a href="digital-marketing-course.html">Digital Marketing Course in Delhi NCR</a></li>
           <li><a href="fees-and-admissions.html">Fees and admissions</a></li>
           <li><a href="pay.html">Pay fees online</a></li>
           <li><a href="seo-course.html">SEO course</a></li>

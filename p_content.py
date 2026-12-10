@@ -32,7 +32,7 @@ def render(d, kind):
       <p class="side-k">Learn this live</p>
       <p class="side-t">Digital Marketing Course with Gen AI</p>
       <ul><li>6 months · 24 modules</li><li>6 live projects</li><li>95% placement record</li><li>Online and Delhi NCR</li></ul>
-      <a class="btn btn-block" href="{DM}">View the course</a>
+      <a class="btn btn-block" href="{DM}">View the digital marketing course</a>
       <a class="btn btn-gold btn-block" href="#enquire" data-lead="counselling">Book free counselling</a>
     </aside>'''
     body = f'''<section class="art-hero">
@@ -48,6 +48,7 @@ def render(d, kind):
     <article class="prose">
       {toc(d["sections"])}
       {secs}
+      <div class="learn-box"><p><strong>Learn this hands-on.</strong> These skills are taught live in our <a href="{DM}">Digital Marketing Course with Gen AI</a>, a six-month programme with 24 modules and six real projects. <a href="/">Claude Institute</a> trains learners in Delhi, Noida and Gurgaon through live online classes and our Delhi NCR centre.</p></div>
     </article>
     {course_box}
   </div>
