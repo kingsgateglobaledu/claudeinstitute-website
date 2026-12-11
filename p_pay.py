@@ -68,7 +68,7 @@ def pay_success():
   <p class="lead">We've emailed you a receipt. Your payment ID is <strong id="pay-ref">shown in your email</strong>. Please keep it for your records.</p>
   <div class="nf-links"><a class="btn" href="/">Back to the homepage</a><a class="btn ghost" href="digital-marketing-course.html">View the course</a><a class="btn ghost" href="contact.html">Contact us</a></div>
 </div></section>
-<script>(function(){{var r=new URLSearchParams(location.search).get('ref');if(r&&/^pay_[A-Za-z0-9]+$/.test(r)){{document.getElementById('pay-ref').textContent=r;}}}})();</script>
+<script>window.dataLayer=window.dataLayer||[];(function(){{var r=new URLSearchParams(location.search).get('ref');if(r&&/^pay_[A-Za-z0-9]+$/.test(r)){{document.getElementById('pay-ref').textContent=r;dataLayer.push({{event:'purchase',transaction_id:r,currency:'INR'}});}}}})();</script>
 '''
     html_ = page(PATH, "Payment Successful | Claude Institute", "Your payment to Claude Institute was successful. A receipt has been emailed to you with your payment ID.", None, [], body)
     return PATH, html_.replace('<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex, follow">')
