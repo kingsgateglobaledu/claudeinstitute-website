@@ -145,3 +145,15 @@ window.addEventListener('pageshow', function () {
     rail.addEventListener('dragstart', function (ev) { ev.preventDefault(); });
   });
 })();
+// Tag Manager events: call and WhatsApp clicks
+(function () {
+  window.dataLayer = window.dataLayer || [];
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('a[href]');
+    if (!a) return;
+    var h = a.getAttribute('href') || '';
+    if (h.indexOf('tel:') === 0) dataLayer.push({ event: 'click_call', link_url: h, page_path: location.pathname });
+    else if (h.indexOf('wa.me') > -1 || h.indexOf('whatsapp') > -1) dataLayer.push({ event: 'click_whatsapp', link_url: h, page_path: location.pathname });
+    else if (a.hasAttribute('data-lead')) dataLayer.push({ event: 'open_enquiry_form', form_type: a.getAttribute('data-lead'), page_path: location.pathname });
+  }, true);
+})();
