@@ -6,6 +6,19 @@ CITY = {"delhi": ("Delhi", "digital-marketing-course-in-delhi.html"),
         "gurgaon": ("Gurgaon", "digital-marketing-course-in-gurgaon.html")}
 
 AREAS = {
+ "connaught-place": dict(city="delhi", name="Connaught Place", region="Central Delhi",
+  nearby="Barakhamba Road, Janpath, Kasturba Gandhi Marg, Mandi House, Gole Market and Paharganj",
+  lead="For working professionals, students and business owners around Connaught Place and Central Delhi who want a practical, AI-focused digital marketing course.",
+  answer="Claude Institute's six-month Digital Marketing Course with Gen AI serves learners around Connaught Place and Central Delhi through live classes with recordings, plus support at our Delhi NCR centre. It covers SEO, AI search (GEO), Google and Meta Ads, social media, content, email, analytics and AI tools through six real projects.",
+  local_h="Digital marketing skills for Connaught Place's offices and businesses",
+  local="Connaught Place is one of Delhi's main business districts, with corporate offices, startups, agencies, co-working spaces, restaurants and retail brands, and it is easy to reach through the Rajiv Chowk metro interchange. Professionals working here often upskill in performance marketing, analytics and AI tools, while the area's many brands and agencies hire people who can run campaigns and show results.",
+  best_h="How to choose the best digital marketing course near Connaught Place",
+  best=["Live classes with recordings, so you can learn around office hours", "Real projects on Google Ads, Meta Ads, GA4 and Search Console", "An up-to-date syllabus that covers AI tools and AI search (GEO)", "Weekend batches for working professionals", "Clear placement support and honest figures, not job guarantees", "A free counselling call or demo before you pay"],
+  who=["Working professionals in Central Delhi offices", "Agency and startup employees filling skill gaps", "Students and graduates from Central Delhi", "Business owners and retailers in and around CP"],
+  faq=[("Which is the best digital marketing course near Connaught Place?", "The best course for you is one with live classes, real projects on real tools, an AI-ready syllabus and honest placement support. Claude Institute's six-month Digital Marketing Course with Gen AI offers all of these, with weekend batches for working professionals."),
+       ("Can I study after office hours in Connaught Place?", "Yes. Weekday evening and weekend batches are available, and every class is recorded."),
+       ("Is the course online or at a centre?", "Classes are live online with recordings, with support at our Delhi NCR centre. Call +91 78678 48484 for directions and batch dates."),
+       ("Do you offer placement assistance?", "Yes, through 100+ recruitment partners, along with CV reviews and mock interviews.")]),
  "laxmi-nagar": dict(city="delhi", name="Laxmi Nagar", region="East Delhi",
   nearby="Preet Vihar, Nirman Vihar, Shakarpur, Mayur Vihar and Patparganj",
   lead="For students, graduates and job-seekers in Laxmi Nagar and East Delhi who want practical, job-ready digital marketing skills with AI.",
@@ -119,6 +132,15 @@ AREAS = {
 }
 
 
+def best_section(a):
+    if not a.get("best"):
+        return ""
+    return f'''<section aria-label="Choosing a course"><div class="wrap prose"><h2>{e(a["best_h"])}</h2>
+  <p>Look for these six things before you join any institute:</p><ul>{"".join(f"<li>{e(x)}</li>" for x in a["best"])}</ul>
+  <p>Read our full guide: <a href="how-to-choose-a-digital-marketing-institute.html">how to choose a digital marketing institute</a>.</p></div></section>
+'''
+
+
 def area_page(key):
     a = AREAS[key]
     cname, cpath = CITY[a["city"]]
@@ -155,7 +177,7 @@ def area_page(key):
   <div class="prose"><h2>Who this course is for</h2><ul>{"".join(f"<li>{e(w)}</li>" for w in a["who"])}</ul>
     <h3>How you attend</h3><p>Classes are live online with recordings, so you don't lose time commuting, and you can get support at our Delhi NCR centre. Call <a href="tel:{TEL}">{TEL_D}</a> for centre directions and the next batch dates.</p></div>
 </div></section>
-<section><div class="wrap prose">
+{best_section(a)}<section><div class="wrap prose">
   <h2>What you will learn</h2>
   <p>24 modules over six months: digital marketing foundations, websites and design, <a href="seo-course.html">SEO</a> and <a href="ai-search-geo-course.html">AI search (GEO)</a>, <a href="google-ads-course.html">Google Ads and YouTube</a>, Meta Ads, <a href="social-media-marketing-course.html">social media and Reels</a>, <a href="content-marketing-course.html">content</a>, email and WhatsApp, funnels, e-commerce, GA4 analytics, <a href="ai-tools-for-marketers-course.html">AI tools</a>, freelancing and a capstone project. <a href="{DM}#curriculum">See the full syllabus →</a></p>
   <p>The same <a href="{DM}">Digital Marketing Course with Gen AI</a> is offered to learners across Delhi NCR by <a href="/">Claude Institute</a>, a Kingsgate Global Education company.</p>

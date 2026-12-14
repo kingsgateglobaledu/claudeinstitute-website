@@ -2,11 +2,11 @@ from common import *
 
 CITIES = {
  "delhi": dict(
-  name="Delhi", title="Digital Marketing Course in Delhi (6 Months) | Claude Institute",
+  name="Delhi", title="Digital Marketing Course & Institute in Delhi | Claude Institute",
   desc="Digital marketing course for Delhi learners: live classes, support at our Delhi NCR centre, 24 modules, real projects and weekday or weekend batches.",
   h1="Digital Marketing Course in Delhi",
   lead="For college students, graduates, professionals and business owners in Delhi who want practical, job-ready digital marketing skills, with live classes and support close to home.",
-  answer="Claude Institute's digital marketing course for Delhi learners combines live classes with support at our Delhi NCR centre. In six months you learn SEO, AI search, Google and Meta Ads, social media, email and analytics through real projects.",
+  answer="Claude Institute is a digital marketing institute in Delhi NCR. Its digital marketing course for Delhi learners combines live classes with support at our Delhi NCR centre. In six months you learn SEO, AI search, Google and Meta Ads, social media, email and analytics through real projects.",
   why_h="Why Delhi learners choose Claude Institute",
   why=[("For students and graduates", "Fit classes around college with weekend or weekday evening batches, and graduate with a portfolio."),
        ("For local businesses", "Learn to bring in customers through Google, Instagram and WhatsApp without depending fully on an agency."),
