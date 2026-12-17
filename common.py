@@ -92,8 +92,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <details class="allc">
         <summary>All Courses</summary>
         <div class="allc-menu">
-          <a href="digital-marketing-course.html"><strong>Digital Marketing Course</strong><span>6 months · Gen AI · Live projects</span></a>
-          <a href="advanced-digital-marketing-ai-course.html"><strong>Advanced Digital Marketing with AI</strong><span>3 months · Fast-track · New</span></a>
+          <a href="digital-marketing-course.html"><strong>Digital Marketing Course</strong><span>3 months · Gen AI · Live projects</span></a>
           <a href="seo-course.html"><strong>SEO and AI Search</strong><span>SEO, GEO and AEO</span></a>
           <a href="google-ads-course.html"><strong>Google Ads and Performance</strong><span>Google, YouTube and Meta Ads</span></a>
           <a href="social-media-marketing-course.html"><strong>Social Media Marketing</strong><span>Instagram, Reels and Meta Ads</span></a>
@@ -163,7 +162,6 @@ def footer():
         <h3>Courses</h3>
         <ul>
           <li><a href="digital-marketing-course.html">Digital Marketing Course in Delhi NCR</a></li>
-          <li><a href="advanced-digital-marketing-ai-course.html">Advanced Digital Marketing with AI (3 months)</a></li>
           <li><a href="fees-and-admissions.html">Fees and admissions</a></li>
           <li><a href="pay.html">Pay fees online</a></li>
           <li><a href="seo-course.html">SEO course</a></li>
@@ -220,7 +218,7 @@ def faq_block(qas, hid="faq-h", title="Frequently asked questions"):
 
 def page(path, title, desc, crumb_items, schema_extra, body, current=""):
     graph = [breadcrumb_schema(crumb_items)] + schema_extra if crumb_items else schema_extra
-    enq = "" if path in ("thank-you.html",) else lead_section("ai3" if path == "advanced-digital-marketing-ai-course.html" else "dm")
+    enq = "" if path in ("thank-you.html",) else lead_section("dm")
     return (head(title, desc, path, graph) + header(current) + '<main id="main">\n'
             + (crumbs(crumb_items) + "\n" if crumb_items else "") + body + enq + "</main>\n" + lead_modal() + footer())
 

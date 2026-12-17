@@ -1,5 +1,5 @@
 from common import *
-from syllabus import DM_MODULES, DM_EXTRA
+from course3 import MODULES, MONTHS, PROJECTS as PROJECTS3, FAQ as FAQ3
 
 PATH = "digital-marketing-course.html"
 CR = [("Home", "index.html"), ("Digital Marketing Course", PATH)]
@@ -71,54 +71,27 @@ SKILLS = [
  ("users","Professional skills","Professional","Communication, client handling and teamwork for the workplace."),
 ]
 
-PROJECTS = [
- ("share","t-mint","Social Media Strategy","Plan a festive social campaign for a D2C fashion brand",
-  ["Audit the brand's current Instagram and Facebook presence.", "Build a 30-day content calendar around a festive season.",
-   "Design carousels and Reels covers in Canva with AI support.", "Set weekly reach and engagement targets, then report results."]),
- ("mega","t-rose","Google Ads Search Campaign","Launch a lead campaign for a coaching institute",
-  ["Research high-intent keywords and build negative keyword lists.", "Structure campaigns and ad groups around search intent.",
-   "Write responsive search ads and match them to landing pages.", "Track enquiries as conversions and optimise cost per lead."]),
- ("mail","t-gold","Email and WhatsApp Automation","Nurture leads for a local healthcare clinic",
-  ["Segment contacts by interest and past actions.", "Write a five-step welcome sequence and broadcast messages.",
-   "Automate follow-ups with an email platform and WhatsApp Business.", "Analyse open and click rates to improve the next send."]),
- ("chart","t-sky","Analytics Dashboard","Measure campaign performance for an online store",
-  ["Set up GA4 events and conversions with Tag Manager.", "Connect GA4 and ad data to Looker Studio.",
-   "Build a live dashboard for traffic, leads and sales.", "Present three data-backed recommendations to the client."]),
- ("film","t-violet","Reels and Video Campaign","Promote a new product launch with short video",
-  ["Research what the target audience watches and shares.", "Script and storyboard three short videos with strong hooks.",
-   "Edit Reels and Shorts in CapCut for each platform.", "Optimise titles and captions, then review retention data."]),
- ("search","t-teal","SEO and AI Search Audit","Improve visibility for a real estate website",
-  ["Run a technical audit with Search Console and crawl tools.", "Map keywords to pages and fix on-page issues.",
-   "Add schema and answer-first content for AI Overviews.", "Deliver a prioritised 90-day SEO action plan."]),
-]
+PROJECTS = PROJECTS3
 
-READY = [("R","Real projects","Six portfolio projects and a capstone"),("E","Expert classes","Live, practitioner-led sessions"),
+READY = [("R","Real projects","Three portfolio projects and a capstone"),("E","Expert classes","Live, practitioner-led sessions"),
          ("A","Applied AI","AI tools used in every module"),("D","Digital portfolio","Proof of skill for recruiters"),
          ("Y","Your career launch","100+ recruitment partners")]
 
 COMPARE = [("Training style","Live, practical and tool-driven from week one","Mostly recorded videos and theory"),
-           ("Projects","6 portfolio projects + 24 module assignments","One or two sample projects"),
+           ("Projects","3 portfolio projects, a capstone and 12 module assignments","One or two sample projects"),
            ("Class recordings","Every live class recorded","Limited or no recordings"),
            ("AI coverage","GEO and AI tools built into the syllabus","AI as a short add-on, if at all"),
            ("Career support","Placement assistance with 100+ recruitment partners","Job alerts and interview tips only")]
 
-CERTS = [("Module assessments","Quick checks after every module"),("Project submissions","Six graded portfolio projects"),
+CERTS = [("Module assessments","Quick checks after every module"),("Project submissions","Three graded portfolio projects"),
          ("Platform certification prep","Google, HubSpot and Meta"),("Capstone review","Present a full marketing plan"),
-         ("Claude Institute certificate","Advanced Digital Marketing")]
+         ("Claude Institute certificate","Digital Marketing with Gen AI")]
 
 TOOLSTACK = [("Google Ads","mega"),("Meta Ads Manager","share"),("Google Analytics 4","chart"),("Search Console","search"),
              ("Looker Studio","layout"),("Tag Manager","target"),("WordPress","monitor"),("Canva","palette"),
-             ("Semrush","trend"),("CapCut","film"),("Brevo / Mailchimp","mail"),("ChatGPT, Gemini, Claude","spark")]
+             ("Semrush","trend"),("CapCut","film"),("Mailchimp / HubSpot","mail"),("ChatGPT, Gemini, Claude","spark"),("Zapier, Make, n8n","funnel"),("Perplexity","search")]
 
-FAQ = [
- ("award","What makes Claude Institute a good choice for a digital marketing course?","The course is practical from week one: live classes, real tools, six portfolio projects and a capstone. It covers AI search and AI tools alongside SEO, ads and social media, and includes placement assistance through 100+ recruitment partners."),
- ("info","I don't have a technical background. Can I still join?","Yes. The course starts from the basics, and every tool is taught step by step. If you can use a laptop and the internet, you can follow along."),
- ("calendar","How long is the course and what are the batch timings?","Six months. Choose a weekday evening batch or a weekend batch; your counsellor shares the exact timings for the next intake."),
- ("laptop","Is the course online or offline?","Classes are live online with recordings, and learners in Delhi NCR also get support at our centre."),
- ("cap","Which certificates will I receive?","The Claude Institute Advanced Digital Marketing certificate on completion, plus preparation for free Google, HubSpot and Meta certifications, which those companies issue."),
- ("trend","What placement support do you provide?","Portfolio reviews, CV and LinkedIn makeovers, mock interviews and placement assistance through our 100+ recruitment partners."),
- ("gem","What is the fee? Is EMI available?","Fees depend on the batch and mode. Yes, EMI is available. You can pay by UPI, debit or credit card, net banking, wallets or EMI through our secure payment gateway. Download the brochure or call us for the current fee."),
-]
+FAQ = FAQ3
 
 # kept for brochure.py compatibility
 CERT_STAGES = CERTS
@@ -130,18 +103,19 @@ def h2(pre, hi, post=""):
 
 
 def build():
-    total = len(DM_MODULES)
+    total = len(MODULES)
     tabs = [("placements","Placements"),("why","Why Us"),("curriculum","Curriculum"),("skills","Skills"),("projects","Projects"),
             ("certification","Certification"),("batch","Batch"),("fees","Fees"),("admission","Admission"),("faq","FAQ")]
     tabbar = '<nav class="tabbar" aria-label="On this page"><div class="wrap tabbar-in">' + "".join(f'<a href="#{i}">{t}</a>' for i, t in tabs) + '</div></nav>'
 
     mods = []
-    for i, ((_, name, summ, topics), (tools, outs)) in enumerate(zip(DM_MODULES, DM_EXTRA)):
+    for i, (mo, ic, name, summ, topics, tools, outs) in enumerate(MODULES):
         tint = TINTS[i % len(TINTS)]
-        mods.append(f'''      <details class="mcard"{' open' if i == 0 else ''}>
-        <summary><span class="mc-ic {tint}">{IC[MOD_ICONS[i]]}</span><span class="mc-tx"><span class="mc-t">Module {i+1:02d}: {e(name)}</span><span class="mc-s">{len(topics)} topics · Tools · Outcomes</span></span><span class="mc-tog" aria-hidden="true"></span></summary>
+        head = f'<h3 class="mo3-h">Month {mo}: {e(MONTHS[mo])}</h3>' if i == 0 or MODULES[i - 1][0] != mo else ""
+        mods.append(f'''{head}      <details class="mcard"{' open' if i == 0 else ''}>
+        <summary><span class="mc-ic {tint}">{IC[ic]}</span><span class="mc-tx"><span class="mc-t">Module {i+1:02d}: {e(name)}</span><span class="mc-s">Month {mo} · {len(topics)} topics · Tools · Outcomes</span></span><span class="mc-tog" aria-hidden="true"></span></summary>
         <div class="mc-body">
-          <h3 class="mc-h">What you'll learn</h3><p>{e(summ)}</p>
+          <h4 class="mc-h">What you'll learn</h4><p>{e(summ)}</p>
           <ul class="mc-topics">{"".join(f"<li>{e(t)}</li>" for t in topics)}</ul>
           <div class="mc-row"><span class="mc-lab">Tools</span>{"".join(f'<span class="chip">{e(t)}</span>' for t in tools)}</div>
           <div class="mc-row"><span class="mc-lab">Key outcomes</span>{"".join(f'<span class="chip chip-ok">{IC["check"]}{e(o)}</span>' for o in outs)}</div>
@@ -160,16 +134,16 @@ def build():
 <section class="c-hero">
   <div class="wrap c-hero-grid">
     <div>
-      <span class="badge">{IC["shield"]}Live online · Delhi NCR centre</span>
-      <h1><span class="hl">Digital Marketing Course</span> with Gen AI</h1>
-      <p class="c-lead">Become a job-ready digital marketer with Claude Institute's six-month, live, project-based course and a <strong class="hl">95% placement record</strong>.</p>
+      <span class="badge">{IC["spark"]}3 months · Advanced AI · Live online</span>
+      <h1><span class="hl">Digital Marketing Course</span> with Gen AI <span style="white-space:nowrap">(3 Months)</span></h1>
+      <p class="c-lead">Become a job-ready digital marketer in three months with Claude Institute's live, project-based course with AI in every module and a <strong class="hl">95% placement record</strong>.</p>
       <div class="hero-stats">
         <div class="hs"><span class="hs-ic gold">{IC["star"]}</span><strong>95%</strong><span>Placement rate</span></div>
         <div class="hs"><span class="hs-ic green">{IC["check"]}</span><strong>100+</strong><span>Recruitment partners</span></div>
       </div>
       <ul class="hero-checks">
-        <li>{IC["check"]}Master SEO, Google and Meta Ads, GEO and AI tools</li>
-        <li>{IC["check"]}6 portfolio projects and a capstone</li>
+        <li>{IC["check"]}SEO, GEO, Google and Meta Ads, AI creative and automation</li>
+        <li>{IC["check"]}3 portfolio projects and a capstone</li>
         <li>{IC["check"]}Interview preparation with expert mentors</li>
         <li>{IC["check"]}Prep for Google, HubSpot and Meta certifications</li>
       </ul>
@@ -209,7 +183,7 @@ def build():
     <div class="cmp">
       <div class="cmp-h"><span>Features</span><span class="me">Claude Institute</span><span>Typical courses</span></div>
       {"".join(f'<div class="cmp-r"><span class="cmp-f">{e(f)}</span><span class="cmp-y">{IC["check"]}{e(y)}</span><span class="cmp-n">{IC["x"]}{e(n)}</span></div>' for f, y, n in COMPARE)}
-      <div class="cmp-cta"><p class="cmp-ct">Get job-ready in 6 months</p><p>Join 2500+ students trained at Claude Institute.</p><a class="btn btn-white" href="#lead-hero" data-lead="brochure" data-course="dm">Apply now {IC["arrow"]}</a></div>
+      <div class="cmp-cta"><p class="cmp-ct">Get job-ready in 3 months</p><p>Join 2500+ students trained at Claude Institute.</p><a class="btn btn-white" href="#lead-hero" data-lead="brochure" data-course="dm">Apply now {IC["arrow"]}</a></div>
     </div>
   </div>
 </section>
@@ -217,7 +191,7 @@ def build():
 <section id="curriculum" class="sec">
   <div class="wrap">
     <div class="sec-head"><p class="eyebrow-o">Detailed syllabus</p><h2>{h2("The Digital Marketing", "Master Curriculum")}</h2>
-      <p>{total} modules across six months. Open any module to see topics, tools and outcomes.</p></div>
+      <p>{total} modules across three months. Open any module to see topics, tools and outcomes.</p></div>
     <div class="mlist">
 {chr(10).join(mods)}
     </div>
@@ -241,12 +215,12 @@ def build():
 <section id="projects" class="sec">
   <div class="wrap">
     <div class="sec-head"><p class="eyebrow-o">Industry-relevant projects</p><h2>Digital Marketing Certification <span class="hl">Taught Through Live Projects</span></h2>
-      <p>Theory alone isn't enough. You'll complete six real-world projects and {total} module assignments for practical, portfolio-ready learning.</p></div>
+      <p>Theory alone isn't enough. You'll complete three real-world projects, a capstone and {total} module assignments for practical, portfolio-ready learning.</p></div>
     <div class="pj-list">{projects}</div>
     <div class="grad-cta big"><span class="gc-ic">{IC["download"]}</span><h3>Get the complete project list</h3><p>Download the brochure to see every project, assignment and deliverable in the course.</p>
       <a class="btn btn-white" href="#lead-hero" data-lead="brochure" data-course="dm">Start learning {IC["arrow"]}</a></div>
     <div class="sec-head" style="margin-top:70px"><h2>Build a <span class="hl">Standout Portfolio</span></h2>
-      <p>Show employers what you can do with a portfolio of <strong>6 projects and {total} assignments</strong> across SEO, ads, content, video and analytics.</p></div>
+      <p>Show employers what you can do with a portfolio of <strong>3 projects, a capstone and {total} assignments</strong> across SEO, ads, content, video and analytics.</p></div>
     <div class="port-card"><span class="badge sm">Claude Institute Advanced Programme</span><h3 class="port-t">Master the Art of <span class="hl">Digital Marketing</span></h3><p class="muted">Practical training for digital marketing careers in India and abroad.</p>
       <div class="port-rows">
         <div class="pr"><span class="pr-ic t-sky">{IC["trend"]}</span><div><h4>Showcase your skillset</h4><p>Present social media calendars, <strong>Google Ads plans</strong> and SEO audit reports as proof of skill.</p></div></div>
@@ -279,12 +253,12 @@ def build():
 
 <section id="fees" class="sec sec-alt">
   <div class="wrap fee-grid">
-    <div class="fee-card"><p class="fee-name">Advanced Digital Marketing Programme</p><p class="fee-price">Fee on request</p>
-      <ul>{"".join(f"<li>{IC['check']}{e(x)}</li>" for x in ["Claude Institute Advanced Digital Marketing certificate","6 months of live training","Recordings of every class","Google, HubSpot and Meta certification prep","AI-integrated curriculum: GEO and AI tools","Placement assistance with 100+ recruitment partners","Mock interviews and LinkedIn profile optimisation","Portfolio building on 6 projects with mentor feedback"])}</ul>
+    <div class="fee-card"><p class="fee-name">Digital Marketing Course with Gen AI (3 Months)</p><p class="fee-price">Fee on request</p>
+      <ul>{"".join(f"<li>{IC['check']}{e(x)}</li>" for x in ["Claude Institute Digital Marketing with Gen AI certificate","3 months of live training","Recordings of every class","Google, HubSpot and Meta certification prep","AI-integrated curriculum: GEO and AI tools","Placement assistance with 100+ recruitment partners","Mock interviews and LinkedIn profile optimisation","Portfolio building on 3 projects and a capstone with mentor feedback"])}</ul>
       <a class="btn btn-white btn-block" href="#lead-hero" data-lead="brochure" data-course="dm">Get fee details {IC["arrow"]}</a><a class="btn btn-gold btn-block" style="margin-top:10px" href="pay.html">Pay now {IC["arrow"]}</a></div>
     <div class="specs"><div class="specs-h"><h3>Programme specs</h3><span>{IC["gem"]}</span></div>
-      <dl><dt>Format</dt><dd>Live classes + recordings + live projects</dd><dt>Duration</dt><dd>6 months</dd>
-      <dt>Tools taught</dt><dd>SEO, Google Ads, Meta Ads, analytics, content and AI</dd><dt>Career support</dt><dd>Expert mentorship and placement assistance</dd>
+      <dl><dt>Format</dt><dd>Live classes + recordings + live projects</dd><dt>Duration</dt><dd>3 months</dd>
+      <dt>Tools taught</dt><dd>SEO, GEO, Google Ads, Meta Ads, content, automation, analytics and AI</dd><dt>Career support</dt><dd>Expert mentorship and placement assistance</dd>
       <dt>Mode</dt><dd>Live online, with Delhi NCR centre support</dd></dl>
       <a class="btn btn-gold btn-block" href="#lead-hero" data-lead="brochure" data-course="dm">Download brochure {IC["arrow"]}</a></div>
   </div>
@@ -311,8 +285,8 @@ def build():
     <div class="ov-top"><p class="eyebrow-w">Claude Institute</p><h2 id="ov-h">Digital Marketing Course in Delhi NCR and Online</h2>
       <a class="btn" href="#lead-hero" data-lead="brochure" data-course="dm">Download brochure {IC["arrow"]}</a></div>
     <div class="ov-body">
-      <details open><summary>{IC["info"]}What is this course?</summary><p>The Advanced Digital Marketing Course at Claude Institute is a six-month, live, project-based programme that teaches you to plan, run and measure marketing across search, AI search, paid ads, social media, email and e-commerce.</p></details>
-      <details><summary>{IC["target"]}Benefits</summary><p>Practical skills on real tools, a portfolio of six projects, certification prep and placement assistance through 100+ recruitment partners.</p></details>
+      <details open><summary>{IC["info"]}What is this course?</summary><p>The Advanced Digital Marketing Course at Claude Institute is a three-month, live, project-based programme that teaches you to plan, run and measure marketing across search, AI search, paid ads, social media, content, email, automation and analytics, with AI in every module.</p></details>
+      <details><summary>{IC["target"]}Benefits</summary><p>Practical skills on real tools, a portfolio of three projects and a capstone, certification prep and placement assistance through 100+ recruitment partners.</p></details>
       <details><summary>{IC["cap"]}Eligibility</summary><p>Open to students, graduates, working professionals, business owners and freelancers. No prior marketing or technical background is needed.</p></details>
       <details><summary>{IC["award"]}Why choose us</summary><p>Live classes, an AI-integrated syllabus, mentor feedback on every assignment and a 95% placement record.</p></details>
       <details><summary>{IC["users"]}Job roles</summary><p>SEO executive, performance marketer, social media manager, content strategist, email marketing executive, marketing analyst and freelance consultant.</p></details>
@@ -339,22 +313,22 @@ def build():
 <div class="fab-bar" aria-label="Quick contact"><a class="fab call" href="tel:{TEL}" aria-label="Call">{IC["phone"]}<span>Call</span></a><a class="fab wa" href="{WA}" rel="noopener" aria-label="WhatsApp">{WA_SVG}<span>WhatsApp</span></a><a class="fab chat" href="#lead-hero" data-lead="brochure" data-course="dm" aria-label="Enquire">{IC["chat"]}<span>Enquire</span></a></div>
 '''
     course = {"@type": "Course", "@id": BASE + PATH + "#course", "name": "Digital Marketing Course with Gen AI",
-              "alternateName": ["Advanced Digital Marketing Course", "Digital Marketing Course in Delhi NCR"],
-              "educationalCredentialAwarded": "Claude Institute Advanced Digital Marketing Certificate",
+              "alternateName": ["Advanced Digital Marketing Course with AI", "3-month digital marketing course", "Digital Marketing Course in Delhi NCR"],
+              "educationalCredentialAwarded": "Claude Institute Digital Marketing with Gen AI Certificate",
               "coursePrerequisites": "No prior marketing or technical experience needed",
               "teaches": ["Search engine optimisation (SEO)", "Generative engine optimisation (GEO)", "Google Ads", "Meta Ads", "Social media marketing",
-                          "Content marketing and copywriting", "Email and WhatsApp marketing", "E-commerce marketing", "Google Analytics 4", "AI tools for marketing"],
-              "dateModified": "2026-12-10",
+                          "Content marketing and copywriting", "Email and WhatsApp marketing", "Marketing automation and AI agents", "Google Analytics 4", "AI tools for marketing"],
+              "dateModified": "2026-12-18",
               "offers": [{"@type": "Offer", "category": "Paid", "priceCurrency": "INR", "url": BASE + "fees-and-admissions.html", "availability": "https://schema.org/InStock"}],
-              "description": "A six-month live, project-based digital marketing course covering SEO, GEO, Google Ads, Meta Ads, social media, email, e-commerce, analytics and AI tools.",
-              "url": BASE + PATH, "inLanguage": "en", "educationalLevel": "Beginner", "timeRequired": "P6M",
+              "description": "A three-month live, project-based digital marketing course with Gen AI covering SEO, GEO, Google Ads, Meta Ads, social media, content, email, automation, analytics and AI tools.",
+              "url": BASE + PATH, "inLanguage": "en", "educationalLevel": "Beginner", "timeRequired": "P3M",
               "provider": {"@type": "EducationalOrganization", "@id": BASE + "#org", "name": "Claude Institute", "url": BASE},
-              "hasCourseInstance": [{"@type": "CourseInstance", "name": "Weekday batch", "courseMode": "Online", "courseWorkload": "P6M", "instructor": {"@id": BASE + "#org"},
-                                     "courseSchedule": {"@type": "Schedule", "repeatFrequency": "P1W", "duration": "P6M"}},
-                                    {"@type": "CourseInstance", "name": "Weekend batch", "courseMode": "Online", "courseWorkload": "P6M", "instructor": {"@id": BASE + "#org"},
-                                     "courseSchedule": {"@type": "Schedule", "repeatFrequency": "P1W", "duration": "P6M", "byDay": ["https://schema.org/Saturday", "https://schema.org/Sunday"]}},
+              "hasCourseInstance": [{"@type": "CourseInstance", "name": "Weekday batch", "courseMode": "Online", "courseWorkload": "P3M", "instructor": {"@id": BASE + "#org"},
+                                     "courseSchedule": {"@type": "Schedule", "repeatFrequency": "P1W", "duration": "P3M"}},
+                                    {"@type": "CourseInstance", "name": "Weekend batch", "courseMode": "Online", "courseWorkload": "P3M", "instructor": {"@id": BASE + "#org"},
+                                     "courseSchedule": {"@type": "Schedule", "repeatFrequency": "P1W", "duration": "P3M", "byDay": ["https://schema.org/Saturday", "https://schema.org/Sunday"]}},
                                     {"@type": "CourseInstance", "name": "Delhi NCR centre support", "courseMode": "Blended", "location": {"@type": "Place", "name": "Claude Institute, Delhi NCR"}}],
-              "syllabusSections": [{"@type": "Syllabus", "name": x[1], "description": x[2]} for x in DM_MODULES]}
-    return page(PATH, "Digital Marketing Course with Gen AI (6 Months) | Delhi NCR",
-                f"Six-month digital marketing course with Gen AI: {total} modules, 6 live projects, 95% placement record and 100+ recruitment partners.",
+              "syllabusSections": [{"@type": "Syllabus", "name": x[2], "description": x[3]} for x in MODULES]}
+    return page(PATH, "Digital Marketing Course with Gen AI (3 Months) | Delhi NCR",
+                f"3-month digital marketing course with Gen AI in Delhi NCR: {total} modules, 3 live projects, 95% placement record and 100+ recruitment partners.",
                 CR, [course], body, current=PATH)

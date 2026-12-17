@@ -99,8 +99,7 @@ def fees():
     <table class="modules">
       <thead><tr><th scope="col">Programme</th><th scope="col">Duration</th><th scope="col">Mode</th><th scope="col">Batches</th><th scope="col">Fee</th></tr></thead>
       <tbody>
-        <tr><td><a href="digital-marketing-course.html">Advanced Digital Marketing</a></td><td>6 months</td><td>Live online, support at Delhi NCR centre</td><td>Weekday or weekend</td><td>On request</td></tr>
-        <tr><td><a href="advanced-digital-marketing-ai-course.html">Advanced Digital Marketing with AI</a></td><td>3 months</td><td>Live online, support at Delhi NCR centre</td><td>Weekday or weekend</td><td>On request</td></tr>
+        <tr><td><a href="digital-marketing-course.html">Digital Marketing Course with Gen AI</a></td><td>3 months</td><td>Live online, support at Delhi NCR centre</td><td>Weekday or weekend</td><td>On request</td></tr>
       </tbody>
     </table>
     </div>

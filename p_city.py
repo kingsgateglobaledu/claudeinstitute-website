@@ -3,10 +3,10 @@ from common import *
 CITIES = {
  "delhi": dict(
   name="Delhi", title="Digital Marketing Course & Institute in Delhi | Claude Institute",
-  desc="Digital marketing course for Delhi learners: live classes, support at our Delhi NCR centre, 24 modules, real projects and weekday or weekend batches.",
+  desc="Digital marketing course for Delhi learners: live classes, support at our Delhi NCR centre, 12 modules, real projects and weekday or weekend batches.",
   h1="Digital Marketing Course in Delhi",
   lead="For college students, graduates, professionals and business owners in Delhi who want practical, job-ready digital marketing skills, with live classes and support close to home.",
-  answer="Claude Institute is a digital marketing institute in Delhi NCR. Its digital marketing course for Delhi learners combines live classes with support at our Delhi NCR centre. In six months you learn SEO, AI search, Google and Meta Ads, social media, email and analytics through real projects.",
+  answer="Claude Institute is a digital marketing institute in Delhi NCR. Its digital marketing course for Delhi learners combines live classes with support at our Delhi NCR centre. In three months you learn SEO, AI search, Google and Meta Ads, social media, email and analytics through real projects.",
   why_h="Why Delhi learners choose Claude Institute",
   why=[("For students and graduates", "Fit classes around college with weekend or weekday evening batches, and graduate with a portfolio."),
        ("For local businesses", "Learn to bring in customers through Google, Instagram and WhatsApp without depending fully on an agency."),
@@ -22,7 +22,7 @@ CITIES = {
   desc="Digital marketing course for Noida and Greater Noida learners: live classes, Delhi NCR centre support, Google and Meta Ads, SEO, AI and real projects.",
   h1="Digital Marketing Course in Noida",
   lead="A practical course for learners in Noida and Greater Noida who want to work in digital marketing, grow a business online or add in-demand skills to their current role.",
-  answer="Claude Institute's digital marketing course for Noida learners is a six-month, live, project-based programme with support at our Delhi NCR centre. It covers SEO, AI search, Google Ads, Meta Ads, social media, email and analytics.",
+  answer="Claude Institute's digital marketing course for Noida learners is a three-month, live, project-based programme with support at our Delhi NCR centre. It covers SEO, AI search, Google Ads, Meta Ads, social media, email and analytics.",
   why_h="Why Noida learners choose Claude Institute",
   why=[("Made for working professionals", "Weekend and weekday evening batches let you learn without leaving your job."),
        ("Skills tech and media teams use", "Noida's IT companies, media houses and startups need people who understand data-driven marketing."),
@@ -38,7 +38,7 @@ CITIES = {
   desc="Digital marketing course for Gurgaon (Gurugram) professionals: weekend or weekday live batches, Delhi NCR centre support, SEO, ads, AI and real projects.",
   h1="Digital Marketing Course in Gurgaon (Gurugram)",
   lead="For professionals, graduates and founders in Gurgaon who want to plan and run digital marketing that delivers measurable results, with live classes that fit around a busy work week.",
-  answer="Claude Institute's digital marketing course for Gurgaon (Gurugram) learners is a six-month, live, project-based programme with weekday or weekend batches and support at our Delhi NCR centre. You learn SEO, AI search, Google and Meta Ads, social, email and analytics.",
+  answer="Claude Institute's digital marketing course for Gurgaon (Gurugram) learners is a three-month, live, project-based programme with weekday or weekend batches and support at our Delhi NCR centre. You learn SEO, AI search, Google and Meta Ads, social, email and analytics.",
   why_h="Why Gurgaon learners choose Claude Institute",
   why=[("Built around a work week", "Weekend batches and recordings let you learn without missing work."),
        ("Corporate-ready skills", "Learn the performance marketing, analytics and reporting skills that corporate and startup teams expect."),
@@ -60,7 +60,7 @@ def city_page(key):
     others = " · ".join(f'<a href="digital-marketing-course-in-{k}.html">{"Online, all India" if k == "india" else v["name"]}</a>' for k, v in CITIES.items() if k != key)
     body = f'''<section class="hero" style="padding-top:28px">
   <div class="wrap">
-    <span class="eyebrow">6 months · Live classes · Weekday or weekend</span>
+    <span class="eyebrow">3 months · Live classes · Weekday or weekend</span>
     <h1>{e(c["h1"])}</h1>
     <p class="lead">{e(c["lead"])}</p>
     <div class="cta-row"><a class="btn" href="tel:{TEL}">Call {TEL_D}</a><a class="btn ghost" href="digital-marketing-course.html#lead-hero" data-lead="brochure" data-course="dm">Download brochure</a></div>
@@ -84,7 +84,7 @@ def city_page(key):
   <div class="wrap grid g2" style="gap:44px;align-items:start">
     <div class="prose">
       <h2 id="learn-h">What you will learn</h2>
-      <p>The course covers 24 modules across six months: websites and design, SEO and AI search, Google Ads and YouTube, Meta Ads, social media and Reels, email and WhatsApp marketing, funnels and conversion, e-commerce, GA4 and Looker Studio, AI tools and a final capstone project.</p>
+      <p>The course covers 12 modules across three months, with AI in every one: prompt engineering, websites and landing pages, SEO and AI search, Google Ads and Shopping, Meta Ads, social media and Reels, content, email and WhatsApp automation, AI agents, GA4 and Looker Studio, and a final capstone project.</p>
       <p><a href="digital-marketing-course.html#curriculum">View the month-by-month syllabus →</a></p>
       <p>Read the full details of the <a href="digital-marketing-course.html">Digital Marketing Course with Gen AI</a>, or learn more about <a href="/">Claude Institute</a>.</p>
     </div>

@@ -7,10 +7,10 @@ TOPICS = [
  dict(
   path="seo-course.html", nav="SEO course",
   title="SEO Course in Delhi NCR and Online (with GEO) | Claude Institute",
-  desc="Learn SEO with live classes and real projects: keyword research, on-page, technical and local SEO, plus AI search (GEO). Part of our 6-month course.",
-  kicker="Months 1–2 · Live classes · Real website projects",
+  desc="Learn SEO with live classes and real projects: keyword research, on-page, technical and local SEO, plus AI search (GEO). Part of our 3-month course.",
+  kicker="Month 1 · Live classes · Real website projects",
   h1="SEO Course in Delhi NCR and Online",
-  answer="Claude Institute's SEO training teaches you to rank websites on Google and get cited in AI search. You learn keyword research, on-page, technical, local and content SEO, then apply it to a real website. SEO is taught live as part of our six-month Digital Marketing Course with Gen AI.",
+  answer="Claude Institute's SEO training teaches you to rank websites on Google and get cited in AI search. You learn keyword research, on-page, technical, local and content SEO, then apply it to a real website. SEO is taught live as part of our three-month Digital Marketing Course with Gen AI.",
   sections=[
    ("What you'll learn in SEO", """<ul>
 <li><strong>How search works:</strong> crawling, indexing, ranking and what Google looks for in helpful content.</li>
@@ -25,18 +25,18 @@ TOPICS = [
    ("Your SEO project", "<p>You audit a real website, fix on-page and technical issues, map keywords to pages, add schema and answer-first content for AI search, and finish with a prioritised 90-day SEO plan you can show to employers or clients.</p>"),
    ("Who this is for", "<p>Students and graduates who want an SEO executive role, content writers who want their work to rank, business owners who want more customers from Google, and freelancers adding SEO services.</p>"),
   ],
-  faq=[("How long does it take to learn SEO?", "The core SEO and AI search modules run over the first two months of the course, and you keep using SEO in later projects. Getting good at SEO takes practice, which is why you work on a real website."),
+  faq=[("How long does it take to learn SEO?", "The core SEO and AI search modules run in the first month of the course, and you keep using SEO in later projects. Getting good at SEO takes practice, which is why you work on a real website."),
        ("Do I need coding to learn SEO?", "No. You'll learn to read basic HTML and use tools, but no programming is needed."),
        ("Is SEO still useful with AI search?", "Yes. AI Overviews and AI assistants still rely on well-structured, trustworthy web pages. That is why we teach classic SEO together with GEO."),
-       ("Can I join only the SEO part?", "SEO is taught within the six-month Digital Marketing Course. Book a free counselling call to discuss the options that fit you.")],
+       ("Can I join only the SEO part?", "SEO is taught within the three-month Digital Marketing Course. Book a free counselling call to discuss the options that fit you.")],
   related=["ai-search-geo-course.html", "local-seo-for-small-businesses.html", "seo-executive-career.html", "seo-vs-aeo-vs-geo.html"]),
  dict(
   path="ai-search-geo-course.html", nav="AI search (GEO) course",
   title="GEO and AI Search Optimisation Course | Claude Institute",
   desc="Learn generative engine optimisation (GEO) and AEO: get your brand cited in Google AI Overviews, ChatGPT, Gemini and Perplexity. Live classes and projects.",
-  kicker="Month 2 · New for 2026 · Live classes",
+  kicker="Month 1 · New for 2026 · Live classes",
   h1="AI Search Optimisation (GEO) Course",
-  answer="Generative engine optimisation (GEO) is the practice of making your brand and content easy for AI assistants and AI Overviews to understand, trust and cite. Claude Institute teaches GEO and answer engine optimisation (AEO) alongside classic SEO in its six-month Digital Marketing Course, with a hands-on AI search audit.",
+  answer="Generative engine optimisation (GEO) is the practice of making your brand and content easy for AI assistants and AI Overviews to understand, trust and cite. Claude Institute teaches GEO and answer engine optimisation (AEO) alongside classic SEO in its three-month Digital Marketing Course, with a hands-on AI search audit.",
   sections=[
    ("What you'll learn", """<ul>
 <li>How AI Overviews, ChatGPT, Gemini and Perplexity find and choose sources.</li>
@@ -56,10 +56,10 @@ TOPICS = [
  dict(
   path="google-ads-course.html", nav="Google Ads and performance marketing",
   title="Google Ads and Performance Marketing Course | Claude Institute",
-  desc="Learn Google Ads, YouTube and Meta Ads with live classes: campaign setup, targeting, conversion tracking and optimisation. Part of our 6-month course.",
-  kicker="Month 3 · Live classes · Real campaign project",
+  desc="Learn Google Ads, YouTube and Meta Ads with live classes: campaign setup, targeting, conversion tracking and optimisation. Part of our 3-month course.",
+  kicker="Month 2 · Live classes · Real campaign project",
   h1="Google Ads and Performance Marketing Course",
-  answer="Performance marketing means running paid ads where every rupee is tracked against results such as leads and sales. Claude Institute teaches Google Ads (Search, Performance Max, YouTube and Display), Meta Ads and conversion tracking through live classes and a real campaign project, as part of its six-month Digital Marketing Course.",
+  answer="Performance marketing means running paid ads where every rupee is tracked against results such as leads and sales. Claude Institute teaches Google Ads (Search, Performance Max, YouTube and Display), Meta Ads and conversion tracking through live classes and a real campaign project, as part of its three-month Digital Marketing Course.",
   sections=[
    ("What you'll learn", """<ul>
 <li><strong>Google Search ads:</strong> keyword research, match types, negative keywords, ad copy and landing pages.</li>
@@ -80,7 +80,7 @@ TOPICS = [
   path="social-media-marketing-course.html", nav="Social media marketing course",
   title="Social Media Marketing Course in Delhi | Claude Institute",
   desc="Learn social media marketing: strategy, content calendars, Reels and Shorts, influencer marketing and Meta Ads. Live classes and a real brand project.",
-  kicker="Month 4 · Live classes · Real brand project",
+  kicker="Month 2 · Live classes · Real brand project",
   h1="Social Media Marketing Course",
   answer="Social media marketing is using platforms like Instagram, Facebook, YouTube and LinkedIn to build an audience, grow a brand and bring in customers. Claude Institute teaches strategy, content creation, Reels and Shorts, influencer marketing and paid social through live classes and a real brand project.",
   sections=[
@@ -103,7 +103,7 @@ TOPICS = [
   path="content-marketing-course.html", nav="Content marketing and copywriting",
   title="Content Marketing and Copywriting Course | Claude Institute",
   desc="Learn content marketing and copywriting: content strategy, blogs, ad copy, email and landing pages, with AI writing tools. Live classes and projects.",
-  kicker="Months 1–2 · Live classes · Portfolio pieces",
+  kicker="Month 2 · Live classes · Portfolio pieces",
   h1="Content Marketing and Copywriting Course",
   answer="Content marketing is creating useful content, such as articles, videos, emails and guides, that attracts the right audience and turns them into customers. Claude Institute teaches content strategy, SEO writing and copywriting for ads, emails and landing pages, with AI writing tools used responsibly throughout.",
   sections=[
@@ -125,7 +125,7 @@ TOPICS = [
   path="ai-tools-for-marketers-course.html", nav="AI tools for marketers",
   title="AI Tools for Digital Marketing Course | Claude Institute",
   desc="Learn to use AI tools for marketing: research, content, design, ads, analytics and automation with ChatGPT, Gemini, Claude and Canva. Live classes.",
-  kicker="Month 6 · Used across every module",
+  kicker="Module 01 · Used across every module",
   h1="AI Tools for Digital Marketing",
   answer="AI tools help marketers research faster, create content, analyse data and automate routine work. At Claude Institute, AI is used in every module of the Digital Marketing Course, and a dedicated module brings it together: research, writing, design, ads, analytics and automation with tools like ChatGPT, Gemini, Claude and Canva.",
   sections=[
@@ -151,7 +151,7 @@ CAREERS = [
   title="How to Become a Digital Marketer in India | Claude Institute",
   desc="A step-by-step guide to becoming a digital marketer in India: skills to learn, tools, portfolio projects, certifications, entry roles and how to get hired.",
   h1="How to Become a Digital Marketer in India",
-  answer="To become a digital marketer in India, learn the core channels (SEO, paid ads, social media, content, email and analytics), practise on real projects, build a portfolio, earn free platform certifications and apply for entry roles or freelance work. A structured course can take you from beginner to job-ready in about six months.",
+  answer="To become a digital marketer in India, learn the core channels (SEO, paid ads, social media, content, email and analytics), practise on real projects, build a portfolio, earn free platform certifications and apply for entry roles or freelance work. A structured course can take you from beginner to job-ready in about three months.",
   sections=[
    ("Step 1: Learn how digital marketing fits together", "<p>Start with the basics: how customers discover brands online, what a marketing funnel is, and how search, social, ads, email and websites work together. This makes every later skill easier to learn.</p>"),
    ("Step 2: Build core skills", """<ul>
@@ -166,7 +166,7 @@ CAREERS = [
    ("Step 5: Choose your path and apply", "<p>Common first roles are digital marketing executive, SEO executive, social media executive and performance marketing executive. You can also freelance for local businesses or grow your own business.</p>"),
   ],
   faq=[("Can I become a digital marketer without a degree?", "Many employers care more about skills and a portfolio than a specific degree, though some roles do ask for a graduate degree."),
-       ("How long does it take?", "With structured learning and regular practice, about six months is a realistic time to become job-ready."),
+       ("How long does it take?", "With structured learning and regular practice, about three months is a realistic time to become job-ready."),
        ("Do I need to be good at maths?", "Basic numbers are enough: percentages, budgets and reading simple reports.")],
   related=[DM, "is-digital-marketing-a-good-career.html", "digital-marketing-interview-questions.html", "start-freelancing-in-digital-marketing.html"]),
  dict(
@@ -281,19 +281,16 @@ BLOG = [
  dict(
   path="digital-marketing-course-syllabus.html", nav="Digital marketing course syllabus",
   title="Digital Marketing Course Syllabus 2026 | Claude Institute",
-  desc="A complete digital marketing course syllabus for 2026, month by month: foundations, SEO and GEO, ads, social media, funnels, analytics, AI and capstone.",
+  desc="A 3-month digital marketing course syllabus for 2026, month by month: AI foundations, SEO and GEO, Google and Meta Ads, content, automation and analytics.",
   h1="Digital Marketing Course Syllabus (2026)",
-  answer="A complete digital marketing syllabus in 2026 should cover foundations and websites, SEO and AI search, Google and Meta Ads, social media and video, email and WhatsApp, funnels and conversion, e-commerce, analytics, AI tools and a final capstone project. Here is how Claude Institute's 24-module syllabus is organised over six months.",
+  answer="A complete digital marketing syllabus in 2026 should cover AI tools, websites, SEO and AI search, Google and Meta Ads, social media and video, content, email and WhatsApp, automation, analytics and a final capstone project. Here is how Claude Institute's 12-module syllabus is organised over three months.",
   sections=[
-   ("Month 1: Foundations", "<p>Digital marketing foundations, websites with WordPress, design with Canva, and copywriting and storytelling.</p>"),
-   ("Month 2: Search", "<p>SEO, AI search optimisation (GEO and AEO), content marketing strategy, and local SEO with Google Business Profile.</p>"),
-   ("Month 3: Paid ads", "<p>Google Ads (Search and Performance Max), YouTube and Display ads, Meta Ads, and conversion tracking with Tag Manager.</p>"),
-   ("Month 4: Social and retention", "<p>Social media strategy, short-form video and Reels, influencer and creator marketing, and email and WhatsApp marketing.</p>"),
-   ("Month 5: Growth", "<p>Funnels and lead generation, landing pages and conversion rate optimisation, e-commerce and marketplace marketing, and analytics with GA4 and Looker Studio.</p>"),
-   ("Month 6: AI and career", "<p>AI tools for marketers, brand building and online reputation, freelancing and client work, and a capstone project with career preparation.</p>"),
-   ("Projects", "<p>Alongside the modules you complete six live projects, covering social media, Google Ads, email and WhatsApp automation, analytics, video and an SEO and AI search audit. See the full details on the <a href=\"digital-marketing-course.html#curriculum\">course page</a>.</p>"),
+   ("Month 1: AI-first foundations and search", "<p>AI-first marketing and prompt engineering, websites and landing pages with AI, SEO with AI, and AI search optimisation (GEO and AEO) with local SEO.</p>"),
+   ("Month 2: Paid ads, social and content with AI", "<p>Google Ads (Search, Performance Max, AI Max and Shopping), Meta Ads with Advantage+, social media and Reels with AI creative, and content marketing and copywriting with generative AI.</p>"),
+   ("Month 3: Automation, analytics and career", "<p>Email, WhatsApp and CRM automation, no-code marketing automation and AI agents, analytics with GA4, Tag Manager and Looker Studio, and a capstone project with freelancing and interview preparation.</p>"),
+   ("Projects", "<p>Alongside the modules you complete three live projects, an AI search and SEO audit, a Google and Meta lead campaign, and an automation and reporting system, plus a capstone. See the full details on the <a href=\"digital-marketing-course.html#curriculum\">course page</a>.</p>"),
   ],
-  faq=[("How many modules are in the course?", "24 modules over six months."),
+  faq=[("How many modules are in the course?", "12 modules over three months."),
        ("Can I download the syllabus?", "Yes. Use the download button on the course page to get the full brochure."),
        ("Is the syllabus updated?", "Yes. We update tools and topics regularly, especially for AI and platform changes.")],
   related=[DM, "fees-and-admissions.html", "digital-marketing-tools.html", "become-a-digital-marketer.html"]),
@@ -450,7 +447,7 @@ BLOG += [
    ("Reports to know", "<ul><li><strong>Acquisition:</strong> where visitors come from, such as organic search, paid ads or social.</li><li><strong>Engagement:</strong> which pages people visit and how they engage.</li><li><strong>Key events:</strong> the actions you care about, such as leads or purchases.</li><li><strong>Explorations:</strong> custom analysis for deeper questions.</li></ul>"),
    ("Setting up conversions", "<p>Decide which actions matter (enquiry form, call click, purchase), track them as events, often through Google Tag Manager, and mark them as key events. Then link GA4 with Google Ads and Search Console.</p>"),
    ("Numbers marketers should watch", "<ul><li>Key events and conversion rate by channel.</li><li>Engaged sessions and engagement rate.</li><li>Landing pages that bring the most leads.</li><li>Revenue or leads from each campaign.</li></ul>"),
-   ("Reporting", "<p>Use Looker Studio to build simple dashboards for yourself or clients. We teach GA4, Tag Manager and Looker Studio in Month 5 of the <a href=\"digital-marketing-course.html\">Digital Marketing Course</a>.</p>"),
+   ("Reporting", "<p>Use Looker Studio to build simple dashboards for yourself or clients. We teach GA4, Tag Manager and Looker Studio in Month 3 of the <a href=\"digital-marketing-course.html\">Digital Marketing Course</a>.</p>"),
   ],
   faq=[("Is GA4 free?", "Yes. The standard version of GA4 is free."),
        ("Do I need Tag Manager?", "Not always, but it makes tracking clicks and forms much easier and is standard in most jobs."),

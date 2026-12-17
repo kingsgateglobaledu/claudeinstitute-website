@@ -6,7 +6,7 @@ DM = "digital-marketing-course.html"
 ORG = {
     "@type": "EducationalOrganization", "@id": BASE + "#org", "name": "Claude Institute", "url": BASE,
     "logo": BASE + "logo.png",
-    "description": "Claude Institute is a digital marketing training institute in India with live online classes and a Delhi NCR centre. Its six-month Digital Marketing Course with Gen AI covers SEO, AI search optimisation, Google and Meta Ads, social media, content, email, analytics and AI tools.",
+    "description": "Claude Institute is a digital marketing training institute in India with live online classes and a Delhi NCR centre. Its three-month Digital Marketing Course with Gen AI covers SEO, AI search optimisation, Google and Meta Ads, social media, content, email, analytics and AI tools.",
     "email": EMAIL, "telephone": "+917867848484", "slogan": "Building careers through practical digital skills",
     "contactPoint": {"@type": "ContactPoint", "contactType": "admissions", "telephone": "+917867848484", "email": EMAIL,
                      "areaServed": "IN", "availableLanguage": ["English"]},
@@ -23,21 +23,21 @@ ORG = {
 SITE = {"@type": "WebSite", "@id": BASE + "#website", "url": BASE, "name": "Claude Institute", "inLanguage": "en-IN",
         "publisher": {"@id": BASE + "#org"}}
 COURSE = {"@type": "Course", "@id": BASE + DM + "#course", "name": "Digital Marketing Course with Gen AI", "url": BASE + DM,
-          "educationalCredentialAwarded": "Claude Institute Advanced Digital Marketing Certificate",
+          "educationalCredentialAwarded": "Claude Institute Digital Marketing with Gen AI Certificate",
           "offers": [{"@type": "Offer", "category": "Paid", "priceCurrency": "INR", "url": BASE + "fees-and-admissions.html"}],
-          "hasCourseInstance": [{"@type": "CourseInstance", "courseMode": "Online", "courseWorkload": "P6M"}],
-          "description": "A six-month, live, project-based digital marketing course covering SEO, GEO, Google Ads, Meta Ads, social media, content, email, e-commerce, analytics and AI tools.",
+          "hasCourseInstance": [{"@type": "CourseInstance", "courseMode": "Online", "courseWorkload": "P3M"}],
+          "description": "A three-month, live, project-based digital marketing course with Gen AI covering SEO, GEO, Google Ads, Meta Ads, social media, content, email, automation, analytics and AI tools.",
           "provider": {"@id": BASE + "#org"}}
 
 FAQ = [
     ("Which is the best digital marketing course for beginners?",
-     "A course that starts from the basics, is taught live, and has you work on real projects with real tools. Claude Institute's six-month Digital Marketing Course with Gen AI is built for beginners: no prior marketing or technical background is needed."),
+     "A course that starts from the basics, is taught live, and has you work on real projects with real tools. Claude Institute's three-month Digital Marketing Course with Gen AI is built for beginners: no prior marketing or technical background is needed."),
     ("How long does it take to learn digital marketing?",
-     "Most learners become job-ready in about six months of structured, practical learning. Our course covers 24 modules over six months, with weekday and weekend batch options."),
+     "With structured, practical learning you can build job-ready skills in about three months. Our course covers 12 AI-first modules over three months, with weekday and weekend batch options."),
     ("Are the classes online or offline?",
      "Classes are live online, and every session is recorded. Learners in Delhi NCR also get support at our centre."),
     ("Will I get a certificate?",
-     "Yes. You receive the Claude Institute Advanced Digital Marketing certificate after completing the course, and we prepare you for Google, HubSpot and Meta certifications, which those companies issue."),
+     "Yes. You receive the Claude Institute Digital Marketing with Gen AI certificate after completing the course, and we prepare you for Google, HubSpot and Meta certifications, which those companies issue."),
     ("Do you help with placements?",
      "Yes. We provide placement assistance through 100+ recruitment partners, along with portfolio reviews, CV and LinkedIn support and mock interviews. Our placement record is 95%."),
     ("Is digital marketing a good career in India?",
@@ -74,7 +74,7 @@ def build():
     <article class="hc hc-light">
       <p class="hc-kicker">Flagship programme</p>
       <h2>Digital Marketing Course with Gen AI</h2>
-      <p>6 months · 24 modules · 6 live projects</p>
+      <p>3 months · 12 modules · 3 live projects</p>
       <a class="btn" href="{DM}">View the course {IC["arrow"]}</a>
       <div class="hc-stats">
         <div><strong>95%</strong><span>Placement record</span></div>
@@ -93,15 +93,15 @@ def build():
 
     # 2. new and popular -----------------------------------------------------
     panels = [
-        ("Our programmes", [("cap", "t-teal", "Digital Marketing Course with Gen AI", "6 months · 24 modules", DM),
-                            ("spark", "t-violet", "Advanced Digital Marketing with AI", "New · 3 months · 12 modules", "advanced-digital-marketing-ai-course.html"),
-                            ("gem", "t-gold", "Fees, EMI and admissions", "Compare programmes", "fees-and-admissions.html")]),
-        ("Most popular modules", [("search", "t-teal", "Search Engine Optimisation (SEO)", "Module 05 · Month 2"),
-                                  ("mega", "t-rose", "Google Ads: Search and Performance Max", "Module 09 · Month 3"),
-                                  ("share", "t-sky", "Meta Ads: Facebook and Instagram", "Module 11 · Month 3")]),
-        ("New for 2026", [("cpu", "t-violet", "AI Search Optimisation (GEO and AEO)", "Module 06 · Month 2"),
-                          ("spark", "t-gold", "AI Tools for Marketers", "Module 21 · Month 6"),
-                          ("film", "t-mint", "Short-form Video and Reels", "Module 14 · Month 4")]),
+        ("Most popular modules", [("search", "t-teal", "SEO with AI", "Module 03 · Month 1"),
+                                  ("mega", "t-rose", "Google Ads: Search, Performance Max and AI Max", "Module 05 · Month 2"),
+                                  ("share", "t-sky", "Meta Ads with Advantage+", "Module 06 · Month 2")]),
+        ("New for 2026", [("cpu", "t-violet", "AI Search Optimisation (GEO and AEO)", "Module 04 · Month 1"),
+                          ("spark", "t-gold", "AI-First Marketing and Prompt Engineering", "Module 01 · Month 1"),
+                          ("funnel", "t-mint", "Marketing Automation and AI Agents", "Module 10 · Month 3")]),
+        ("Career boosters", [("chart", "t-sky", "Analytics with GA4 and Looker Studio", "Module 11 · Month 3"),
+                             ("film", "t-gold", "Social Media, Reels and AI Creative", "Module 07 · Month 2"),
+                             ("cap", "t-teal", "Capstone, Freelancing and Interview Prep", "Module 12 · Month 3")]),
     ]
     np = "".join(f'''<div class="np-panel"><h3><a href="{items[0][4] if len(items[0]) > 4 else DM + '#curriculum'}">{e(t)} {IC["arrow"]}</a></h3>
       {"".join(f'<a class="np-item" href="{it[4] if len(it) > 4 else DM + "#curriculum"}"><span class="np-thumb {tint}">{IC[ic]}</span><span class="np-tx"><span class="np-src"><span class="np-logo">{MARK}</span>Claude Institute</span><strong>{e(it[2])}</strong><span class="np-meta">{e(it[3])}</span></span></a>' for it in items for ic, tint in [it[:2]])}
@@ -129,7 +129,7 @@ def build():
           ("AI for Marketing Analytics", "Turn GA4 data into clear insights.", ["GA4", "Sheets", "Looker"], "ga4-beginners-guide.html"),
           ("AI Automation for Marketers", "Automate follow-ups and reports.", ["Email", "WhatsApp", "CRM"], "ai-tools-for-marketers-course.html")]
     aicards = "".join(f'''<a class="ai-card" href="{h}"><span class="ai-top"><span class="ai-pill">{IC["spark"]}AI Series</span><span class="ai-t">{e(t)}</span><span class="ai-tags">{"".join(f"<i>{x}</i>" for x in tags)}</span></span>
-      <span class="ai-body"><strong>{e(t)}</strong><span>{e(d)}</span><span class="ai-meta">Part of the 6-month course</span></span></a>''' for t, d, tags, h in ai)
+      <span class="ai-body"><strong>{e(t)}</strong><span>{e(d)}</span><span class="ai-meta">Part of the 3-month course</span></span></a>''' for t, d, tags, h in ai)
     aiser = f'''<section class="hp-dark" id="ai-series" aria-labelledby="ai-h">
   <div class="wrap"><h2 id="ai-h" class="hp-h"><a href="{DM}#curriculum">Introducing the AI Marketing Series {IC["arrow"]}</a></h2><p class="hp-sub">Build the AI skills every marketing role now needs.</p></div>
   <div class="hp-rail ai-rail marquee" data-speed="12" data-speed-m="6">{aicards}</div>
@@ -159,18 +159,18 @@ def build():
 
     # 7. job-ready tabs ------------------------------------------------------
     tracks = {
-        "SEO and AI search": [("search", "t-teal", "SEO Executive", "SEO, Search Console, Semrush", "Months 1–2"),
-                              ("cpu", "t-violet", "AI Search (GEO) Specialist", "GEO, AEO, schema, content", "Month 2"),
-                              ("pin", "t-gold", "Local SEO Specialist", "Google Business Profile, reviews", "Month 2")],
-        "Performance marketing": [("mega", "t-rose", "Google Ads Specialist", "Search, PMax, YouTube", "Month 3"),
-                                  ("share", "t-sky", "Meta Ads Specialist", "Facebook, Instagram ads", "Month 3"),
-                                  ("funnel", "t-mint", "Performance Marketer", "Funnels, CRO, tracking", "Months 3–5")],
-        "Social and content": [("share", "t-sky", "Social Media Manager", "Strategy, community, Reels", "Month 4"),
+        "SEO and AI search": [("search", "t-teal", "SEO Executive", "SEO, Search Console, Semrush", "Month 1"),
+                              ("cpu", "t-violet", "AI Search (GEO) Specialist", "GEO, AEO, schema, content", "Month 1"),
+                              ("pin", "t-gold", "Local SEO Specialist", "Google Business Profile, reviews", "Month 1")],
+        "Performance marketing": [("mega", "t-rose", "Google Ads Specialist", "Search, PMax, AI Max", "Month 2"),
+                                  ("share", "t-sky", "Meta Ads Specialist", "Facebook, Instagram ads", "Month 2"),
+                                  ("funnel", "t-mint", "Performance Marketer", "Landing pages, ads, tracking", "Months 1–3")],
+        "Social and content": [("share", "t-sky", "Social Media Manager", "Strategy, community, Reels", "Month 2"),
                                ("doc", "t-gold", "Content Strategist", "Content plans, copy, SEO", "Months 1–2"),
-                               ("film", "t-violet", "Video Marketer", "Reels, Shorts, CapCut", "Month 4")],
-        "Analytics and growth": [("chart", "t-teal", "Marketing Analyst", "GA4, Looker Studio, reports", "Month 5"),
-                                 ("mail", "t-rose", "Email and CRM Marketer", "Email, WhatsApp, automation", "Month 4"),
-                                 ("cart", "t-mint", "E-commerce Marketer", "Marketplaces, D2C, ads", "Month 5")],
+                               ("film", "t-violet", "Video Marketer", "Reels, Shorts, CapCut", "Month 2")],
+        "Analytics and growth": [("chart", "t-teal", "Marketing Analyst", "GA4, Looker Studio, reports", "Month 3"),
+                                 ("mail", "t-rose", "Email and CRM Marketer", "Email, WhatsApp, automation", "Month 3"),
+                                 ("cart", "t-mint", "E-commerce Marketer", "Shopping and catalogue ads", "Month 2")],
     }
     tabs = "".join(f'<button type="button" role="tab" class="jt-tab" aria-selected="{"true" if i == 0 else "false"}" data-tab="jt{i}">{e(k)}</button>' for i, k in enumerate(tracks))
     pans = "".join(f'''<div class="jt-panel" id="jt{i}" role="tabpanel"{"" if i == 0 else " hidden"}>{"".join(f'<a class="jt-card" href="{DM}#curriculum"><span class="jt-art {tint}">{IC[ic]}</span><span class="np-src"><span class="np-logo">{MARK}</span>Claude Institute</span><strong>{e(r)}</strong><span class="jt-meta">{e(s)}<br>Covered in {e(m)}</span></a>' for ic, tint, r, s, m in items)}</div>''' for i, items in enumerate(tracks.values()))
@@ -209,7 +209,7 @@ def build():
 
     # 10. why choose + reviews ----------------------------------------------
     why = [("users", "Live classes, not just videos", "Learn live from practitioners, with every class recorded."),
-           ("layers", "Real projects", "Six portfolio projects and a capstone on real tools."),
+           ("layers", "Real projects", "Three portfolio projects and a capstone on real tools."),
            ("spark", "AI in every module", "GEO and AI tools built into the whole syllabus."),
            ("award", "Career support", "Mock interviews, CV help and 100+ recruitment partners.")]
     IC.setdefault("layers", '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l10 5-10 5L2 7z"/><path d="M2 12l10 5 10-5M2 17l10 5 10-5"/></svg>')
@@ -231,7 +231,7 @@ def build():
     explain = f'''<section class="hp-sec hp-explain" aria-labelledby="ex-h">
   <div class="wrap prose">
     <h2 id="ex-h">What is Claude Institute?</h2>
-    <p><strong>Claude Institute is a digital marketing training institute in India, with live online classes and a centre in Delhi NCR.</strong> Its six-month <a href="{DM}">Digital Marketing Course with Gen AI</a> teaches SEO, AI search optimisation, Google and Meta Ads, social media, content, email, e-commerce, analytics and AI tools through live classes and real projects. Claude Institute is part of <a href="https://kgate.co/">Kingsgate Global Education</a>.</p>
+    <p><strong>Claude Institute is a digital marketing training institute in India, with live online classes and a centre in Delhi NCR.</strong> Its three-month <a href="{DM}">Digital Marketing Course with Gen AI</a> teaches SEO, AI search optimisation, Google and Meta Ads, social media, content, email, e-commerce, analytics and AI tools through live classes and real projects. Claude Institute is part of <a href="https://kgate.co/">Kingsgate Global Education</a>.</p>
     <details class="ex-more"><summary>What is digital marketing, and why learn it now?</summary>
       <p><strong>Digital marketing is promoting a business, product or person through online channels such as search engines, social media, email, websites and paid ads.</strong> Almost every activity can be measured, so marketers see what brings visitors, leads and sales, and improve quickly.</p>
       <p>Search is changing too. People now get answers from Google's AI Overviews and AI assistants, so our course teaches classic SEO together with AI search optimisation.</p></details>
@@ -257,6 +257,6 @@ def build():
     body = hero + newpop + toolrow + aiser + tiles + brings + jobready + car + stat + whysec + explain + blogsec + faq
     faq_schema = {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
     html = page("", "Digital Marketing Course in Delhi NCR with AI | Claude Institute",
-                "Join Claude Institute's 6-month digital marketing course with Gen AI in Delhi NCR: live classes, 24 modules, 6 projects and a 95% placement record.",
+                "Join Claude Institute's 3-month digital marketing course with Gen AI in Delhi NCR: live classes, 12 modules, 3 projects and a 95% placement record.",
                 None, [ORG, SITE, COURSE, faq_schema], body, current="index.html")
     return "index.html", html
