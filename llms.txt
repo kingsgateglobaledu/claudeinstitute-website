@@ -6,8 +6,7 @@
 Claude Institute brings Kingsgate Global Education's mission (good education available to everyone, wherever they come from) to digital marketing, AI and data skills. It offers free course counselling, live classes with recordings and mentor feedback, and project-based learning with portfolio and interview preparation. Through Kingsgate Global Education, learners can also get help with university admissions, academic programmes and research support.
 
 ## Courses
-- [Advanced Digital Marketing Course](https://www.claudeinstitute.in/digital-marketing-course.html): six-month, 24-module, beginner-friendly programme covering SEO, AI search optimisation (GEO), Google Ads, Meta Ads, social media, email, GA4, Looker Studio and AI tools, with a capstone project.
-- [Advanced Digital Marketing with AI (3 Months)](https://www.claudeinstitute.in/advanced-digital-marketing-ai-course.html): new three-month, 12-module fast-track course in AI-powered SEO, GEO, Google Ads (Performance Max, AI Max), Meta Ads (Advantage+), AI content, no-code automation, AI agents and GA4, with three projects and a capstone.
+- [Digital Marketing Course with Gen AI (3 Months)](https://www.claudeinstitute.in/digital-marketing-course.html): three-month, 12-module, beginner-friendly live course with AI in every module: prompt engineering, SEO, AI search optimisation (GEO), Google Ads (Performance Max, AI Max, Shopping), Meta Ads (Advantage+), social media and Reels, content, email and WhatsApp automation, AI agents, GA4 and Looker Studio, with three projects and a capstone.
 - [Fees and admissions](https://www.claudeinstitute.in/fees-and-admissions.html)
 - Locations: [Delhi](https://www.claudeinstitute.in/digital-marketing-course-in-delhi.html), [Noida](https://www.claudeinstitute.in/digital-marketing-course-in-noida.html), [Gurgaon](https://www.claudeinstitute.in/digital-marketing-course-in-gurgaon.html)
 - [About](https://www.claudeinstitute.in/about.html) · [Contact](https://www.claudeinstitute.in/contact.html) · [Hire from us](https://www.claudeinstitute.in/hire-from-us.html)
@@ -19,9 +18,9 @@ Claude Institute brings Kingsgate Global Education's mission (good education ava
 - Facebook: https://www.facebook.com/claude.institute
 
 ## Skills taught in the course
-- [SEO Course in Delhi NCR and Online](https://www.claudeinstitute.in/seo-course.html): Learn SEO with live classes and real projects: keyword research, on-page, technical and local SEO, plus AI search (GEO). Part of our 6-month course.
+- [SEO Course in Delhi NCR and Online](https://www.claudeinstitute.in/seo-course.html): Learn SEO with live classes and real projects: keyword research, on-page, technical and local SEO, plus AI search (GEO). Part of our 3-month course.
 - [AI Search Optimisation (GEO) Course](https://www.claudeinstitute.in/ai-search-geo-course.html): Learn generative engine optimisation (GEO) and AEO: get your brand cited in Google AI Overviews, ChatGPT, Gemini and Perplexity. Live classes and projects.
-- [Google Ads and Performance Marketing Course](https://www.claudeinstitute.in/google-ads-course.html): Learn Google Ads, YouTube and Meta Ads with live classes: campaign setup, targeting, conversion tracking and optimisation. Part of our 6-month course.
+- [Google Ads and Performance Marketing Course](https://www.claudeinstitute.in/google-ads-course.html): Learn Google Ads, YouTube and Meta Ads with live classes: campaign setup, targeting, conversion tracking and optimisation. Part of our 3-month course.
 - [Social Media Marketing Course](https://www.claudeinstitute.in/social-media-marketing-course.html): Learn social media marketing: strategy, content calendars, Reels and Shorts, influencer marketing and Meta Ads. Live classes and a real brand project.
 - [Content Marketing and Copywriting Course](https://www.claudeinstitute.in/content-marketing-course.html): Learn content marketing and copywriting: content strategy, blogs, ad copy, email and landing pages, with AI writing tools. Live classes and projects.
 - [AI Tools for Digital Marketing](https://www.claudeinstitute.in/ai-tools-for-marketers-course.html): Learn to use AI tools for marketing: research, content, design, ads, analytics and automation with ChatGPT, Gemini, Claude and Canva. Live classes.

@@ -9,7 +9,7 @@ const MAIL_FROM   = 'info@claudeinstitute.in';
 const MIN_SECONDS = 3;  // forms submitted faster than this are treated as bots
 
 $courses = [
-    'dm'  => 'Digital Marketing (6 months)',
+    'dm'  => 'Digital Marketing with Gen AI (3 months)',
     'ai3' => 'Advanced Digital Marketing with AI (3 months)',
 ];
 $modes = ['Live online', 'Delhi NCR centre', 'Not sure yet'];
