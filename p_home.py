@@ -93,18 +93,18 @@ def build():
 
     # 2. new and popular -----------------------------------------------------
     panels = [
+        ("Our programmes", [("cap", "t-teal", "Digital Marketing Course with Gen AI", "6 months · 24 modules", DM),
+                            ("spark", "t-violet", "Advanced Digital Marketing with AI", "New · 3 months · 12 modules", "advanced-digital-marketing-ai-course.html"),
+                            ("gem", "t-gold", "Fees, EMI and admissions", "Compare programmes", "fees-and-admissions.html")]),
         ("Most popular modules", [("search", "t-teal", "Search Engine Optimisation (SEO)", "Module 05 · Month 2"),
                                   ("mega", "t-rose", "Google Ads: Search and Performance Max", "Module 09 · Month 3"),
                                   ("share", "t-sky", "Meta Ads: Facebook and Instagram", "Module 11 · Month 3")]),
         ("New for 2026", [("cpu", "t-violet", "AI Search Optimisation (GEO and AEO)", "Module 06 · Month 2"),
                           ("spark", "t-gold", "AI Tools for Marketers", "Module 21 · Month 6"),
                           ("film", "t-mint", "Short-form Video and Reels", "Module 14 · Month 4")]),
-        ("Career boosters", [("chart", "t-sky", "Analytics with GA4 and Looker Studio", "Module 20 · Month 5"),
-                             ("laptop", "t-gold", "Freelancing and Client Work", "Module 23 · Month 6"),
-                             ("cap", "t-teal", "Capstone Project and Career Preparation", "Module 24 · Month 6")]),
     ]
-    np = "".join(f'''<div class="np-panel"><h3><a href="{DM}#curriculum">{e(t)} {IC["arrow"]}</a></h3>
-      {"".join(f'<a class="np-item" href="{DM}#curriculum"><span class="np-thumb {tint}">{IC[ic]}</span><span class="np-tx"><span class="np-src"><span class="np-logo">{MARK}</span>Claude Institute</span><strong>{e(n)}</strong><span class="np-meta">{e(m)}</span></span></a>' for ic, tint, n, m in items)}
+    np = "".join(f'''<div class="np-panel"><h3><a href="{items[0][4] if len(items[0]) > 4 else DM + '#curriculum'}">{e(t)} {IC["arrow"]}</a></h3>
+      {"".join(f'<a class="np-item" href="{it[4] if len(it) > 4 else DM + "#curriculum"}"><span class="np-thumb {tint}">{IC[ic]}</span><span class="np-tx"><span class="np-src"><span class="np-logo">{MARK}</span>Claude Institute</span><strong>{e(it[2])}</strong><span class="np-meta">{e(it[3])}</span></span></a>' for it in items for ic, tint in [it[:2]])}
     </div>''' for t, items in panels)
     newpop = f'''<section class="hp-sec" aria-labelledby="np-h">
   <div class="wrap"><h2 id="np-h" class="hp-h">New and popular</h2></div>

@@ -19,7 +19,7 @@ def thank_you():
 <script>window.dataLayer=window.dataLayer||[];(function(){{var q=new URLSearchParams(location.search);dataLayer.push({{event:'generate_lead',lead_type:q.get('k')||'brochure',course:q.get('c')||'dm'}});}})();</script>
 <script>
 (function(){{
-  var files={{dm:'brochures/claude-institute-digital-marketing-brochure.pdf'}};
+  var files={{dm:'brochures/claude-institute-digital-marketing-brochure.pdf',ai3:'brochures/claude-institute-advanced-ai-3-month-brochure.pdf'}};
   var q=new URLSearchParams(location.search),c=q.get('c');
   var a=document.getElementById('dl-link');
   if(files[c]){{a.href=files[c];}}
