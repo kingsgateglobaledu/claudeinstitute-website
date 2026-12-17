@@ -1046,3 +1046,10 @@ body:has(.fab-bar){padding-bottom:0}
 @media(max-width:640px){.area-facts{grid-template-columns:1fr 1fr}}
 .learn-box{margin-top:28px;background:var(--teal-soft);border-left:5px solid var(--teal);border-radius:14px;padding:16px 18px}
 .learn-box p{margin:0}
+
+/* 3-month AI course */
+.mo3-h{font-size:1.05rem;color:#1f7a5b;margin:22px 0 10px;padding-left:12px;border-left:4px solid #f4b943}
+.mlist .mo3-h:first-child{margin-top:0}
+.cmp3 th:nth-child(2),.cmp3 td:nth-child(2){background:#eef6f1;font-weight:600}
+.cmp3 td:first-child{font-weight:700;white-space:nowrap}
+@media (max-width:640px){.cmp3 td:first-child{white-space:normal}}
