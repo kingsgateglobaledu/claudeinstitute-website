@@ -3,7 +3,7 @@ from common import *
 CITIES = {
  "delhi": dict(
   name="Delhi", title="Digital Marketing Course & Institute in Delhi | Claude Institute",
-  desc="Digital marketing course for Delhi learners: live classes, support at our Delhi NCR centre, 12 modules, real projects and weekday or weekend batches.",
+  desc="Digital marketing course for Delhi learners: live classes, support at our Delhi NCR centre, 24 modules, real projects and weekday or weekend batches.",
   h1="Digital Marketing Course in Delhi",
   lead="For college students, graduates, professionals and business owners in Delhi who want practical, job-ready digital marketing skills, with live classes and support close to home.",
   answer="Claude Institute is a digital marketing institute in Delhi NCR. Its digital marketing course for Delhi learners combines live classes with support at our Delhi NCR centre. In three months you learn SEO, AI search, Google and Meta Ads, social media, email and analytics through real projects.",
@@ -84,7 +84,7 @@ def city_page(key):
   <div class="wrap grid g2" style="gap:44px;align-items:start">
     <div class="prose">
       <h2 id="learn-h">What you will learn</h2>
-      <p>The course covers 12 modules across three months, with AI in every one: prompt engineering, websites and landing pages, SEO and AI search, Google Ads and Shopping, Meta Ads, social media and Reels, content, email and WhatsApp automation, AI agents, GA4 and Looker Studio, and a final capstone project.</p>
+      <p>The course covers 24 modules across three months: websites and design, SEO and AI search, Google Ads and YouTube, Meta Ads, social media and Reels, email and WhatsApp marketing, funnels and conversion, e-commerce, GA4 and Looker Studio, AI tools and a final capstone project.</p>
       <p><a href="digital-marketing-course.html#curriculum">View the month-by-month syllabus →</a></p>
       <p>Read the full details of the <a href="digital-marketing-course.html">Digital Marketing Course with Gen AI</a>, or learn more about <a href="/">Claude Institute</a>.</p>
     </div>

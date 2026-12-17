@@ -26,14 +26,14 @@ COURSE = {"@type": "Course", "@id": BASE + DM + "#course", "name": "Digital Mark
           "educationalCredentialAwarded": "Claude Institute Digital Marketing with Gen AI Certificate",
           "offers": [{"@type": "Offer", "category": "Paid", "priceCurrency": "INR", "url": BASE + "fees-and-admissions.html"}],
           "hasCourseInstance": [{"@type": "CourseInstance", "courseMode": "Online", "courseWorkload": "P3M"}],
-          "description": "A three-month, live, project-based digital marketing course with Gen AI covering SEO, GEO, Google Ads, Meta Ads, social media, content, email, automation, analytics and AI tools.",
+          "description": "A three-month, live, project-based digital marketing course covering SEO, GEO, Google Ads, Meta Ads, social media, content, email, e-commerce, analytics and AI tools.",
           "provider": {"@id": BASE + "#org"}}
 
 FAQ = [
     ("Which is the best digital marketing course for beginners?",
      "A course that starts from the basics, is taught live, and has you work on real projects with real tools. Claude Institute's three-month Digital Marketing Course with Gen AI is built for beginners: no prior marketing or technical background is needed."),
     ("How long does it take to learn digital marketing?",
-     "With structured, practical learning you can build job-ready skills in about three months. Our course covers 12 AI-first modules over three months, with weekday and weekend batch options."),
+     "Most learners become job-ready in about three months of structured, practical learning. Our course covers 24 modules over three months, with weekday and weekend batch options."),
     ("Are the classes online or offline?",
      "Classes are live online, and every session is recorded. Learners in Delhi NCR also get support at our centre."),
     ("Will I get a certificate?",
@@ -74,7 +74,7 @@ def build():
     <article class="hc hc-light">
       <p class="hc-kicker">Flagship programme</p>
       <h2>Digital Marketing Course with Gen AI</h2>
-      <p>3 months · 12 modules · 3 live projects</p>
+      <p>3 months · 24 modules · 6 live projects</p>
       <a class="btn" href="{DM}">View the course {IC["arrow"]}</a>
       <div class="hc-stats">
         <div><strong>95%</strong><span>Placement record</span></div>
@@ -93,15 +93,12 @@ def build():
 
     # 2. new and popular -----------------------------------------------------
     panels = [
-        ("Most popular modules", [("search", "t-teal", "SEO with AI", "Module 03 · Month 1"),
-                                  ("mega", "t-rose", "Google Ads: Search, Performance Max and AI Max", "Module 05 · Month 2"),
-                                  ("share", "t-sky", "Meta Ads with Advantage+", "Module 06 · Month 2")]),
-        ("New for 2026", [("cpu", "t-violet", "AI Search Optimisation (GEO and AEO)", "Module 04 · Month 1"),
-                          ("spark", "t-gold", "AI-First Marketing and Prompt Engineering", "Module 01 · Month 1"),
-                          ("funnel", "t-mint", "Marketing Automation and AI Agents", "Module 10 · Month 3")]),
-        ("Career boosters", [("chart", "t-sky", "Analytics with GA4 and Looker Studio", "Module 11 · Month 3"),
-                             ("film", "t-gold", "Social Media, Reels and AI Creative", "Module 07 · Month 2"),
-                             ("cap", "t-teal", "Capstone, Freelancing and Interview Prep", "Module 12 · Month 3")]),
+        ("Most popular modules", [("search", "t-teal", "Search Engine Optimisation (SEO)", "Module 05 · Month 1"),
+                                  ("mega", "t-rose", "Google Ads: Search and Performance Max", "Module 09 · Month 2"),
+                                  ("share", "t-sky", "Meta Ads: Facebook and Instagram", "Module 11 · Month 2")]),
+        ("New for 2026", [("cpu", "t-violet", "AI Search Optimisation (GEO and AEO)", "Module 06 · Month 1"),
+                          ("spark", "t-gold", "AI Tools for Marketers", "Module 21 · Month 3"),
+                          ("film", "t-mint", "Short-form Video and Reels", "Module 14 · Month 2")]),
     ]
     np = "".join(f'''<div class="np-panel"><h3><a href="{items[0][4] if len(items[0]) > 4 else DM + '#curriculum'}">{e(t)} {IC["arrow"]}</a></h3>
       {"".join(f'<a class="np-item" href="{it[4] if len(it) > 4 else DM + "#curriculum"}"><span class="np-thumb {tint}">{IC[ic]}</span><span class="np-tx"><span class="np-src"><span class="np-logo">{MARK}</span>Claude Institute</span><strong>{e(it[2])}</strong><span class="np-meta">{e(it[3])}</span></span></a>' for it in items for ic, tint in [it[:2]])}
@@ -162,15 +159,15 @@ def build():
         "SEO and AI search": [("search", "t-teal", "SEO Executive", "SEO, Search Console, Semrush", "Month 1"),
                               ("cpu", "t-violet", "AI Search (GEO) Specialist", "GEO, AEO, schema, content", "Month 1"),
                               ("pin", "t-gold", "Local SEO Specialist", "Google Business Profile, reviews", "Month 1")],
-        "Performance marketing": [("mega", "t-rose", "Google Ads Specialist", "Search, PMax, AI Max", "Month 2"),
+        "Performance marketing": [("mega", "t-rose", "Google Ads Specialist", "Search, PMax, YouTube", "Month 2"),
                                   ("share", "t-sky", "Meta Ads Specialist", "Facebook, Instagram ads", "Month 2"),
-                                  ("funnel", "t-mint", "Performance Marketer", "Landing pages, ads, tracking", "Months 1–3")],
+                                  ("funnel", "t-mint", "Performance Marketer", "Funnels, CRO, tracking", "Months 2–3")],
         "Social and content": [("share", "t-sky", "Social Media Manager", "Strategy, community, Reels", "Month 2"),
-                               ("doc", "t-gold", "Content Strategist", "Content plans, copy, SEO", "Months 1–2"),
+                               ("doc", "t-gold", "Content Strategist", "Content plans, copy, SEO", "Month 1"),
                                ("film", "t-violet", "Video Marketer", "Reels, Shorts, CapCut", "Month 2")],
         "Analytics and growth": [("chart", "t-teal", "Marketing Analyst", "GA4, Looker Studio, reports", "Month 3"),
-                                 ("mail", "t-rose", "Email and CRM Marketer", "Email, WhatsApp, automation", "Month 3"),
-                                 ("cart", "t-mint", "E-commerce Marketer", "Shopping and catalogue ads", "Month 2")],
+                                 ("mail", "t-rose", "Email and CRM Marketer", "Email, WhatsApp, automation", "Month 2"),
+                                 ("cart", "t-mint", "E-commerce Marketer", "Marketplaces, D2C, ads", "Month 3")],
     }
     tabs = "".join(f'<button type="button" role="tab" class="jt-tab" aria-selected="{"true" if i == 0 else "false"}" data-tab="jt{i}">{e(k)}</button>' for i, k in enumerate(tracks))
     pans = "".join(f'''<div class="jt-panel" id="jt{i}" role="tabpanel"{"" if i == 0 else " hidden"}>{"".join(f'<a class="jt-card" href="{DM}#curriculum"><span class="jt-art {tint}">{IC[ic]}</span><span class="np-src"><span class="np-logo">{MARK}</span>Claude Institute</span><strong>{e(r)}</strong><span class="jt-meta">{e(s)}<br>Covered in {e(m)}</span></a>' for ic, tint, r, s, m in items)}</div>''' for i, items in enumerate(tracks.values()))
@@ -209,7 +206,7 @@ def build():
 
     # 10. why choose + reviews ----------------------------------------------
     why = [("users", "Live classes, not just videos", "Learn live from practitioners, with every class recorded."),
-           ("layers", "Real projects", "Three portfolio projects and a capstone on real tools."),
+           ("layers", "Real projects", "Six portfolio projects and a capstone on real tools."),
            ("spark", "AI in every module", "GEO and AI tools built into the whole syllabus."),
            ("award", "Career support", "Mock interviews, CV help and 100+ recruitment partners.")]
     IC.setdefault("layers", '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l10 5-10 5L2 7z"/><path d="M2 12l10 5 10-5M2 17l10 5 10-5"/></svg>')
@@ -257,6 +254,6 @@ def build():
     body = hero + newpop + toolrow + aiser + tiles + brings + jobready + car + stat + whysec + explain + blogsec + faq
     faq_schema = {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
     html = page("", "Digital Marketing Course in Delhi NCR with AI | Claude Institute",
-                "Join Claude Institute's 3-month digital marketing course with Gen AI in Delhi NCR: live classes, 12 modules, 3 projects and a 95% placement record.",
+                "Join Claude Institute's 3-month digital marketing course with Gen AI in Delhi NCR: live classes, 24 modules, 6 projects and a 95% placement record.",
                 None, [ORG, SITE, COURSE, faq_schema], body, current="index.html")
     return "index.html", html

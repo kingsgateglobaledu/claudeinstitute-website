@@ -1,6 +1,7 @@
 """Claude Institute vertical brochure (A4, multi-page), rendered to PDF with Playwright."""
 import os, shutil, html
-from syllabus import DM_MODULES, DM_EXTRA, MONTH_TITLES
+from syllabus import DM_MODULES, DM_EXTRA
+from course3 import MONTHS as MONTH_TITLES
 from p_dm import PROJECTS
 from common import MARK
 
@@ -76,7 +77,7 @@ pages.append(f'''<section class="pg cover">
     <g fill="#faf3e9" opacity=".9"><rect x="110" y="275" width="30" height="40" rx="6"/><rect x="155" y="255" width="30" height="60" rx="6"/><rect x="200" y="235" width="30" height="80" rx="6"/><rect x="245" y="210" width="30" height="105" rx="6"/></g></svg>
     <div class="cv-chip c1">{I["search"]} SEO + GEO</div><div class="cv-chip c2">{I["mega"]} Google & Meta Ads</div><div class="cv-chip c3">{I["spark"]} AI tools</div>
   </div>
-  <div class="cv-card"><p>SIX-MONTH CAREER PROGRAMME IN</p><h1>DIGITAL MARKETING<br>WITH GEN AI</h1></div>
+  <div class="cv-card"><p>3-MONTH CAREER PROGRAMME IN</p><h1>DIGITAL MARKETING<br>WITH GEN AI</h1></div>
   <p class="cv-line">Live online classes &nbsp;·&nbsp; Delhi NCR centre support &nbsp;·&nbsp; Weekday and weekend batches</p><div class="cv-bot"><div class="cv-stats"><div><b>95%</b>placement record*</div><div><b>100+</b>recruitment partners</div><div><b>2500+</b>students trained</div></div>
   <div class="cv-contact"><span>{I["phone"]} {TEL}</span><span>{WEB}</span></div></div>
   <p class="cv-note">*Based on Claude Institute placement records.</p>
@@ -85,21 +86,21 @@ pages.append(f'''<section class="pg cover">
 # 2 about
 pages.append(page(f'''<h2 class="big">Claude Institute: practical skills,<br><span>real careers.</span></h2>
 <div class="about-hero"><div class="ah-ic">{I["layers"]}</div><div><b>Who we are</b><p>Claude Institute is a digital marketing training institute in Delhi NCR and part of Kingsgate Global Education. We teach the skills employers and clients pay for (SEO, AI search, paid ads, social media, content, email, analytics and AI tools) through live classes and real projects.</p></div></div>
-<p class="lede">Our learners include college students, fresh graduates, working professionals, career-switchers, homemakers restarting their careers, freelancers and business owners. Most join with no marketing background. Six months later they have a portfolio of real work, platform certifications and the confidence to start a job, take on clients or grow their own business.</p>
+<p class="lede">Our learners include college students, fresh graduates, working professionals, career-switchers, homemakers restarting their careers, freelancers and business owners. Most join with no marketing background. Three months later they have a portfolio of real work, platform certifications and the confidence to start a job, take on clients or grow their own business.</p>
 <div class="g3">
  <div class="box">{I["user"]}<b>Taught live</b><p>Live classes led by practising marketers, with every session recorded.</p></div>
  <div class="box">{I["hands"]}<b>Learn by doing</b><p>Six portfolio projects and a capstone on the tools used at work.</p></div>
  <div class="box">{I["spark"]}<b>AI in every module</b><p>Generative AI and AI search (GEO) built into the whole syllabus.</p></div>
 </div>
 <h3 style="margin-top:2mm">Programme at a glance</h3>
-<div class="glance">{"".join(f'<div><b>{a}</b><span>{b}</span></div>' for a,b in [("6 months","Duration"),("24","Modules"),("6 + 1","Projects + capstone"),("Live online","With Delhi NCR centre support"),("Weekday / weekend","Batches"),("EMI","Available")])}</div>
+<div class="glance">{"".join(f'<div><b>{a}</b><span>{b}</span></div>' for a,b in [("3 months","Duration"),("24","Modules"),("6 + 1","Projects + capstone"),("Live online","With Delhi NCR centre support"),("Weekday / weekend","Batches"),("EMI","Available")])}</div>
 <div class="kg"><b>Part of Kingsgate Global Education</b><p>Kingsgate Global Education guides learners through higher education and career pathways. Claude Institute brings that same learner-first approach to digital skills training in Delhi NCR.</p></div>'''))
 
 # 3 numbers
 pages.append(page(f'''<h2 class="big w">Building marketers who<br><span>get results</span></h2>
 <div class="stats6">
  <div><b>95%</b><span>Placement record*</span></div><div><b>₹25 LPA</b><span>Highest CTC*</span></div><div><b>100+</b><span>Recruitment partners</span></div>
- <div><b>2500+</b><span>Students trained</span></div><div><b>24</b><span>Modules in 6 months</span></div><div><b>6</b><span>Live projects + capstone</span></div>
+ <div><b>2500+</b><span>Students trained</span></div><div><b>24</b><span>Modules in 3 months</span></div><div><b>6</b><span>Live projects + capstone</span></div>
 </div>
 <p class="fine w">*Based on Claude Institute placement records. Placement depends on course completion, attendance and the learner's own effort.</p>
 <h3 class="w" style="margin-top:14mm">Who this programme is for</h3>
@@ -134,7 +135,7 @@ pages.append(page(f'''<h2 class="big w">Mode of learning</h2>
 # 7 certification
 pages.append(page(f'''<h2 class="big">Certification</h2>
 <div class="cert"><div class="cert-in"><img src="logo.png" alt=""><p class="c-t">CERTIFICATE OF COMPLETION</p><p class="c-s">This certificate is awarded to</p><p class="c-n">Your Name Here</p>
-<p class="c-d">for successfully completing the<br><b>Advanced Digital Marketing Programme with Gen AI</b></p><p class="c-f">Claude Institute · Delhi NCR</p></div></div>
+<p class="c-d">for successfully completing the<br><b>Digital Marketing Course with Gen AI (3 Months)</b></p><p class="c-f">Claude Institute · Delhi NCR</p></div></div>
 <div class="g2" style="margin-top:9mm">
  <div class="box">{I["award"]}<b>Claude Institute certificate</b><p>Awarded when you complete the assessments, six projects and the capstone.</p></div>
  <div class="box">{I["star"]}<b>Platform certification prep</b><p>We prepare you for free Google Ads, Google Analytics, Meta and HubSpot certifications, which those companies issue.</p></div>
@@ -173,13 +174,13 @@ pages.append(page(f'''<h2 class="big">Batch schedule</h2>
  <div class="sr"><div class="sd grey">Anytime</div><div class="sa">→</div><div class="st"><b>Class recordings and assignments</b><span>Revise and practise at your own pace</span></div></div>
  <div class="sr"><div class="sd grey">Between classes</div><div class="sa">→</div><div class="st"><b>Mentor support and doubt-clearing</b><span>Feedback on every assignment</span></div></div>
 </div>
-<div class="box" style="margin-top:10mm">{I["cal"]}<b>Programme duration: 6 months</b><p>24 modules in six monthly blocks, with projects running alongside, ending in a capstone project and career preparation.</p></div>'''))
+<div class="box" style="margin-top:10mm">{I["cal"]}<b>Programme duration: 3 months</b><p>24 modules in three monthly blocks of eight, with projects running alongside, ending in a capstone project and career preparation.</p></div>'''))
 
 # 11 fees
-inc = ["Live online classes for 6 months","Recordings of every class","24 modules and study material","Six portfolio projects and a capstone","Mentor feedback on every assignment",
+inc = ["Live online classes for 3 months","Recordings of every class","24 modules and study material","Six portfolio projects and a capstone","Mentor feedback on every assignment",
        "Google, HubSpot and Meta certification prep","Claude Institute certificate","CV, LinkedIn and mock interview support","Placement assistance through 100+ recruitment partners","Support at our Delhi NCR centre"]
 pages.append(page(f'''<h2 class="big">Programme fee and <span>what's included</span></h2>
-<div class="fee"><div class="fee-h"><b>Advanced Digital Marketing Programme with Gen AI</b><span>6 months · Weekday or weekend batch</span></div>
+<div class="fee"><div class="fee-h"><b>Digital Marketing Course with Gen AI</b><span>3 months · 24 modules · Weekday or weekend batch</span></div>
 <div class="fee-l">{"".join(f'<div>{I["check"]}<span>{x}</span></div>' for x in inc)}</div>
 <div class="fee-p"><span>Programme fee</span><b>Shared on your free counselling call</b><small>EMI available · Pay securely online by UPI, cards, net banking, wallets or EMI</small></div></div>
 <div class="g2" style="margin-top:8mm"><div class="box">{I["phone"]}<b>Book free counselling</b><p>Call {TEL} to get the current fee, batch dates and EMI options for you.</p></div>
@@ -193,13 +194,13 @@ def mod_html(idx, m, ex):
     <p class="mod-s">{e(summ)}</p><ul>{"".join(f"<li>{e(t)}</li>" for t in topics[:4])}</ul>
     <div class="mod-t">{"".join(f"<span>{e(t)}</span>" for t in tools[:5])}</div></div>'''
 mods = list(enumerate(zip(DM_MODULES, DM_EXTRA), 1))
-for pair in [(1, 2), (3, 4), (5, 6)]:
+for pair in [(1,), (2,), (3,)]:
     blocks = ""
     for mo in pair:
-        items = [mod_html(i, m, ex) for i, (m, ex) in mods if m[0] == mo]
+        items = [mod_html(i, m, ex) for i, (m, ex) in mods if (m[0] + 1) // 2 == mo]
         blocks += f'<div class="mo"><div class="mo-h">MONTH {mo} · {e(MONTH_TITLES[mo]).upper()}</div><div class="mo-g">{"".join(items)}</div></div>'
-    intro = '<div class="cur-intro">A complete, practical syllabus that combines core digital marketing with generative AI and AI search. Every module includes hands-on practice, and projects run alongside the classes.<div class="ci-s"><div><b>24</b> modules</div><div><b>6</b> live projects</div><div><b>30+</b> tools</div></div></div>' if pair == (1, 2) else ""
-    pages.append(page(f'<h2 class="big w">Course curriculum <span>Months {pair[0]}–{pair[1]}</span></h2>{intro}<div class="cur">{blocks}</div>', "dark"))
+    intro = '<div class="cur-intro">A complete, practical syllabus that combines core digital marketing with generative AI and AI search. Every module includes hands-on practice, and projects run alongside the classes.<div class="ci-s"><div><b>24</b> modules</div><div><b>6</b> live projects</div><div><b>30+</b> tools</div></div></div>' if pair == (1,) else ""
+    pages.append(page(f'<h2 class="big w">Course curriculum <span>Month {pair[0]} · Modules {(pair[0]-1)*8+1}–{pair[0]*8}</span></h2>{intro}<div class="cur">{blocks}</div>', "dark"))
 
 # 15 projects
 pages.append(page(f'''<h2 class="big">Six live projects <span>for your portfolio</span></h2>

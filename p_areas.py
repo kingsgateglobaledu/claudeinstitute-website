@@ -9,7 +9,7 @@ AREAS = {
  "connaught-place": dict(city="delhi", name="Connaught Place", region="Central Delhi",
   nearby="Barakhamba Road, Janpath, Kasturba Gandhi Marg, Mandi House, Gole Market and Paharganj",
   lead="For working professionals, students and business owners around Connaught Place and Central Delhi who want a practical, AI-focused digital marketing course.",
-  answer="Claude Institute's three-month Digital Marketing Course with Gen AI serves learners around Connaught Place and Central Delhi through live classes with recordings, plus support at our Delhi NCR centre. It covers SEO, AI search (GEO), Google and Meta Ads, social media, content, email, analytics and AI tools through three real projects.",
+  answer="Claude Institute's three-month Digital Marketing Course with Gen AI serves learners around Connaught Place and Central Delhi through live classes with recordings, plus support at our Delhi NCR centre. It covers SEO, AI search (GEO), Google and Meta Ads, social media, content, email, analytics and AI tools through six real projects.",
   local_h="Digital marketing skills for Connaught Place's offices and businesses",
   local="Connaught Place is one of Delhi's main business districts, with corporate offices, startups, agencies, co-working spaces, restaurants and retail brands, and it is easy to reach through the Rajiv Chowk metro interchange. Professionals working here often upskill in performance marketing, analytics and AI tools, while the area's many brands and agencies hire people who can run campaigns and show results.",
   best_h="How to choose the best digital marketing course near Connaught Place",
@@ -22,7 +22,7 @@ AREAS = {
  "laxmi-nagar": dict(city="delhi", name="Laxmi Nagar", region="East Delhi",
   nearby="Preet Vihar, Nirman Vihar, Shakarpur, Mayur Vihar and Patparganj",
   lead="For students, graduates and job-seekers in Laxmi Nagar and East Delhi who want practical, job-ready digital marketing skills with AI.",
-  answer="Claude Institute offers a three-month Digital Marketing Course with Gen AI for learners in Laxmi Nagar and East Delhi. Classes are live online with recordings, with support at our Delhi NCR centre, and cover SEO, AI search, Google and Meta Ads, social media, email and analytics through three real projects.",
+  answer="Claude Institute offers a three-month Digital Marketing Course with Gen AI for learners in Laxmi Nagar and East Delhi. Classes are live online with recordings, with support at our Delhi NCR centre, and cover SEO, AI search, Google and Meta Ads, social media, email and analytics through six real projects.",
   local_h="Why digital marketing skills matter in Laxmi Nagar",
   local="Laxmi Nagar is one of East Delhi's best-known education hubs, with many coaching centres, computer institutes and small businesses that depend on enquiries. These businesses increasingly find students and customers through Google search, Google Maps, Instagram and WhatsApp, which creates local demand for people who can run lead-generation campaigns, local SEO and social media.",
   who=["College students and recent graduates from East Delhi", "Coaching and tuition teachers who want more admissions online", "Job-seekers switching from sales, BPO or customer service", "Shop and business owners in Laxmi Nagar, Shakarpur and Preet Vihar"],
@@ -48,7 +48,7 @@ AREAS = {
   local_h="Digital marketing for Karol Bagh's traders and sellers",
   local="Karol Bagh is one of Delhi's largest shopping areas, with well-known markets for clothing, electronics and wholesale trade. Many traders now sell through their own websites, marketplaces and Instagram as well as their shops. That makes e-commerce marketing, Google Shopping, Meta Ads and WhatsApp catalogues valuable skills for traders, their families and the people they hire.",
   who=["Traders and wholesalers moving online", "Students and graduates from Central Delhi", "Civil services aspirants looking for a practical backup career", "Professionals who want a flexible, skill-based career"],
-  faq=[("Does the course cover selling on marketplaces?", "Yes. The Google Ads and Meta Ads modules cover Google Shopping with Merchant Center and Meta catalogue ads for e-commerce and marketplace sellers."),
+  faq=[("Does the course cover selling on marketplaces?", "Yes. The e-commerce module covers marketplace marketing, product listings, Google Shopping and Meta catalogue ads."),
        ("Can I attend from Karol Bagh?", "Yes. Classes are live online, with support at our Delhi NCR centre."),
        ("Is it useful if I'm preparing for other exams?", "Many learners build digital marketing skills as a practical career option alongside other plans. Weekend batches make this easier."),
        ("Is EMI available?", "Yes. Book a free counselling call for the current fee and EMI options.")]),
@@ -66,7 +66,7 @@ AREAS = {
  "dwarka": dict(city="delhi", name="Dwarka", region="South-west Delhi",
   nearby="Dwarka sectors, Palam, Uttam Nagar, Janakpuri and Najafgarh",
   lead="For students, homemakers, professionals and business owners in Dwarka who want flexible, practical digital marketing training.",
-  answer="Claude Institute's three-month Digital Marketing Course with Gen AI is available to learners in Dwarka and South-west Delhi through live online classes with recordings, plus support at our Delhi NCR centre. You learn SEO, Google and Meta Ads, social media, email, analytics and AI tools through three real projects.",
+  answer="Claude Institute's three-month Digital Marketing Course with Gen AI is available to learners in Dwarka and South-west Delhi through live online classes with recordings, plus support at our Delhi NCR centre. You learn SEO, Google and Meta Ads, social media, email, analytics and AI tools through six real projects.",
   local_h="Flexible learning for Dwarka's residents",
   local="Dwarka is one of Delhi's largest residential sub-cities, with sector markets, schools, clinics and service businesses that serve a large local population. Live online classes mean Dwarka learners can study without long commutes, and local businesses here benefit from local SEO, Google Business Profile and WhatsApp marketing.",
   who=["Homemakers and career-restarters looking for flexible work", "College students and graduates", "Working professionals near the airport and Dwarka offices", "Local business owners and service providers"],
@@ -82,7 +82,7 @@ AREAS = {
   local="Rohini and nearby Pitampura have a large student population and busy commercial centres such as Netaji Subhash Place. Learners here often aim for roles at agencies and brands across Delhi NCR, or freelance for local schools, clinics, gyms and shops that want more customers from Google and Instagram.",
   who=["Engineering, commerce and arts students", "Fresh graduates preparing for their first job", "Professionals switching careers", "Local business owners in Rohini and Pitampura"],
   faq=[("Can students from Rohini join while in college?", "Yes. Weekday evening and weekend batches let you study alongside college."),
-       ("Is the course practical?", "Yes. You complete three live projects and a capstone using real tools."),
+       ("Is the course practical?", "Yes. You complete six live projects and a capstone using real tools."),
        ("Do I get help with interviews?", "Yes. We offer CV reviews, LinkedIn support and mock interviews."),
        ("How do I join?", "Book a free counselling call, choose your batch and complete enrolment.")]),
  "noida-sector-62": dict(city="noida", name="Noida Sector 62", region="Noida",
@@ -115,7 +115,7 @@ AREAS = {
   local="Greater Noida is home to many universities and colleges, especially around Knowledge Park. Students from engineering, management, mass communication and commerce programmes add digital marketing skills to improve placements, start freelancing during college, or prepare for marketing roles across Delhi NCR.",
   who=["BBA, MBA and B.Com students", "Engineering and mass communication students", "Final-year students preparing for placements", "Recent graduates"],
   faq=[("Can I do this course while studying at university?", "Yes. Weekend and weekday evening batches fit around college, and every class is recorded."),
-       ("Will this help in campus placements?", "Practical skills and a portfolio of three projects help in marketing interviews. We also provide placement assistance."),
+       ("Will this help in campus placements?", "Practical skills and a portfolio of six projects help in marketing interviews. We also provide placement assistance."),
        ("Do I need a marketing degree?", "No. Students from any stream can join."),
        ("Is EMI available for students?", "Yes. Talk to a counsellor for the current fee and EMI options.")]),
  "gurgaon-cyber-city": dict(city="gurgaon", name="Gurgaon Cyber City", region="Gurgaon",
@@ -166,7 +166,7 @@ def area_page(key):
   <h2 id="ov-h">Digital marketing course for {e(name)} learners</h2>
   <div class="answer"><p><strong>{e(a["answer"])}</strong></p></div>
   <div class="area-facts">
-    <div><strong>3 months</strong><span>12 modules</span></div><div><strong>3 + 1</strong><span>Projects + capstone</span></div>
+    <div><strong>3 months</strong><span>24 modules</span></div><div><strong>6</strong><span>Live projects</span></div>
     <div><strong>95%</strong><span>Placement record*</span></div><div><strong>100+</strong><span>Recruitment partners</span></div>
   </div>
   <p class="fine-note">*Based on Claude Institute placement records.</p>
@@ -179,7 +179,7 @@ def area_page(key):
 </div></section>
 {best_section(a)}<section><div class="wrap prose">
   <h2>What you will learn</h2>
-  <p>12 modules over three months, with AI in every one: AI-first marketing and prompt engineering, websites and landing pages, <a href="seo-course.html">SEO</a> and <a href="ai-search-geo-course.html">AI search (GEO)</a>, <a href="google-ads-course.html">Google Ads, Performance Max and Shopping</a>, Meta Ads with Advantage+, <a href="social-media-marketing-course.html">social media and Reels</a>, <a href="content-marketing-course.html">content and copywriting</a>, email and WhatsApp automation, <a href="ai-tools-for-marketers-course.html">AI agents and no-code automation</a>, GA4 and Looker Studio, and a capstone project. <a href="{DM}#curriculum">See the full syllabus →</a></p>
+  <p>24 modules over three months: digital marketing foundations, websites and design, <a href="seo-course.html">SEO</a> and <a href="ai-search-geo-course.html">AI search (GEO)</a>, <a href="google-ads-course.html">Google Ads and YouTube</a>, Meta Ads, <a href="social-media-marketing-course.html">social media and Reels</a>, <a href="content-marketing-course.html">content</a>, email and WhatsApp, funnels, e-commerce, GA4 analytics, <a href="ai-tools-for-marketers-course.html">AI tools</a>, freelancing and a capstone project. <a href="{DM}#curriculum">See the full syllabus →</a></p>
   <p>The same <a href="{DM}">Digital Marketing Course with Gen AI</a> is offered to learners across Delhi NCR by <a href="/">Claude Institute</a>, a Kingsgate Global Education company.</p>
 </div></section>
 ''' + faq_block(a["faq"], title=f"Questions from {name} learners") + f'''<section aria-label="Nearby areas"><div class="wrap"><p class="fine-note">More in {e(cname)}: <a href="{cpath}">{e(cname)}</a>{(" · " + siblings) if siblings else ""}</p></div></section>
