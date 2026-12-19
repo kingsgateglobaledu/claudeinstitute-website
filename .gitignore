@@ -1,3 +1,6 @@
 private/razorpay.php
 private/brochure-config.php
 private/*.pdf
+# Live only on the server (gated brochure); kept out of git so deploys do not clash
+download.php
+brochures/.htaccess
