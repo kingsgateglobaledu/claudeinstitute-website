@@ -65,6 +65,36 @@ window.ciAttr = (function () {
     dlg.querySelector('.dlg-close').addEventListener('click', function () { dlg.close(); });
     dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
   }
+  // Automatic lead popup: opens on the first scroll (or 3 seconds after the page opens),
+  // once per visit, never after the visitor has submitted a form, and not on
+  // thank-you, payment or legal pages.
+  (function () {
+    if (!dlg || !dlg.showModal) return;
+    if (/thank-you|payment-success|pay\.html|privacy|terms-and-conditions|refund-policy|disclaimer|404/.test(location.pathname)) return;
+    var ss = function (k, v) { try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (e) { return null; } };
+    var ls = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
+    if (ls('ci_lead_done') || ss('ci_auto_shown')) return;
+    var fired = false, timer;
+    function show() {
+      if (fired) return; fired = true;
+      window.removeEventListener('scroll', onScroll); clearTimeout(timer);
+      if (dlg.open || document.querySelector('dialog[open]')) return;
+      var a = document.activeElement;
+      if (a && a.closest && a.closest('form')) return; // visitor is already typing in a form
+      var f = dlg.querySelector('form');
+      f.kind.value = 'brochure';
+      dlg.querySelector('.lf-title').textContent = 'Get the course brochure and fees';
+      dlg.querySelector('.lf-sub').textContent = 'Share your details to get the full syllabus, fees and next batch dates. A counsellor will call you for free career guidance.';
+      f.querySelector('button[type=submit]').textContent = 'Get details now';
+      dlg.setAttribute('aria-label', 'Get the course brochure and fees');
+      ss('ci_auto_shown', '1');
+      dlg.showModal();
+      window.dataLayer = window.dataLayer || []; dataLayer.push({ event: 'auto_popup_shown', page: location.pathname });
+    }
+    function onScroll() { if ((window.scrollY || document.documentElement.scrollTop) > 30) show(); }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    timer = setTimeout(show, 3000);
+  })();
   // validation + timestamp
   document.querySelectorAll('.lead-form').forEach(function (f) {
     f.ts.value = String(Date.now());
@@ -81,6 +111,7 @@ window.ciAttr = (function () {
       else if (!f.consent.checked) msg = 'Please tick the box to agree to be contacted.';
       if (msg) { e.preventDefault(); err.textContent = msg; err.hidden = false; return; }
       err.hidden = true;
+      try { localStorage.setItem('ci_lead_done', '1'); } catch (e2) {}
       f.querySelector('button[type=submit]').disabled = true;
     });
   });
