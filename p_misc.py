@@ -8,7 +8,7 @@ def thank_you():
     <span class="eyebrow">Thank you</span>
     <h1 style="margin-top:14px" id="ty-h">Your download is ready</h1>
     <p class="lead" id="ty-p">Thanks for your interest in Claude Institute. Your brochure should start downloading automatically. If it doesn't, use the button below.</p>
-    <p class="cta-row"><a class="btn" id="dl-link" href="brochures/claude-institute-digital-marketing-brochure.pdf" download>Download the brochure (PDF)</a></p>
+    <p class="cta-row"><a class="btn" id="dl-link" href="download.php" rel="nofollow">Download the brochure (PDF)</a></p>
     <div class="card" style="margin-top:24px">
       <h2 style="font-size:1.3rem">What happens next?</h2>
       <p>A counsellor will call you shortly to answer your questions about the syllabus, batches and fees. Want to talk now? Call <a href="tel:{TEL}">{TEL_D}</a> or email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
@@ -19,16 +19,16 @@ def thank_you():
 <script>window.dataLayer=window.dataLayer||[];(function(){{var q=new URLSearchParams(location.search);var L={{}};try{{L=JSON.parse(localStorage.getItem('ci_last')||'{{}}')||{{}};}}catch(e){{}}dataLayer.push({{event:'generate_lead',lead_type:q.get('k')||'brochure',course:q.get('c')||'dm',lead_source:L.utm_source||'(direct)',lead_medium:L.utm_medium||'(none)',lead_campaign:L.utm_campaign||'',lead_content:L.utm_content||'',landing_page:L.landing_page||''}});if(window.fbq)fbq('track','Lead',{{content_name:q.get('k')||'brochure'}});}})();</script>
 <script>
 (function(){{
-  var files={{dm:'brochures/claude-institute-digital-marketing-brochure.pdf'}};
-  var q=new URLSearchParams(location.search),c=q.get('c');
+  var q=new URLSearchParams(location.search),t=q.get('t')||'';
   var a=document.getElementById('dl-link');
-  if(files[c]){{a.href=files[c];}}
+  var ok=/^\\d{{10}}\\.[a-f0-9]{{64}}$/.test(t);
+  if(ok){{a.href='download.php?t='+encodeURIComponent(t);}}
   if(q.get('k')==='syllabus'){{a.textContent=a.textContent.replace('brochure','brochure and syllabus');}}
   if(q.get('k')==='counselling'){{
     document.getElementById('ty-h').textContent='Your counselling call is booked';
     document.getElementById('ty-p').textContent='Thanks for reaching out. A Claude Institute counsellor will call you shortly. Meanwhile, you can download the course brochure below.';
     document.title='Thank You: Counselling Call Booked | Claude Institute';
-  }} else if(files[c]){{setTimeout(function(){{a.click();}},800);}}
+  }} else if(ok){{setTimeout(function(){{location.href=a.href;}},800);}}
 }})();
 </script>
 '''
