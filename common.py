@@ -331,14 +331,14 @@ def founder_section(full=False, alt=False):
   <div class="wrap founder">
     <figure class="fd-photo">
       <span class="fd-ring" aria-hidden="true"></span>
-      <img src="founder-portrait.webp" width="540" height="801" loading="lazy" decoding="async" alt="Founder of Claude Institute in a navy suit">
-      <figcaption><strong>Founder</strong><span>Claude Institute · Kingsgate Global Education</span></figcaption>
+      <img src="founder-portrait.webp" width="540" height="801" loading="lazy" decoding="async" alt="Vedanshu Sharma, Founder and CEO of Claude Institute">
+      <figcaption><strong>Vedanshu Sharma</strong><span>Founder &amp; CEO, Claude Institute</span></figcaption>
     </figure>
     <div class="fd-text">
-      <p class="fd-eyebrow">{'Founder\'s story' if full else 'Meet our founder'}</p>
+      <p class="fd-eyebrow">{'Founder\'s story' if full else 'Meet our founder, Vedanshu Sharma'}</p>
       <h2 id="fd-h{'-f' if full else ''}">{'Why we started Claude Institute' if full else 'Built by marketers, for future marketers'}</h2>
       {''.join(f'<p>{e(p)}</p>' for p in paras)}
-      <blockquote class="fd-quote"><p>“{e(FOUNDER_QUOTE)}”</p><cite>Founder, Claude Institute</cite></blockquote>
+      <blockquote class="fd-quote"><p>“{e(FOUNDER_QUOTE)}”</p><cite>Vedanshu Sharma, Founder &amp; CEO</cite></blockquote>
       <div class="fd-cta"><a class="btn" href="#enquire" data-lead="counselling">Talk to our team</a>{more}</div>
     </div>
   </div>

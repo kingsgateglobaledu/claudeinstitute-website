@@ -174,7 +174,8 @@ def about():
 ''' + cta()
     return PATH, page(PATH, "About Us: Practical Digital Skills Training | Claude Institute",
                       "Claude Institute teaches digital marketing and career skills, live online and in Delhi NCR. Part of Kingsgate Global Education.",
-                      CR, [{"@type": "AboutPage", "url": BASE + PATH, "name": "About Claude Institute", "about": ORG}], body, current=PATH)
+                      CR, [{"@type": "AboutPage", "url": BASE + PATH, "name": "About Claude Institute", "about": ORG},
+                          {"@type": "Person", "@id": BASE + "about.html#founder-person", "name": "Vedanshu Sharma", "jobTitle": "Founder & CEO", "image": BASE + "founder-portrait.webp", "worksFor": {"@type": "EducationalOrganization", "@id": BASE + "#org", "name": "Claude Institute", "url": BASE}}], body, current=PATH)
 
 
 # ---------------- CONTACT ----------------

@@ -14,6 +14,7 @@ ORG = {
     "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Digital marketing courses",
                         "itemListElement": [{"@type": "Offer", "itemOffered": {"@id": BASE + DM + "#course"}}]},
     "alternateName": ["Claude Institute Delhi", "Claude Institute of Digital Marketing"],
+    "founder": {"@type": "Person", "@id": BASE + "about.html#founder-person", "name": "Vedanshu Sharma", "jobTitle": "Founder & CEO", "image": BASE + "founder-portrait.webp", "worksFor": {"@id": BASE + "#org"}},
     "parentOrganization": {"@type": "Organization", "@id": "https://kgate.co/#org", "name": "Kingsgate Global Education", "url": "https://kgate.co/"},
     "areaServed": [{"@type": "AdministrativeArea", "name": "Delhi NCR"}, {"@type": "City", "name": "New Delhi"},
                    {"@type": "City", "name": "Noida"}, {"@type": "City", "name": "Greater Noida"}, {"@type": "City", "name": "Gurugram", "alternateName": "Gurgaon"}],
