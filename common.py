@@ -304,25 +304,31 @@ def lead_modal():
 
 
 # ---------------------------------------------------------------- founder
-FOUNDER_QUOTE = ("Digital marketing rewards people who can do the work, not just describe it. "
-                 "Our job is to get every learner doing real work from the first week.")
+FOUNDER_QUOTE = ("I led US businesses that lived on leads, campaigns and results. "
+                 "Claude Institute teaches exactly those skills, so our learners can do the work from day one.")
 
 def founder_section(full=False, alt=False):
     """Founder story block. full=True is the longer About-page version."""
     paras_short = [
-        "Claude Institute started with a simple observation. Many talented young people in Delhi NCR wanted a career in digital marketing, "
-        "but most courses taught theory and outdated tools, with very little real work. Learners finished with a certificate and no portfolio.",
-        "So we built the course the way marketing works today: live classes with practising marketers, 24 practical modules in 3 months, "
-        "six portfolio projects, and AI built into the syllabus, from AI search to Google and Meta's AI ad tools.",
+        "Vedanshu Sharma built his career in IT support, BPO operations and business leadership, managing US-based ventures in mortgage, "
+        "solar, lead generation and travel. He saw first-hand that lead generation, paid ads and data decide which businesses grow.",
+        "As Founder of Kingsgate Global Education, he works to make education accessible, flexible and professionally rewarding. "
+        "Claude Institute brings that mission to digital marketing: a 3-month course with 24 practical modules, six portfolio projects "
+        "and AI built into the syllabus, taught live by practising marketers.",
     ]
-    paras_full = paras_short[:1] + [
-        "Employers told us the same story from the other side: they struggled to find people who could plan, launch and measure a campaign from day one. "
-        "The gap was never talent. It was practice.",
-        "As part of Kingsgate Global Education, which guides learners through their education and career choices, we set out to close that gap. "
-        "We built a three-month programme around real tools and real projects: live classes with practising marketers, 24 practical modules, "
-        "six portfolio projects and a capstone, with AI built into the syllabus.",
-        "Our promise is an honest one. No institute can hand anyone a job, but we can give every learner the skills, the portfolio and the placement support "
-        "to earn one. That is how more than 2500 students have trained with us, with a 95% placement record based on our placement records.",
+    paras_full = [
+        "Vedanshu Sharma is passionate about making education more accessible, flexible and professionally rewarding. As Founder of "
+        "Kingsgate Global Education, he leads initiatives that deliver internationally recognised academic programmes with accredited "
+        "universities and institutions worldwide, helping professionals, business leaders, educators and researchers advance their careers.",
+        "Before entering EdTech, he built his career in IT support, BPO operations and business leadership. He held leadership roles managing "
+        "US-based ventures across mortgage, solar, lead generation and travel, with hands-on experience in operations, client relations, "
+        "business development and team management.",
+        "Those years showed him how much modern business depends on digital marketing. Lead generation, paid ads, websites and data decided "
+        "which ventures grew. They also showed him a gap: companies struggled to find people who could plan, run and measure campaigns from "
+        "day one, while many talented young people never got the practical training to do it.",
+        "Claude Institute is his answer to that gap. Built on Kingsgate's learner-first approach, it offers a 3-month Digital Marketing Course "
+        "with Gen AI: 24 practical modules, six portfolio projects and a capstone, live classes with practising marketers, and AI built into "
+        "the syllabus. No institute can hand anyone a job, but every learner gets the skills, the portfolio and the placement support to earn one.",
     ]
     paras = paras_full if full else paras_short
     sid = ' id="founder"' if full else ''
@@ -336,7 +342,7 @@ def founder_section(full=False, alt=False):
     </figure>
     <div class="fd-text">
       <p class="fd-eyebrow">{'Founder\'s story' if full else 'Meet our founder, Vedanshu Sharma'}</p>
-      <h2 id="fd-h{'-f' if full else ''}">{'Why we started Claude Institute' if full else 'Built by marketers, for future marketers'}</h2>
+      <h2 id="fd-h{'-f' if full else ''}">{'From leading US businesses to building job-ready marketers' if full else 'Built by a business leader, for future marketers'}</h2>
       {''.join(f'<p>{e(p)}</p>' for p in paras)}
       <blockquote class="fd-quote"><p>“{e(FOUNDER_QUOTE)}”</p><cite>Vedanshu Sharma, Founder &amp; CEO</cite></blockquote>
       <div class="fd-cta"><a class="btn" href="#enquire" data-lead="counselling">Talk to our team</a>{more}</div>
