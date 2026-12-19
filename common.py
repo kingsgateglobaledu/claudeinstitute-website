@@ -263,10 +263,7 @@ def lead_form(course="dm", kind="brochure", fid="lf", title=None, inline=False):
   <label>Mobile number<input type="tel" name="phone" required inputmode="tel" maxlength="16" placeholder="10-digit mobile" autocomplete="tel"></label>
   <label>Email<input type="email" name="email" required maxlength="120" autocomplete="email"></label>
   <label>City<input type="text" name="city" required maxlength="60" autocomplete="address-level2"></label>
-  <div class="lf-row lf-one">
-    <input type="hidden" name="course" value="{course}">
-    <label>Preferred mode<select name="mode"><option>Live online</option><option>Delhi NCR centre</option><option>Not sure yet</option></select></label>
-  </div>
+  <input type="hidden" name="course" value="{course}">
   <label class="lf-consent"><input type="checkbox" name="consent" value="yes" required><span>I agree that Claude Institute may contact me about courses by call, SMS, WhatsApp or email, as described in the <a href="privacy.html">privacy policy</a>.</span></label>
   <p class="lf-err" role="alert" hidden></p>
   <button class="btn" type="submit">{e(btn)}</button>
