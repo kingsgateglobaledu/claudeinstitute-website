@@ -3,7 +3,7 @@
 > Claude Institute is an online training institute in India offering live, project-based courses in digital marketing and career upskilling. Its parent company is Kingsgate Global Education (https://kgate.co/). It is not affiliated with Anthropic.
 
 ## About
-Claude Institute brings Kingsgate Global Education's mission (good education available to everyone, wherever they come from) to digital marketing, AI and data skills. It offers free course counselling, live classes with recordings and mentor feedback, and project-based learning with portfolio and interview preparation. Through Kingsgate Global Education, learners can also get help with university admissions, academic programmes and research support.
+Claude Institute brings Kingsgate Global Education's mission (good education available to everyone, wherever they come from) to digital marketing, AI and data skills. It offers free course counselling, live classes with recordings and mentor feedback, and project-based learning with portfolio and interview preparation. Through Kingsgate Global Education, learners can also get help with university admissions, academic programmes and research support. Founder & CEO: Vedanshu Sharma ([founder's story](https://www.claudeinstitute.in/about.html#founder)).
 
 ## Courses
 - [Digital Marketing Course with Gen AI (3 Months)](https://www.claudeinstitute.in/digital-marketing-course.html): three-month, 24-module, beginner-friendly live course covering SEO, AI search optimisation (GEO), Google Ads, Meta Ads, social media and Reels, email and WhatsApp, e-commerce, GA4, Looker Studio and AI tools, with six projects and a capstone.
