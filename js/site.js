@@ -1,3 +1,40 @@
+/* Lead source tracking: UTM / gclid / fbclid / referrer, first and last touch (30 days) */
+window.ciAttr = (function () {
+  var K = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'fbclid'];
+  var get = function (k) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } };
+  var put = function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+  var q = new URLSearchParams(location.search), cur = {}, found = false;
+  K.forEach(function (k) { var v = q.get(k); if (v) { cur[k] = v.slice(0, 120); found = true; } });
+  if (found && !cur.utm_source) {
+    if (cur.gclid) { cur.utm_source = 'google'; cur.utm_medium = 'cpc'; }
+    else if (cur.fbclid) { cur.utm_source = 'facebook'; cur.utm_medium = 'social'; }
+  }
+  if (!found && document.referrer) {
+    try {
+      var h = new URL(document.referrer).hostname.replace(/^www\./, '');
+      if (h && h.indexOf('claudeinstitute.in') === -1) {
+        var m = 'referral', src = h;
+        if (/(^|\.)google\./.test(h)) { src = 'google'; m = 'organic'; }
+        else if (/(^|\.)(bing|yahoo|duckduckgo)\./.test(h)) { src = h.split('.')[0]; m = 'organic'; }
+        else if (/facebook\.com|fb\.com|instagram\.com|linkedin\.com|youtube\.com|t\.co$/.test(h)) m = 'social';
+        else if (/chatgpt\.com|openai\.com|perplexity\.ai|gemini\.google|claude\.ai|copilot/.test(h)) m = 'ai_assistant';
+        cur = { utm_source: src, utm_medium: m }; found = true;
+      }
+    } catch (e) {}
+  }
+  var now = Date.now(), last = get('ci_last');
+  if (found) {
+    cur.landing_page = location.pathname; cur.t = now;
+    last = cur; put('ci_last', cur);
+    if (!get('ci_first')) put('ci_first', cur);
+  } else if (!last || now - (last.t || 0) > 30 * 864e5) {
+    last = { utm_source: '(direct)', utm_medium: '(none)', landing_page: location.pathname, t: now };
+    put('ci_last', last);
+    if (!get('ci_first')) put('ci_first', last);
+  }
+  var first = get('ci_first') || last;
+  return { last: last, first: first, firstText: (first.utm_source || '') + ' / ' + (first.utm_medium || '') + (first.utm_campaign ? ' / ' + first.utm_campaign : '') };
+})();
 (function () {
   var dlg = document.getElementById('lead-dlg');
   // open modal from any [data-lead] button
@@ -31,6 +68,9 @@
   // validation + timestamp
   document.querySelectorAll('.lead-form').forEach(function (f) {
     f.ts.value = String(Date.now());
+    var A = window.ciAttr || { last: {} };
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'fbclid', 'landing_page'].forEach(function (k) { if (f[k]) f[k].value = A.last[k] || ''; });
+    if (f.first_touch) f.first_touch.value = A.firstText || '';
     f.addEventListener('submit', function (e) {
       var err = f.querySelector('.lf-err'), msg = '';
       var phone = f.phone.value.replace(/[\s-]/g, '');

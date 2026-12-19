@@ -54,6 +54,12 @@ $course = (string) ($_POST['course'] ?? 'dm');
 $mode   = (string) ($_POST['mode'] ?? 'Not sure yet');
 $kind   = in_array($_POST['kind'] ?? '', ['syllabus', 'counselling'], true) ? $_POST['kind'] : 'brochure';
 $consent = ($_POST['consent'] ?? '') === 'yes';
+// Lead source (filled by js/site.js from UTM tags, ad click IDs or the referrer)
+$src = [];
+foreach (['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'fbclid', 'landing_page', 'first_touch'] as $k) {
+    $src[$k] = clean((string) ($_POST[$k] ?? ''), 150);
+}
+if ($src['utm_source'] === '') { $src['utm_source'] = '(not set)'; }
 
 if (mb_strlen($name) < 2)                                  back_with_error('Please enter your name.');
 if (!preg_match('/^(\+?91)?[6-9]\d{9}$/', $phone))         back_with_error('Please enter a valid 10-digit Indian mobile number.');
@@ -71,11 +77,18 @@ $dir = dirname(__DIR__) . '/claude-leads';
 if (!is_dir($dir)) { @mkdir($dir, 0750, true); }
 if (is_dir($dir) && is_writable($dir)) {
     $file = $dir . '/leads.csv';
+    $cols = ['date_time', 'name', 'phone', 'email', 'city', 'course', 'mode', 'download', 'ip',
+             'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'fbclid', 'landing_page', 'first_touch'];
+    // Older leads.csv files have no source columns: keep them as a dated copy and start a new file.
+    if (file_exists($file) && ($h = @fopen($file, 'rb'))) {
+        $head = (string) fgets($h); fclose($h);
+        if (strpos($head, 'utm_source') === false) { @rename($file, $dir . '/leads-before-utm-' . date('Ymd-His') . '.csv'); }
+    }
     $new  = !file_exists($file);
     if ($fh = @fopen($file, 'ab')) {
         if (flock($fh, LOCK_EX)) {
-            if ($new) fputcsv($fh, ['date_time', 'name', 'phone', 'email', 'city', 'course', 'mode', 'download', 'ip'], ',', '"', '\\');
-            fputcsv($fh, array_map('csv_safe', [$when, $name, $phone, $email, $city, $courses[$course], $mode, $kind, $ip]), ',', '"', '\\');
+            if ($new) fputcsv($fh, $cols, ',', '"', '\\');
+            fputcsv($fh, array_map('csv_safe', array_merge([$when, $name, $phone, $email, $city, $courses[$course], $mode, $kind, $ip], array_values($src))), ',', '"', '\\');
             flock($fh, LOCK_UN);
         }
         fclose($fh);
@@ -86,7 +99,13 @@ if (is_dir($dir) && is_writable($dir)) {
 $subject = ($kind === 'counselling' ? 'New free counselling request: ' : 'New ' . $kind . ' download: ') . $courses[$course] . ' - ' . $name;
 $body = "New enquiry from claudeinstitute.in\n\n"
       . "Name:    $name\nPhone:   $phone\nEmail:   $email\nCity:    $city\n"
-      . "Course:  {$courses[$course]}\nMode:    $mode\nRequest: $kind\nTime:    $when IST\n";
+      . "Course:  {$courses[$course]}\nMode:    $mode\nRequest: $kind\nTime:    $when IST\n\n"
+      . "--- Lead source ---\n"
+      . "Source / medium: {$src['utm_source']} / {$src['utm_medium']}\n"
+      . "Campaign: {$src['utm_campaign']}\nAd / content: {$src['utm_content']}\nKeyword: {$src['utm_term']}\n"
+      . "Landing page: {$src['landing_page']}\nFirst visit from: {$src['first_touch']}\n"
+      . ($src['gclid'] !== '' ? "Google Ads click ID: {$src['gclid']}\n" : '')
+      . ($src['fbclid'] !== '' ? "Meta click ID: {$src['fbclid']}\n" : '');
 $headers = [
     'From: Claude Institute Website <' . MAIL_FROM . '>',
     'Reply-To: ' . $email,           // validated by FILTER_VALIDATE_EMAIL, so no header injection
