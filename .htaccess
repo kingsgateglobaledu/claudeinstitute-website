@@ -50,7 +50,7 @@ Redirect 301 /digital-marketing-course-in-faridabad.html https://www.claudeinsti
 Redirect 301 /digital-marketing-course-in-ghaziabad.html https://www.claudeinstitute.in/digital-marketing-course-in-delhi.html
 Redirect 301 /brochures/claude-institute-data-analytics-brochure.pdf https://www.claudeinstitute.in/digital-marketing-course.html
 Redirect 301 /advanced-digital-marketing-ai-course.html https://www.claudeinstitute.in/digital-marketing-course.html
-Redirect 301 /brochures/claude-institute-advanced-ai-3-month-brochure.pdf https://www.claudeinstitute.in/brochures/claude-institute-digital-marketing-brochure.pdf
+Redirect 301 /brochures/claude-institute-advanced-ai-3-month-brochure.pdf https://www.claudeinstitute.in/digital-marketing-course.html
 
 # Keep brochure PDFs and the thank-you page out of search results
 <FilesMatch "\.pdf$">
