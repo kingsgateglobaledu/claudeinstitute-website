@@ -164,7 +164,8 @@ def about():
     </div>
   </div>
 </section>
-<section class="alt" aria-labelledby="kg-h">
+{founder_section(full=True, alt=True)}
+<section aria-labelledby="kg-h">
   <div class="wrap prose">
     <h2 id="kg-h">Part of Kingsgate Global Education</h2>
     <p>Through Kingsgate Global Education, learners can also get guidance on UG and PG admissions, management and law programmes, doctoral admissions and research support. Visit <a href="https://kgate.co/">kgate.co</a> to learn more about the group.</p>

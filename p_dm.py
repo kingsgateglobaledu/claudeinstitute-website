@@ -303,6 +303,7 @@ def build():
   </div>
 </section>
 
+{founder_section(alt=True)}
 <section id="faq" class="sec">
   <div class="wrap">
     <div class="sec-head"><p class="eyebrow-o">Have questions?</p><h2>{h2("Frequently Asked", "Questions")}</h2><p>Clear your doubts about the curriculum, placements and certifications.</p></div>

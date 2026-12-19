@@ -251,7 +251,7 @@ def build():
     <div class="bl-grid">{"".join(f'<a class="bl-card" href="{d["path"]}"><span class="bl-tag">Guide</span><strong>{e(d["h1"])}</strong><span>{e(d["desc"])}</span><span class="bl-more">Read more →</span></a>' for d in latest)}</div>
   </div>
 </section>'''
-    body = hero + newpop + toolrow + aiser + tiles + brings + jobready + car + stat + whysec + explain + blogsec + faq
+    body = hero + newpop + toolrow + aiser + tiles + brings + jobready + car + stat + founder_section() + whysec + explain + blogsec + faq
     faq_schema = {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
     html = page("", "Digital Marketing Course in Delhi NCR with AI | Claude Institute",
                 "Join Claude Institute's 3-month digital marketing course with Gen AI in Delhi NCR: live classes, 24 modules, 6 projects and a 95% placement record.",

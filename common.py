@@ -301,3 +301,46 @@ def lead_modal():
 </dialog>
 <script src="js/site.js" defer></script>
 '''
+
+
+# ---------------------------------------------------------------- founder
+FOUNDER_QUOTE = ("Digital marketing rewards people who can do the work, not just describe it. "
+                 "Our job is to get every learner doing real work from the first week.")
+
+def founder_section(full=False, alt=False):
+    """Founder story block. full=True is the longer About-page version."""
+    paras_short = [
+        "Claude Institute started with a simple observation. Many talented young people in Delhi NCR wanted a career in digital marketing, "
+        "but most courses taught theory and outdated tools, with very little real work. Learners finished with a certificate and no portfolio.",
+        "So we built the course the way marketing works today: live classes with practising marketers, 24 practical modules in 3 months, "
+        "six portfolio projects, and AI built into the syllabus, from AI search to Google and Meta's AI ad tools.",
+    ]
+    paras_full = paras_short[:1] + [
+        "Employers told us the same story from the other side: they struggled to find people who could plan, launch and measure a campaign from day one. "
+        "The gap was never talent. It was practice.",
+        "As part of Kingsgate Global Education, which guides learners through their education and career choices, we set out to close that gap. "
+        "We built a three-month programme around real tools and real projects: live classes with practising marketers, 24 practical modules, "
+        "six portfolio projects and a capstone, with AI built into the syllabus.",
+        "Our promise is an honest one. No institute can hand anyone a job, but we can give every learner the skills, the portfolio and the placement support "
+        "to earn one. That is how more than 2500 students have trained with us, with a 95% placement record based on our placement records.",
+    ]
+    paras = paras_full if full else paras_short
+    sid = ' id="founder"' if full else ''
+    more = '' if full else '<a class="fd-more" href="about.html#founder">Read the founder\'s story →</a>'
+    return f'''<section class="founder-sec{' alt' if alt else ''}"{sid} aria-labelledby="fd-h{'-f' if full else ''}">
+  <div class="wrap founder">
+    <figure class="fd-photo">
+      <span class="fd-ring" aria-hidden="true"></span>
+      <img src="founder-portrait.webp" width="540" height="801" loading="lazy" decoding="async" alt="Founder of Claude Institute in a navy suit">
+      <figcaption><strong>Founder</strong><span>Claude Institute · Kingsgate Global Education</span></figcaption>
+    </figure>
+    <div class="fd-text">
+      <p class="fd-eyebrow">{'Founder\'s story' if full else 'Meet our founder'}</p>
+      <h2 id="fd-h{'-f' if full else ''}">{'Why we started Claude Institute' if full else 'Built by marketers, for future marketers'}</h2>
+      {''.join(f'<p>{e(p)}</p>' for p in paras)}
+      <blockquote class="fd-quote"><p>“{e(FOUNDER_QUOTE)}”</p><cite>Founder, Claude Institute</cite></blockquote>
+      <div class="fd-cta"><a class="btn" href="#enquire" data-lead="counselling">Talk to our team</a>{more}</div>
+    </div>
+  </div>
+</section>
+'''
