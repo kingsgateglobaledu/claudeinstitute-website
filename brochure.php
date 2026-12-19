@@ -98,7 +98,7 @@ if (is_dir($dir) && is_writable($dir)) {
 $subject = ($kind === 'counselling' ? 'New free counselling request: ' : 'New ' . $kind . ' download: ') . $courses[$course] . ' - ' . $name;
 $body = "New enquiry from claudeinstitute.in\n\n"
       . "Name:    $name\nPhone:   $phone\nEmail:   $email\nCity:    $city\n"
-      . "Course:  {$courses[$course]}\nMode:    $mode\nRequest: $kind\nTime:    $when IST\n\n"
+      . "Course:  {$courses[$course]}\nRequest: $kind\nTime:    $when IST\n\n"
       . "--- Lead source ---\n"
       . "Source / medium: {$src['utm_source']} / {$src['utm_medium']}\n"
       . "Campaign: {$src['utm_campaign']}\nAd / content: {$src['utm_content']}\nKeyword: {$src['utm_term']}\n"

@@ -96,6 +96,10 @@ window.ciAttr = (function () {
     timer = setTimeout(show, 3000);
   })();
   // validation + timestamp
+  // "Preferred mode" was removed from the form; drop it from any older cached page too.
+  document.querySelectorAll('.lead-form select[name=mode]').forEach(function (el) {
+    var row = el.closest('.lf-row') || el.closest('label'); if (row) row.remove();
+  });
   document.querySelectorAll('.lead-form').forEach(function (f) {
     f.ts.value = String(Date.now());
     var A = window.ciAttr || { last: {} };
