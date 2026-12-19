@@ -257,6 +257,7 @@ def lead_form(course="dm", kind="brochure", fid="lf", title=None, inline=False):
   <p class="lf-sub">{e(sub)}</p>
   <input type="hidden" name="kind" value="{kind}">
   <input type="hidden" name="ts" value="">
+  <input type="hidden" name="utm_source" value=""><input type="hidden" name="utm_medium" value=""><input type="hidden" name="utm_campaign" value=""><input type="hidden" name="utm_content" value=""><input type="hidden" name="utm_term" value=""><input type="hidden" name="gclid" value=""><input type="hidden" name="fbclid" value=""><input type="hidden" name="landing_page" value=""><input type="hidden" name="first_touch" value="">
   <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
   <label>Full name<input type="text" name="name" required maxlength="80" autocomplete="name"></label>
   <label>Mobile number<input type="tel" name="phone" required inputmode="tel" maxlength="16" placeholder="10-digit mobile" autocomplete="tel"></label>

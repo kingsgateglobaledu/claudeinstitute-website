@@ -16,7 +16,7 @@ def thank_you():
     <p style="margin-top:24px"><a href="digital-marketing-course.html">← Back to the Digital Marketing course</a></p>
   </div>
 </section>
-<script>window.dataLayer=window.dataLayer||[];(function(){{var q=new URLSearchParams(location.search);dataLayer.push({{event:'generate_lead',lead_type:q.get('k')||'brochure',course:q.get('c')||'dm'}});if(window.fbq)fbq('track','Lead',{{content_name:q.get('k')||'brochure'}});}})();</script>
+<script>window.dataLayer=window.dataLayer||[];(function(){{var q=new URLSearchParams(location.search);var L={{}};try{{L=JSON.parse(localStorage.getItem('ci_last')||'{{}}')||{{}};}}catch(e){{}}dataLayer.push({{event:'generate_lead',lead_type:q.get('k')||'brochure',course:q.get('c')||'dm',lead_source:L.utm_source||'(direct)',lead_medium:L.utm_medium||'(none)',lead_campaign:L.utm_campaign||'',lead_content:L.utm_content||'',landing_page:L.landing_page||''}});if(window.fbq)fbq('track','Lead',{{content_name:q.get('k')||'brochure'}});}})();</script>
 <script>
 (function(){{
   var files={{dm:'brochures/claude-institute-digital-marketing-brochure.pdf'}};
