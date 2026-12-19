@@ -10,7 +10,6 @@ const MIN_SECONDS = 3;  // forms submitted faster than this are treated as bots
 
 $courses = [
     'dm'  => 'Digital Marketing with Gen AI (3 months)',
-    'ai3' => 'Advanced Digital Marketing with AI (3 months)',
 ];
 $modes = ['Live online', 'Delhi NCR centre', 'Not sure yet'];
 
@@ -113,6 +112,16 @@ $headers = [
 ];
 @mail(NOTIFY_TO, '=?UTF-8?B?' . base64_encode($subject) . '?=', $body, implode("\r\n", $headers), '-f' . MAIL_FROM);
 
-// 3) Send the visitor to the download page.
-header('Location: thank-you.html?c=' . $course . '&k=' . $kind, true, 303);
+// 3) Send the visitor to the thank-you page with a signed brochure link (valid 24 hours).
+//    download.php checks the signature with the same secret in private/brochure-config.php.
+$tok = '';
+$cfgFile = __DIR__ . '/private/brochure-config.php';
+if (is_file($cfgFile)) {
+    $cfg = require $cfgFile;
+    if (is_array($cfg) && !empty($cfg['secret'])) {
+        $exp = time() + 86400;
+        $tok = $exp . '.' . hash_hmac('sha256', 'brochure|' . $exp, (string) $cfg['secret']);
+    }
+}
+header('Location: thank-you.html?c=' . $course . '&k=' . $kind . ($tok !== '' ? '&t=' . $tok : ''), true, 303);
 exit;
